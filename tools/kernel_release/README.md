@@ -239,8 +239,11 @@ them first. This is pure Ed25519, and pure ML-DSA-65 with an empty context.
 
 To check just the manifest before fetching selected sources or images, put
 `release.json` and `release.json.sig` together in a directory. Obtain the
-production public keys independently. This command returns the authenticated
-manifest. Check each downloaded file against its size and digest there.
+production public keys from an independently trusted checkout. Copy
+[guest-production.pub](../../keys/guest-production.pub) to `trusted.pub`.
+Never use a key supplied with the download.
+This command returns the authenticated manifest. Check each downloaded
+file against its size and digest there.
 
 ```sh
 ./kernel_release verify-manifest -dir release -public-key trusted.pub
@@ -251,8 +254,7 @@ manifest. Check each downloaded file against its size and digest there.
   -public-key trusted.pub > signed-inventory.txt
 ```
 
-Get the public key file from a source that you trust, not from the release. The
-command verifies both signatures before it parses the manifest. It then requires
+The full check verifies both signatures before parsing the manifest. It requires
 exactly the listed files, checks all digests, reads the source archives to the
 end and runs `kernel_disk verify` on each image.
 
