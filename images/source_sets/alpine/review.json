@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "files": {
+    "additions/netbase-copyright.txt": "795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2",
+    "additions/netbase_6.4.tar.xz": "fa6621826ff1150e581bd90bc3c8a4ecafe5df90404f207db6dcdf2c75f26ad7"
+  },
+  "components": [
+    {
+      "name": "netbase",
+      "version": "6.4",
+      "path": "additions/netbase_6.4.tar.xz",
+      "images": [
+        "xetaplex-container-amd64.img.zst",
+        "xetaplex-container-arm64.img.zst",
+        "xetaplex-kubernetes-amd64.img.zst",
+        "xetaplex-kubernetes-arm64.img.zst"
+      ]
+    }
+  ],
+  "resolved": [
+    {
+      "items": [
+        "vendor/311b8ae43d9cba559abee049cceb27e6b1ddbbc660850077101c337f054c5223",
+        "vendor/9a5edb163a2cc25372cbba25d8de04400a2e66cd88ae96c50719a3f1d8fe3cff"
+      ],
+      "note": "The CLI uses the upstream Makefile in GOPATH mode. The binary lists no modules. The CLI tree includes the vendor directory and its 94 module entries.",
+      "paths": [
+        "alpine/distfiles/v3.25/cli-29.10.2.tar.gz",
+        "alpine/recipes/community/docker-39e14de41663c6d3537f19962a98ac6b73902bac.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "vendor/c97f552b1c7c62fd476f196843f720fb64fc472b59d9dc04efd5d0140f91b0dc",
+        "vendor/e1d5dd2c8e95aefa0fe82ea3574f615c05e2f9abd02334c09ab40e87cc4c9ab2"
+      ],
+      "note": "The proxy and daemon come from the Moby archive. Its vendor/modules.txt covers all five proxy dependencies and 278 daemon dependencies by module path and version.",
+      "paths": [
+        "alpine/distfiles/v3.25/moby-29.10.2.tar.gz",
+        "alpine/recipes/community/docker-39e14de41663c6d3537f19962a98ac6b73902bac.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "vendor/50856d10c5a973e018e5a38e61e5e3908ddfb27fc19c14162493c07c2f35600e",
+        "vendor/f94ee26026875f7e25f8b7f8543fb5485563016748f171a91cb98d2a65812d3c"
+      ],
+      "note": "The runc archive includes the 22 dependencies in the binary metadata at the same versions in vendor/modules.txt.",
+      "paths": [
+        "alpine/distfiles/v3.25/runc-1.6.1.tar.gz",
+        "alpine/recipes/community/runc-865a47a5f2f55d39361aae0d1b0dd869abfcf9da.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "vendor/e75afeda697468f3dea525a6cb7672a6326c0bfb8cfd42a3cdaccec8c481764f",
+        "vendor/f1c313883a9b8c6a55a86e7b7e181b41d67ab6ecd0cb73a6f2f7a27480d72cde"
+      ],
+      "note": "All 209 module versions recorded by the plugin match the Buildx vendor/modules.txt.",
+      "paths": [
+        "alpine/distfiles/v3.25/buildx-0.39.1.tar.gz",
+        "alpine/recipes/community/docker-cli-buildx-4025a1540ad42f9fdd805235cb276d029cea9056.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "build-downloads/alpine/community/docker/39e14de41663c6d3537f19962a98ac6b73902bac"
+      ],
+      "note": "The two dynbinary builds use the vendor trees included with Moby and the CLI. Man pages use the same sources.",
+      "paths": [
+        "alpine/distfiles/v3.25/cli-29.10.2.tar.gz",
+        "alpine/distfiles/v3.25/moby-29.10.2.tar.gz",
+        "alpine/recipes/community/docker-39e14de41663c6d3537f19962a98ac6b73902bac.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "build-downloads/alpine/community/docker-cli-buildx/4025a1540ad42f9fdd805235cb276d029cea9056"
+      ],
+      "note": "The CLI plugin builds from the included vendor tree.",
+      "paths": [
+        "alpine/distfiles/v3.25/buildx-0.39.1.tar.gz",
+        "alpine/recipes/community/docker-cli-buildx-4025a1540ad42f9fdd805235cb276d029cea9056.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "build-downloads/alpine/community/docker-cli-compose/f4ce2950cf472bb1cf49df620ec5aa84d349f55c"
+      ],
+      "note": "The 109 linked module versions per architecture have h1 checksums in the Go inventory. Their verified zips are under modules/.",
+      "paths": [
+        "alpine/distfiles/v3.25/docker-cli-compose-5.8.1.tar.gz",
+        "alpine/recipes/community/docker-cli-compose-f4ce2950cf472bb1cf49df620ec5aa84d349f55c.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "build-downloads/alpine/community/containerd/7555a89df9bc5a6cf8d4c7dd6ee38ccab0390305"
+      ],
+      "note": "The recipe uses go mod tidy. The 125 containerd and 30 shim dependencies per architecture have h1 checksums in the Go inventory. Their verified zips are under modules/.",
+      "paths": [
+        "alpine/distfiles/v3.25/containerd-2.4.4.tar.gz",
+        "alpine/recipes/community/containerd-7555a89df9bc5a6cf8d4c7dd6ee38ccab0390305.tar.gz",
+        "records/alpine-go.json"
+      ]
+    },
+    {
+      "items": [
+        "build-downloads/alpine/main/busybox/4d62dac8d4f41291a4424ce7bc29773a53d72336"
+      ],
+      "note": "APKBUILD requests net for check(), which runs the test suite. The build itself uses the local patches and pinned upstream tarball. Static linkage is tracked separately.",
+      "paths": [
+        "alpine/distfiles/v3.25/busybox-1.38.0.tar.bz2",
+        "alpine/recipes/main/busybox-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "notices/alpine/main/alpine-base/23591324c1a3658d08c79dbf8ddda4dec89627a4"
+      ],
+      "note": "The MIT recipe generates the distribution identification files. The other packages it selects have their own recipes and terms.",
+      "paths": [
+        "alpine/recipes/main/alpine-base-23591324c1a3658d08c79dbf8ddda4dec89627a4.tar.gz",
+        "LICENSES/MIT.txt"
+      ]
+    },
+    {
+      "items": [
+        "notices/alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0"
+      ],
+      "note": "The MIT recipe includes the public keys as data. Preserve the complete recipe and the names of the keys.",
+      "paths": [
+        "alpine/recipes/main/alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+        "LICENSES/MIT.txt"
+      ]
+    },
+    {
+      "items": [
+        "notices/alpine/main/alpine-baselayout/5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65"
+      ],
+      "note": "The layout recipe identifies GPL-2.0-only. Its services and protocols files match etc/services and etc/protocols in Debian netbase 6.4 byte for byte. Retain the data headers and netbase/debian/copyright.",
+      "paths": [
+        "alpine/recipes/main/alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+        "additions/netbase_6.4.tar.xz",
+        "additions/netbase-copyright.txt",
+        "LICENSES/GPL-2.0-only.txt",
+        "alpine/distfiles/v3.25/services-6.4",
+        "alpine/distfiles/v3.25/protocols-6.4"
+      ]
+    },
+    {
+      "items": [
+        "notices/alpine/main/ca-certificates/1c5642bff0a86736a8ae3a78f13977867add64ff"
+      ],
+      "note": "The certificate data carries the Mozilla notice. Keep the MPL and MIT terms with the original notices in the certificate data and the C sources, and the curl notice with mk-ca-bundle.pl.",
+      "paths": [
+        "alpine/recipes/main/ca-certificates-1c5642bff0a86736a8ae3a78f13977867add64ff.tar.gz",
+        "alpine/distfiles/v3.25/ca-certificates-20261020.tar.bz2",
+        "LICENSES/MIT.txt",
+        "LICENSES/MPL-2.0.txt",
+        "LICENSES/curl.txt"
+      ]
+    },
+    {
+      "items": [
+        "build-downloads/runtime/main/rust/74b3632135628cbf6fde6bd4d96d8356ccfe7cf2"
+      ],
+      "note": "The recipe allows network access for crates. The compiler configuration enables locked dependencies and vendoring. The Rust source archive contains the library and vendor trees, and the recipe includes the downstream patches. Build the library with these inputs. The libpathrs recipe has its own vendored crates.",
+      "paths": [
+        "alpine/distfiles/v3.25/libpathrs-0.2.6.tar.xz",
+        "alpine/distfiles/v3.25/libpathrs-0.2.6.vendor.tar.zst",
+        "runtime/distfiles/v3.25/rustc-1.99.1-src.tar.xz",
+        "runtime/recipes/main/rust-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "static-code/a98a635cbbf4f855b3d5cdd37e05677d4fbebd961811f6126e0f6e04fc2f425c"
+      ],
+      "note": "Both architectures use Go 1.27.4 and 1.27.5. Use alpine-go.json to match each program to its release. The aports Go recipe and patch files at the containerd, runc and Engine commits match for 1.27.5. The Compose and Buildx commits have identical Go inputs for 1.27.4. Both libpathrs libraries identify Rust revision 58cf8f9c35b355199727627d07ae34a4e2846d67 (1.99.1). Use the matching Rust library and the vendored crates. Both static tini binaries identify GCC 15.2.0. The GCC recipe here is for the installed libgcc 15.2.0-r9. The aports tree at the tini commit instead lists GCC 15.1.1_git20250726-r0. The binary strings do not identify the original Alpine compiler package revision. The matching aports snapshot provides musl 1.2.5-r17, distinct from the installed musl 1.2.6. For BusyBox use the utmps and skalibs sources at its recipe commit. These snapshots identify build inputs available at that revision. They do not establish the original builder state or a byte-identical rebuild.",
+      "paths": [
+        "records/alpine-go.json",
+        "records/runtime.json",
+        "alpine/recipes/community/libpathrs-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2.tar.gz",
+        "alpine/recipes/community/tini-494a61016db8d643534788c47f074935ef2e6035.tar.gz",
+        "alpine/recipes/main/gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+        "go/go1.27.4.src.tar.gz",
+        "go/go1.27.5.src.tar.gz",
+        "runtime/recipes/community/go-39e14de41663c6d3537f19962a98ac6b73902bac.tar.gz",
+        "runtime/recipes/community/go-4025a1540ad42f9fdd805235cb276d029cea9056.tar.gz",
+        "runtime/recipes/main/musl-494a61016db8d643534788c47f074935ef2e6035.tar.gz",
+        "runtime/recipes/main/rust-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2.tar.gz",
+        "runtime/recipes/main/skalibs-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz",
+        "runtime/recipes/main/utmps-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz"
+      ]
+    }
+  ]
+}

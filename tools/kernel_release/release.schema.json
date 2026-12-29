@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "xetaplex guest image release, schema 1",
+  "description": "Structure of release.json. The README lists rules that JSON Schema cannot express.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "repository",
+    "tag",
+    "sourceCommit",
+    "kernelVersion",
+    "revision",
+    "createdAt",
+    "guestAbi",
+    "images",
+    "sources",
+    "withdrawnTags"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "repository": {
+      "const": "xetadyne/xetaplex"
+    },
+    "tag": {
+      "$ref": "#/$defs/tag"
+    },
+    "sourceCommit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "kernelVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,4})(\\.(0|[1-9][0-9]{0,4})){2}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 999999999
+    },
+    "createdAt": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "guestAbi": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "images": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/image"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/sourceSet"
+      }
+    },
+    "withdrawnTags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/tag"
+      }
+    }
+  },
+  "$defs": {
+    "tag": {
+      "type": "string",
+      "pattern": "^kernel-(0|[1-9][0-9]{0,4})(\\.(0|[1-9][0-9]{0,4})){2}-xetaplex\\.[1-9][0-9]{0,8}$"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z.+~-]{0,63}$"
+    },
+    "fileSize": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "sourceId": {
+      "enum": [
+        "kernel",
+        "alpine",
+        "debian",
+        "kubernetes"
+      ]
+    },
+    "extent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "offset",
+        "size",
+        "sha256"
+      ],
+      "properties": {
+        "offset": {
+          "type": "integer",
+          "minimum": 1048576,
+          "maximum": 68719476736,
+          "multipleOf": 1048576
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 68719476736
+        },
+        "sha256": {
+          "$ref": "#/$defs/digest"
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "cpu",
+        "name",
+        "size",
+        "sha256",
+        "rawSize",
+        "rawSha256",
+        "kernelRelease",
+        "distro",
+        "distroVersion",
+        "kernel",
+        "initramfs",
+        "sourceSets"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "utility",
+            "container",
+            "kubernetes",
+            "debian"
+          ]
+        },
+        "cpu": {
+          "enum": [
+            "amd64",
+            "arm64"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^xetaplex-(utility|container|kubernetes|debian)-(amd64|arm64)\\.img\\.zst$"
+        },
+        "size": {
+          "$ref": "#/$defs/fileSize"
+        },
+        "sha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "rawSize": {
+          "type": "integer",
+          "minimum": 1048576,
+          "maximum": 68719476736,
+          "multipleOf": 1048576
+        },
+        "rawSha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "kernelRelease": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,4})(\\.(0|[1-9][0-9]{0,4})){2}-xetaplex\\.[1-9][0-9]{0,8}$"
+        },
+        "distro": {
+          "enum": [
+            "alpine",
+            "debian"
+          ]
+        },
+        "distroVersion": {
+          "$ref": "#/$defs/version"
+        },
+        "runtimeVersion": {
+          "$ref": "#/$defs/version"
+        },
+        "kernel": {
+          "$ref": "#/$defs/extent",
+          "properties": {
+            "size": {
+              "maximum": 268435456
+            }
+          }
+        },
+        "initramfs": {
+          "$ref": "#/$defs/extent",
+          "properties": {
+            "size": {
+              "maximum": 1073741824
+            }
+          }
+        },
+        "rootPartition": {
+          "const": 3
+        },
+        "sourceSets": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/sourceId"
+          }
+        }
+      }
+    },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "size",
+        "sha256"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^sources-(kernel|alpine|debian|kubernetes)\\.tar\\.zst(\\.part[0-9]{3})?$"
+        },
+        "size": {
+          "$ref": "#/$defs/fileSize"
+        },
+        "sha256": {
+          "$ref": "#/$defs/digest"
+        }
+      }
+    },
+    "sourceSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "size",
+        "sha256",
+        "parts"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 999,
+          "items": {
+            "$ref": "#/$defs/part"
+          }
+        }
+      }
+    }
+  }
+}

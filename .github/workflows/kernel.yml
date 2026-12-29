@@ -1,0 +1,75 @@
+# SPDX-License-Identifier: MIT
+name: Build and boot Linux
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - cpu: amd64
+            runner: ubuntu-24.04
+            emulator: qemu-system-x86
+          - cpu: arm64
+            runner: ubuntu-24.04-arm
+            emulator: qemu-system-arm
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 100
+    env:
+      CPU: ${{ matrix.cpu }}
+      EMULATOR: ${{ matrix.emulator }}
+      LC_ALL: C
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Prepare native compiler and emulator
+        run: |
+          uname -m
+          test "$(dpkg --print-architecture)" = "$CPU"
+          # Use only the runner's signed Ubuntu distribution repositories.
+          ubuntu=/etc/apt/sources.list.d/ubuntu.sources
+          test -s "$ubuntu"
+          sources=(-o "Dir::Etc::sourcelist=$ubuntu" -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${sources[@]}" update
+          sudo apt-get "${sources[@]}" install --no-install-recommends -y \
+            bc bison flex libelf-dev libssl-dev dwarves cpio zstd \
+            gcc-13-plugin-dev busybox-static "$EMULATOR"
+          gcc --version
+          pahole --version
+          df -h "$RUNNER_TEMP"
+      - name: Verify Linux and the patch series
+        run: |
+          python3 components/xetafs-direct/scripts/test_source.py
+          python3 components/xetafs-sync/scripts/check-build.py self-test
+          python3 kernel/build.py fetch "$RUNNER_TEMP/inputs"
+      - name: Build the matched kernel and modules
+        run: |
+          python3 -u kernel/build.py build "$CPU" \
+            "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/native"
+      - name: Check a networkless guest
+        run: sh kernel/test.sh "$RUNNER_TEMP/native/payload"
+      - name: Collect matching sources and build instructions
+        run: |
+          mkdir result
+          cp -r "$RUNNER_TEMP/native/payload" result/
+          mv "$RUNNER_TEMP/inputs" result/inputs
+          git archive --format=tar.gz --prefix=xetaplex/ -o result/xetaplex.tar.gz HEAD
+          git rev-parse HEAD > result/commit
+          dpkg-query -W > result/packages.tsv
+          cd result
+          sha256sum inputs/* payload/* xetaplex.tar.gz commit packages.tsv > SHA256SUMS
+      - name: Retain each tested payload and its complete kernel source
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: linux-${{ matrix.cpu }}
+          path: result/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14

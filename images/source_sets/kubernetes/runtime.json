@@ -1,0 +1,343 @@
+{
+  "candidateInputs": [
+    "community/libselinux/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/btrfs-progs/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/gcc/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/libcap/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/libseccomp/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/linux-headers/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/musl/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/sqlite/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/zlib/ef6414a7c503e2caa8afb933bc598b7861aea1db",
+    "main/zstd/ef6414a7c503e2caa8afb933bc598b7861aea1db"
+  ],
+  "files": {
+    "distfiles/v3.24/btrfs-progs-v6.17.1.tar.xz": {
+      "sha256": "a4be0a6ebb3c476427fb5d97b2cf027b0ccdb6b0c55ff16323320c1e8cb77658",
+      "sha512": "7723dd924025e7d6d6cfa081dcbe86bfe86cc6f226c8eb7317d86871864807257bd96c19c715b819e76125b33b90100f6897f4eb665d8414f30a3aa7a5aba631",
+      "size": 4964964
+    },
+    "distfiles/v3.24/ca-certificates-20260611.tar.bz2": {
+      "sha256": "32ca73f2e81e2b88dc614f12e1ee04a82b1ec5a8e29d9f359ddf8905a0afcbb0",
+      "sha512": "f473a1111eb508ef5d1096489479dba07db6b0d76ef2b900b3473933d57419429061d83e9c1e881ab61c4b0f17c64859ec74d670da6fc1d83d9b0fa73e1b7d8d",
+      "size": 226096
+    },
+    "distfiles/v3.24/gcc-15.2.0.tar.xz": {
+      "sha256": "438fd996826b0c82485a29da03a72d71d6e3541a83ec702df4271f6fe025d24e",
+      "sha512": "89047a2e07bd9da265b507b516ed3635adb17491c7f4f67cf090f0bd5b3fc7f2ee6e4cc4008beef7ca884b6b71dffe2bb652b21f01a702e17b468cca2d10b2de",
+      "size": 101056276
+    },
+    "distfiles/v3.24/libcap-2.78.tar.xz": {
+      "sha256": "0d621e562fd932ccf67b9660fb018e468a683d7b827541df27813228c996bb11",
+      "sha512": "a156a8708dd59f13400f701f4e1ddc81f915fe4e7b32f93a328f7d6f030b7a004fb985fa9ac60812dfffeb8ad860d2e1f59895485497350250efd9378682626b",
+      "size": 201040
+    },
+    "distfiles/v3.24/libseccomp-2.6.1.tar.gz": {
+      "sha256": "501f66c667225d53791b97e1d7cf85ab764c297d04881f60f38f451c4b0ee1be",
+      "sha512": "468404874ee013177f048611a4fefef87f4ee01b83d991f8bf9026c8fdb8506badd613e0355ad8222c5a7f51162b6829de6d72fc53222a56e0e123d5e85f73c4",
+      "size": 656231
+    },
+    "distfiles/v3.24/libselinux-3.10.tar.gz": {
+      "sha256": "1ef216c5b56fb7e0a51cd2909787a175a17ee391e0467894807873539ebe766b",
+      "sha512": "5783f737675eb94e0bdff082013589e5bddfa0669a357df185eb89f4f88cec8b90779e86c4b17b58f5c248175da0208c80cc2642046e348c7384dd799f1ba4c1",
+      "size": 205800
+    },
+    "distfiles/v3.24/linux-7.0.tar.xz": {
+      "sha256": "bb7f6d80b387c757b7d14bb93028fcb90f793c5c0d367736ee815a100b3891f0",
+      "sha512": "8c85b708342f8f09ca25b2234b22e93b62b144a9ef919fbb21827f52fa47498e778c79db1559524dd7fb360f95b2ce174171443c1859656c281be41d2b6c5a0b",
+      "size": 157143652
+    },
+    "distfiles/v3.24/musl-1.2.6.tar.gz": {
+      "sha256": "d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a",
+      "sha512": "1adad96eddb3a2eb0cacb3e363b0046568925fcdd75cf8b0503f2139df1f693d64730779ca0ce8131b7624ab2d37f4247bb1d3393c523de6e30d2b1d7732555c",
+      "size": 1082499
+    },
+    "distfiles/v3.24/skalibs-2.14.5.0.tar.gz": {
+      "sha256": "d8d9ec756b112ab6d4a9896ba0f53aca92559bc90aeaccd53ed8177e6e159764",
+      "sha512": "a14801ec44cfc302b17265184f82f06032b429d82adac7f7e870cf740ff3712d33cd47802ca0bf803b151719a86130976da331e514bc446ad81ffad1af37c49a",
+      "size": 258973
+    },
+    "distfiles/v3.24/sqlite-autoconf-3530400.tar.gz": {
+      "sha256": "0e9483900e92cd5de8fd48d16bf9200145a61f7fd5be542a5ac81d8a9516eb9c",
+      "sha512": "c24374e9393a943157f533f96e89e6c5743e5f5aad169d8393cff3088ca5ccbe5cc0561681ace49c349d0fe402298ee2624d319f422967247ce0792e3b3aa01e",
+      "size": 3283177
+    },
+    "distfiles/v3.24/sqlite-src-3530400.zip": {
+      "sha256": "d18fa15aec74d8c17e1463f861095adc01b5ad190256acb4f91d22f0368d232b",
+      "sha512": "4530f39a68e4e32460fc2656bc3ad9d8d73394390cb5c6668ff0755cb50d39219035677994d65078ad45ad126256c8c4e6a91afc5fcbc321883c805b11e7754e",
+      "size": 14557315
+    },
+    "distfiles/v3.24/utmps-0.1.3.2.tar.gz": {
+      "sha256": "b114d56aecac89c05cb4c0ed33c6388a02114b09de9cce384ab9b8a934698668",
+      "sha512": "2fbb3b26f58ea7b0d732a4d0f9e1638f510693a43599846b58bc2cf68ce491833c33b7afe15a28a47acfac9a907b02792e0d435a24cc14f0ac33219f873a5042",
+      "size": 35140
+    },
+    "distfiles/v3.24/zlib-1.4.tar.gz": {
+      "sha256": "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584",
+      "sha512": "13f02285da85956ff722d814695b96807aff7a511ebf4b6d98cf708c353920666093cc18b6653cd7992c8e75c103f7b4baf2de3a105c2db9dcd62bab2c940859",
+      "size": 1507140
+    },
+    "distfiles/v3.24/zstd-1.6.0.tar.gz": {
+      "sha256": "289bb207935e5b4f241239f9832e665fa6b9636c3f87f479e125371e13842b8e",
+      "sha512": "da2c039eae103c6c4d1be89601af5a097b46d1598d4b749fe10903b78c5eb797c820869eaa2ef4f4694e70d5f01a44621cd2a0a12050ef69b3e0e4b7e3fcc309",
+      "size": 2583537
+    },
+    "recipes/community/libselinux-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "5fa1e2fd0b3fe9acbcc03a7607a74a757f6146f86dc914acfb9f76d76d1be43b",
+      "sha512": "b5aee8ce97711805723772a85c8366ddf2ef2c3dce09ccc0d3a05f79c625dcaebaf53433cd40d3de6b771a2f5b61dabf499fa782d212923985cb49f166c79314",
+      "size": 1343
+    },
+    "recipes/main/btrfs-progs-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "020a1f841fe11e068eb1e74b9304fa7486b0e07b2d38b0b54f8c9265d3d878a3",
+      "sha512": "c44abef78dee65d055fa6f43bd6ad6aa6ebd1aa374d55beb50546a3bda0542c004eebcab4ca47934cd0fb3c3f6fde02045e93d2144c65d57f1a2cf99360165e8",
+      "size": 2233
+    },
+    "recipes/main/ca-certificates-e41cbd2ae991adfe8df298ba8e8e777e90bd0e03.tar.gz": {
+      "sha256": "68d52edf575f6b0730ca7ea793857bf529df4d04a35993ee9e755fda193f49a1",
+      "sha512": "fb3bbc074ca684ef6d1de222b22bf2dc55b073cee686a0f41a91866599cedc58bb497408e257d5564ea37d1cabdab9e3fe0e10bc12e0826758eebf0741a660a5",
+      "size": 1631
+    },
+    "recipes/main/gcc-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "3f4deca46b5bfc7d296df0fc1d04776f88647168fcc207ec90d13526c0e6995c",
+      "sha512": "a4f070da814a59dfaa6d3e3353f7228abae0485c4d9c24dcbfa5efa6ca74678b8a488f6987973ee991dd6ff12659cf0bf886387ce7ec27bbf045e823ce86ceb6",
+      "size": 44577
+    },
+    "recipes/main/libcap-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "894c2e824db03816662aee13cc864f9435bd5fb152e7e06de5f8078e4e20920a",
+      "sha512": "64e1097c3ab15f073c6f58a05fa3464faa0255936674146b4f1bc6fd43cc255b7c0bed10b390b8c86424d9eda7823a14f79043ee72fdd1f1c21e977d15547029",
+      "size": 1272
+    },
+    "recipes/main/libseccomp-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "109561f1c68799f1c4bb74e3171d1637b04bde066a9845fb3f334b5e34f74109",
+      "sha512": "6f6256f19934fe9097fcb05ebdf9fa1a9b0b5174618def353911d0da2a2355942700cf0b02d7b9d9e9dc4327dc9eb958b3d211ab8307305fd98dee51d2e72248",
+      "size": 2224
+    },
+    "recipes/main/linux-headers-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "4e27466e822d5359b5b7e2ad48d3cc9ab868c2ccda6039bc942062591b686deb",
+      "sha512": "d6b3d1810b2bff85d6b1ad39b2365d4e5be30a2fa1707fa219f63a2ed1daca4ace3a4070e164f41e5e7002da533de8b7fdfe8a45db4b3cbb76e664ef2ebc5306",
+      "size": 3276
+    },
+    "recipes/main/musl-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "759ac7044956c0d015983d16ef2be4f68dc0d172b35b89db398efd838b55cb60",
+      "sha512": "5e52a647967ce39ceb2e158ff27a40505f9e62c4fa79058e5456ec6119766eca9f022c30d9dfd773de2fcd5a00cbb033b03e5c58150b3d9311c63f286cb30cc2",
+      "size": 18991
+    },
+    "recipes/main/skalibs-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz": {
+      "sha256": "bf0312d70252983fdd9cff3f5b69b2343b6d47761a9e8af8b72b5ad2ee94c1d5",
+      "sha512": "4b7439f278dcb0fa3933707917c106a6c0ba739a061abd2d607183b15b028e5d39b7101351e2c29756f55abc499917509a9cb40d19113416e756cf811c1f48ca",
+      "size": 1062
+    },
+    "recipes/main/sqlite-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "f5ec58a4320b9b813a8bb33289e24c2b1a0df622f13d1721f0bef9fe2b1227f0",
+      "sha512": "50a9fce9357c8f0a5813d81168e8053c31c4b4c39c8bad672b00f87d89904f11a5753cc74762958343f47b42f54be6af098eab63b40e0dc09031728b69c004c4",
+      "size": 1860
+    },
+    "recipes/main/utmps-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz": {
+      "sha256": "a163e71ce1e062fc8118b7de1a7b723086daf216012c4b6318e3a112233bff4f",
+      "sha512": "a42dbffb7066eca9ee4238b06e52b0d509e0998ace638421f049e1c20b9908514ebe14ca5ab2e111d5890c5f5360ce4806732c17282527a1eab5f6e13841bdbc",
+      "size": 3361
+    },
+    "recipes/main/zlib-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "ee8c787a130fd1388867b1023364e010f9fee34e5bd38c7880cb196badb20861",
+      "sha512": "11ae500392dcefa4504d5d62a5fede7046b0350f261fef92e2a08def7d7eea4d47b3dceb1c45a5738852494af0318c212267dfa3acbc418719a7d6a471a8f8bb",
+      "size": 852
+    },
+    "recipes/main/zstd-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz": {
+      "sha256": "83594ec27299a7aed502cd9a637bf2ddf6b49599033ff82b09bc45a4e21f4408",
+      "sha512": "cd35359adf9077a6e326ada3cc76419c69b98bbe194480ed890036acafd40921672c3d5bf652cb32c71845505d9707a42d84c93f10885374b13b6b533eb4ddd0",
+      "size": 2041
+    }
+  },
+  "sources": {
+    "community/libselinux/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/community/libselinux-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-community-libselinux/community/libselinux/",
+      "inputs": {
+        "lfs64.patch": "recipe",
+        "libselinux-3.10.tar.gz": "distfiles/v3.24/libselinux-3.10.tar.gz"
+      },
+      "network_build": false,
+      "recipe_version": "3.10-r1"
+    },
+    "main/btrfs-progs/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/btrfs-progs-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-btrfs-progs/main/btrfs-progs/",
+      "inputs": {
+        "btrfs-progs-v6.17.1.tar.xz": "distfiles/v3.24/btrfs-progs-v6.17.1.tar.xz",
+        "btrfs-scan.initd": "recipe",
+        "remove-sphinx_rtd_theme.patch": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "6.17.1-r1"
+    },
+    "main/ca-certificates/e41cbd2ae991adfe8df298ba8e8e777e90bd0e03": {
+      "archive": "recipes/main/ca-certificates-e41cbd2ae991adfe8df298ba8e8e777e90bd0e03.tar.gz",
+      "directory": "aports-e41cbd2ae991adfe8df298ba8e8e777e90bd0e03-e41cbd2ae991adfe8df298ba8e8e777e90bd0e03-main-ca-certificates/main/ca-certificates/",
+      "inputs": {
+        "ca-certificates-20260611.tar.bz2": "distfiles/v3.24/ca-certificates-20260611.tar.bz2"
+      },
+      "network_build": false,
+      "recipe_version": "20260611-r0"
+    },
+    "main/gcc/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/gcc-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-gcc/main/gcc/",
+      "inputs": {
+        "0001-LoongArch-Only-allow-valid-binary-op-when-optimize-c.patch": "recipe",
+        "0001-posix_memalign.patch": "recipe",
+        "0001-tree-object-size.cc-Fix-assert-constant-offset-in-ch.patch": "recipe",
+        "0002-gcc-poison-system-directories.patch": "recipe",
+        "0003-specs-turn-on-Wl-z-now-by-default.patch": "recipe",
+        "0004-Turn-on-D_FORTIFY_SOURCE-2-by-default-for-C-C-ObjC-O.patch": "recipe",
+        "0005-On-linux-targets-pass-as-needed-by-default-to-the-li.patch": "recipe",
+        "0006-Enable-Wformat-and-Wformat-security-by-default.patch": "recipe",
+        "0007-Enable-Wtrampolines-by-default.patch": "recipe",
+        "0008-gcc-disable-SSP-on-ffreestanding-nostdlib-and-nodefa.patch": "recipe",
+        "0009-gcc-params-set-default-ssp-buffer-size-to-4.patch": "recipe",
+        "0010-Ensure-that-msgfmt-doesn-t-encounter-problems-during.patch": "recipe",
+        "0011-Don-t-declare-asprintf-if-defined-as-a-macro.patch": "recipe",
+        "0012-libiberty-copy-PIC-objects-during-build-process.patch": "recipe",
+        "0013-libgcc_s.patch": "recipe",
+        "0014-nopie.patch": "recipe",
+        "0015-ada-fix-shared-linking.patch": "recipe",
+        "0016-build-fix-CXXFLAGS_FOR_BUILD-passing.patch": "recipe",
+        "0017-add-fortify-headers-paths.patch": "recipe",
+        "0018-Alpine-musl-package-provides-libssp_nonshared.a.-We-.patch": "recipe",
+        "0019-DP-Use-push-state-pop-state-for-gold-as-well-when-li.patch": "recipe",
+        "0020-aarch64-disable-multilib-support.patch": "recipe",
+        "0021-s390x-disable-multilib-support.patch": "recipe",
+        "0022-ppc64-le-disable-multilib-support.patch": "recipe",
+        "0023-x86_64-disable-multilib-support.patch": "recipe",
+        "0024-riscv-disable-multilib-support.patch": "recipe",
+        "0025-always-build-libgcc_eh.a.patch": "recipe",
+        "0026-ada-libgnarl-remove-use-of-glibc-specific-pthread_rw.patch": "recipe",
+        "0027-ada-libgnarl-use-posix_openpt-instead-of-glibc-speci.patch": "recipe",
+        "0028-ada-libgnarl-adaint-fix-sched.h-inclusion-for-musl.patch": "recipe",
+        "0029-configure-Add-enable-autolink-libatomic-use-in-LINK_.patch": "recipe",
+        "0030-configure-fix-detection-of-atomic-builtins-in-libato.patch": "recipe",
+        "0031-libstdc-do-not-throw-exceptions-for-non-C-locales-on.patch": "recipe",
+        "0032-gdc-unconditionally-link-libgphobos-against-libucont.patch": "recipe",
+        "0033-druntime-link-against-libucontext-on-all-platforms.patch": "recipe",
+        "0034-libgnat-time_t-is-always-64-bit-on-musl-libc.patch": "recipe",
+        "0035-libphobos-do-not-use-LFS64-symbols.patch": "recipe",
+        "0036-libgo-fix-lfs64-use.patch": "recipe",
+        "0037-loongarch-disable-multilib-support.patch": "recipe",
+        "0038-static-PIE-ensure-static-reaches-the-linker.patch": "recipe",
+        "0039-except-Don-t-use-the-cached-value-of-the-gcc_except_.patch": "recipe",
+        "0040-ada-libgnat-use-stub-symbolic-module-name-functions.patch": "recipe",
+        "0041-ada-libgnat-recognize-linux-musleabi-and-linux-muslg.patch": "recipe",
+        "0042-libsanitizer-struct_sock_fprog_sz.patch": "recipe",
+        "gcc-15.2.0.tar.xz": "distfiles/v3.24/gcc-15.2.0.tar.xz"
+      },
+      "network_build": false,
+      "recipe_version": "15.2.0-r5"
+    },
+    "main/libcap/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/libcap-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-libcap/main/libcap/",
+      "inputs": {
+        "libcap-2.78.tar.xz": "distfiles/v3.24/libcap-2.78.tar.xz"
+      },
+      "network_build": false,
+      "recipe_version": "2.78-r0"
+    },
+    "main/libseccomp/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/libseccomp-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-libseccomp/main/libseccomp/",
+      "inputs": {
+        "busybox.patch": "recipe",
+        "libseccomp-2.6.1.tar.gz": "distfiles/v3.24/libseccomp-2.6.1.tar.gz",
+        "py-shared.patch": "recipe",
+        "remove-redefinition-prctl.patch": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "2.6.1-r0"
+    },
+    "main/linux-headers/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/linux-headers-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-linux-headers/main/linux-headers/",
+      "inputs": {
+        "0003-remove-inclusion-of-sysinfo.h-in-kernel.h.patch": "recipe",
+        "linux-7.0.tar.xz": "distfiles/v3.24/linux-7.0.tar.xz",
+        "revert-broken-uapi.patch": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "7.0.0-r1"
+    },
+    "main/musl/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/musl-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-musl/main/musl/",
+      "inputs": {
+        "0001-add-stub-for-pthread_mutexattr_setprioceiling.patch": "recipe",
+        "CVE-2026-107891.patch": "recipe",
+        "CVE-2026-40200.patch": "recipe",
+        "CVE-2026-6042.patch": "recipe",
+        "__stack_chk_fail_local.c": "recipe",
+        "fix-loongarch64-zero-len-extcontext.patch": "recipe",
+        "getconf.c": "recipe",
+        "getent.c": "recipe",
+        "handle-aux-at_base.patch": "recipe",
+        "iconv.c": "recipe",
+        "ldconfig": "recipe",
+        "musl-1.2.6.tar.gz": "distfiles/v3.24/musl-1.2.6.tar.gz"
+      },
+      "network_build": false,
+      "recipe_version": "1.2.6-r3"
+    },
+    "main/skalibs/c3ef5d10e6ef6528852c51f0564963e2f8c1be19": {
+      "archive": "recipes/main/skalibs-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz",
+      "directory": "aports-c3ef5d10e6ef6528852c51f0564963e2f8c1be19-c3ef5d10e6ef6528852c51f0564963e2f8c1be19-main-skalibs/main/skalibs/",
+      "inputs": {
+        "skalibs-2.14.5.0.tar.gz": "distfiles/v3.24/skalibs-2.14.5.0.tar.gz"
+      },
+      "network_build": false,
+      "recipe_version": "2.14.5.0-r0"
+    },
+    "main/sqlite/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/sqlite-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-sqlite/main/sqlite/",
+      "inputs": {
+        "sqlite-autoconf-3530400.tar.gz": "distfiles/v3.24/sqlite-autoconf-3530400.tar.gz",
+        "sqlite-src-3530400.zip": "distfiles/v3.24/sqlite-src-3530400.zip"
+      },
+      "network_build": false,
+      "recipe_version": "3.53.4-r0"
+    },
+    "main/utmps/c3ef5d10e6ef6528852c51f0564963e2f8c1be19": {
+      "archive": "recipes/main/utmps-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz",
+      "directory": "aports-c3ef5d10e6ef6528852c51f0564963e2f8c1be19-c3ef5d10e6ef6528852c51f0564963e2f8c1be19-main-utmps/main/utmps/",
+      "inputs": {
+        "btmpd.initd": "recipe",
+        "btmpd.logrotate": "recipe",
+        "setup-utmp": "recipe",
+        "utmp-init.initd": "recipe",
+        "utmp-prepare.initd": "recipe",
+        "utmpd.initd": "recipe",
+        "utmps-0.1.3.2.tar.gz": "distfiles/v3.24/utmps-0.1.3.2.tar.gz",
+        "wtmpd.initd": "recipe",
+        "wtmpd.logrotate": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "0.1.3.2-r0"
+    },
+    "main/zlib/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/zlib-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-zlib/main/zlib/",
+      "inputs": {
+        "zlib-1.4.tar.gz": "distfiles/v3.24/zlib-1.4.tar.gz"
+      },
+      "network_build": false,
+      "recipe_version": "1.4-r0"
+    },
+    "main/zstd/ef6414a7c503e2caa8afb933bc598b7861aea1db": {
+      "archive": "recipes/main/zstd-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "directory": "aports-ef6414a7c503e2caa8afb933bc598b7861aea1db-ef6414a7c503e2caa8afb933bc598b7861aea1db-main-zstd/main/zstd/",
+      "inputs": {
+        "fix-32bit-multithread-tests_patch": "recipe",
+        "zstd-1.6.0.tar.gz": "distfiles/v3.24/zstd-1.6.0.tar.gz"
+      },
+      "network_build": false,
+      "recipe_version": "1.6.0-r1"
+    }
+  }
+}

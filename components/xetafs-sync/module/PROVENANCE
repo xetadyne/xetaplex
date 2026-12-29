@@ -1,0 +1,110 @@
+xetafs module provenance
+========================
+
+xetadyne modified Ubuntu shiftfs to produce xetafs. The original module
+credits are retained in xetafs.c and reproduced here.
+
+- James Bottomley
+- Seth Forshee <seth.forshee@canonical.com>
+- Christian Brauner <christian.brauner@ubuntu.com>
+
+The module and xetafsd bridge are GPL-2.0-only. See ../COPYING.
+The xetadyne arbitration vectors in ../tests/guest-link-v1.jsonl
+are available under the MIT License. See ../LICENSE-MIT.
+
+Base source
+-----------
+
+- Project: Ubuntu kernel shiftfs
+- Path: fs/shiftfs.c
+- Source URL:
+  https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/mantic/plain/fs/shiftfs.c?id=b383a8836e60cce0531fb5d1efd2c468bf0069d1
+- Branch head recorded by Linux 6.12 port: b383a8836e60cce0531fb5d1efd2c468bf0069d1
+- Original line count: 2,203
+- Original SHA-256:
+  9c9224ea099ab4b9c54b5e33f918a6c3052d595e92b3c98aaef8f32336b33fa4
+
+Modification dates
+------------------
+
+Dates in 2026 (MM-DD, including author and commit dates)
+
+- xetafs.c: 07-05, 07-07, 07-18, 08-12, 08-14, 09-05, 09-22, 09-23,
+  10-07, 10-09, 11-26, 11-27, 11-28, 12-01, 12-02, 12-04, 12-05,
+  12-09, 12-16, 12-17, 12-23, 12-27.
+- PROVENANCE: 07-05, 07-18, 08-12, 09-05, 09-22, 09-23, 10-09, 11-26,
+  11-27, 11-28, 12-01, 12-09, 12-16, 12-17, 12-23, 12-27.
+
+The latest two revisions
+
+- 2026-12-23: updated notices, provenance and source comments in both
+  files. Updated xetafs.c so the stacking layer refreshes cached I/O
+  flags when it forwards a status change. Clearing append mode now
+  permits a write at the selected offset. The update preserves unrelated
+  backing file flags, so differences in access-time flags no longer
+  cause an I/O error during sync, reads or writes.
+- 2026-12-27: made the arbitration directory configurable in xetafs.c.
+  The new lockroot mount option names one directory directly below the
+  mount root. A mount must supply lockroot and lockpaths together or
+  neither. Exclusive creates outside that directory stay local. Updated
+  this record to identify the separate license for the arbitration test
+  vectors and to describe only changes present in this source.
+
+Changes from shiftfs
+--------------------
+
+Some of the dated revisions changed code that is no longer in this
+source. This list describes the changes that remain.
+
+Kernel interfaces
+
+- Renamed the filesystem, module, symbols and mount type from shiftfs
+  to xetafs.
+- Ported the VFS integration to Linux 6.12, then to Linux 6.18. This
+  source uses the interfaces of Linux 7.3 and has no compatibility path
+  for older kernels.
+- Replaced the mount_nodev entry point and the private string parser
+  with fs_context and the kernel's typed mount option parser. Mount
+  options cannot change on remount.
+- Removed the optional btrfs ioctl forwarding. Files and directories
+  expose no filesystem-specific ioctl.
+
+Ownership and credentials
+
+- Added the own=fixed:UID:GID and own=dynamic presentations and the
+  canonical=UID:GID owner for new objects in the lower directory.
+- Each mount holds one credential for lower access and one for creating
+  objects with the canonical owner.
+- Lower namespace and attribute changes take write access on the lower
+  mount. The atomic-open create path is the exception, because the
+  kernel's own path lookup takes that access there. A second hold could
+  deadlock against a filesystem freeze.
+- Mounting and getattr query the lower attributes under the mount
+  administrator's credentials.
+
+Names and inodes
+
+- One inode cache covers lookup, create and hard links.
+- Directory operations check the lower parent under its lock and fail
+  with ESTALE when the lower name has moved.
+- Weak revalidation after a mount or magic-link jump keeps the selected
+  object after unlink or replacement. Ordinary name revalidation still
+  rejects an obsolete lower entry.
+
+File I/O
+
+- Reads, writes, splice reads and mmap use the kernel's backing-file
+  helpers. Direct I/O follows the lower file's capability.
+- Sparse seeks and flushes reach the opened lower file.
+
+Exclusive-create arbitration
+
+- Added the /dev/xetafs device. It passes matching O_EXCL creates to a
+  guest process and accepts one verdict for each request.
+- Lock patterns are parsed once at mount time. The final component is
+  compared before a request is built.
+- A verdict wakes the waiting creator and returns immediately. The
+  device reports the result of a granted lower create as a separate
+  record.
+- A creator proceeds in the lower directory when the guest process is
+  disconnected or does not answer in time.

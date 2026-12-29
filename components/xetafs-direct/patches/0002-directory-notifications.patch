@@ -1,0 +1,616 @@
+diff --git a/fs/fuse/Makefile b/fs/fuse/Makefile
+index 68ba362ad9725a54a26c40382bd4fcf1556932f5..8ab70dc0e947f3affb52550c1695facf21f80904 100644
+--- a/fs/fuse/Makefile
++++ b/fs/fuse/Makefile
+@@ -4,7 +4,7 @@
+ #
+ # MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
+ # Based on fs/fuse/Makefile from Linux 7.3.11.
+-# Change: build direct.o into fuse.ko.
++# Change: build direct.o and direct_notify.o into fuse.ko.
+ # The date identifies this source revision, not the first modification.
+ #
+ 
+@@ -18,7 +18,7 @@ obj-$(CONFIG_VIRTIO_FS) += virtiofs.o
+ fuse-y := trace.o	# put trace.o first so we see ftrace errors sooner
+ fuse-y += dev.o dir.o file.o inode.o control.o xattr.o acl.o readdir.o ioctl.o req_timeout.o req.o
+ fuse-y += poll.o notify.o
+-fuse-y += iomode.o direct.o
++fuse-y += iomode.o direct.o direct_notify.o
+ fuse-$(CONFIG_FUSE_DAX) += dax.o
+ fuse-$(CONFIG_FUSE_PASSTHROUGH) += passthrough.o backing.o
+ fuse-$(CONFIG_SYSCTL) += sysctl.o
+diff --git a/fs/fuse/direct.h b/fs/fuse/direct.h
+index b2f06482ae2f02bbcd27b36a0b9f23aebb300d9f..867cc555e14fccf3f2b13ab678e27cd3b0280c53 100644
+--- a/fs/fuse/direct.h
++++ b/fs/fuse/direct.h
+@@ -1,6 +1,6 @@
+ /* SPDX-License-Identifier: GPL-2.0-only */
+ /*
+- * Shared declarations for Direct mounts.
++ * Shared declarations for Direct mounts and directory observations.
+  * Copyright (c) 2026 xetadyne, LLC
+  *
+  * ADDED BY XETADYNE. Source revision dated 2026-12-28.
+@@ -50,4 +50,16 @@ int fuse_direct_fill_super(struct super_block *sb, struct super_block *parent);
+ void fuse_direct_prepare_entry(struct fuse_mount *fm, u64 parent,
+ 	struct fuse_entry_out *entry);
+ void fuse_direct_stat_owner(struct inode *inode, struct kstat *stat);
++
++/* A typed native operation on the Direct administrative root only. */
++struct fuse_direct_observe_v1 {
++	__le32 version;
++	__le32 count;
++	__le32 names_len;
++	__le32 reserved;
++};
++
++#define FUSE_DIRECT_OBSERVE_V1 _IOW(0xd7, 0x13, struct fuse_direct_observe_v1)
++long fuse_direct_observe(struct file *file,
++			 const struct fuse_direct_observe_v1 __user *batch);
+ #endif
+diff --git a/fs/fuse/direct_notify.c b/fs/fuse/direct_notify.c
+new file mode 100644
+index 0000000000000000000000000000000000000000..d0571f56e383a7ec45f409a16e4c918abfd6e0a9
+--- /dev/null
++++ b/fs/fuse/direct_notify.c
+@@ -0,0 +1,523 @@
++// SPDX-License-Identifier: GPL-2.0-only
++/*
++ * Apply typed observations to the active views of one Direct connection.
++ * Copyright (c) 2026 xetadyne, LLC
++ *
++ * ADDED BY XETADYNE. Source revision dated 2026-12-28.
++ * This file has no counterpart in Linux 7.3.11.
++ */
++#include "fuse_i.h"
++#include "direct.h"
++
++#include <linux/capability.h>
++#include <linux/fsnotify.h>
++#include <linux/namei.h>
++#include <linux/slab.h>
++#include <linux/uaccess.h>
++
++/* OBSERVE_V1 has a fixed header, an array of entries and compact raw names. */
++#define DIRECT_MAX_RECORDS 1820
++#define DIRECT_MAX_BYTES 73728
++#define DIRECT_PRESENT 1
++#define DIRECT_DIRECTORY 2
++#define DIRECT_LOSS 4
++
++/* The same FUSE node and original inode number must identify one object. */
++struct direct_id {
++	__le64 node;
++	__le64 ino;
++};
++
++/* Offsets are relative to the start of the names, including at a loss. */
++struct direct_entry {
++	struct direct_id parent;
++	struct direct_id object;
++	__le32 offset;
++	__le16 len;
++	u8 observation;
++	u8 reserved;
++};
++
++static_assert(sizeof(struct fuse_direct_observe_v1) == 16);
++static_assert(FUSE_DIRECT_OBSERVE_V1 == 0x4010d713);
++static_assert(sizeof(struct direct_entry) == 40);
++static_assert(offsetof(struct direct_entry, offset) == 32);
++static_assert(offsetof(struct direct_entry, len) == 36);
++static_assert(offsetof(struct direct_entry, observation) == 38);
++
++/* A missing identity is never sufficient to match a cached inode. */
++static bool direct_unknown(const struct direct_id *id)
++{
++	return !id->node && !id->ino;
++}
++
++/* Validate the entire private copy before pinning mounts or touching caches. */
++static bool direct_valid(const struct direct_entry *entries, u32 count,
++			 const u8 *names, u32 size)
++{
++	u32 cursor = 0;
++	u32 i;
++
++	for (i = 0; i < count; i++) {
++		const struct direct_entry *entry = &entries[i];
++		const u8 *name = names + cursor;
++		u16 len = le16_to_cpu(entry->len);
++
++		/* No overlapping, skipped, truncated or trailing bytes. */
++		if (entry->reserved || le32_to_cpu(entry->offset) != cursor ||
++		    len > size - cursor)
++			return false;
++		if (entry->observation == DIRECT_LOSS) {
++			if (len || !direct_unknown(&entry->parent) ||
++			    !direct_unknown(&entry->object))
++				return false;
++			continue;
++		}
++
++		/* The name is exactly one component, independent of encoding. */
++		if (entry->observation > DIRECT_LOSS || !len || len > NAME_MAX ||
++		    memchr(name, 0, len) || memchr(name, '/', len) ||
++		    (len == 1 && name[0] == '.') ||
++		    (len == 2 && !memcmp(name, "..", 2)))
++			return false;
++		cursor += len;
++	}
++	return cursor == size;
++}
++
++/* One active reference per live nonadministrative superblock in this batch. */
++struct direct_views {
++	struct super_block **items;
++	size_t count;
++};
++
++/* Dropping the last reference can shut a view down. Hold no traversal lock. */
++static void direct_unpin(struct direct_views *views)
++{
++	while (views->count)
++		deactivate_super(views->items[--views->count]);
++	kvfree(views->items);
++	views->items = NULL;
++}
++
++/*
++ * Size from the connection, never from guest identifiers. Allocate outside
++ * killsb, then snapshot under it. The admin slot gives one spare. Reject a
++ * larger concurrent growth before applying any record, never a partial fanout.
++ */
++static int direct_pin(struct fuse_conn *fc, struct direct_views *views)
++{
++	struct fuse_mount *fm;
++	size_t capacity;
++	int err = 0;
++
++	down_read(&fc->killsb);
++	capacity = list_count_nodes(&fc->mounts);
++	up_read(&fc->killsb);
++
++	views->items = kvmalloc_array(capacity, sizeof(*views->items),
++				       GFP_KERNEL_ACCOUNT);
++	if (!views->items)
++		return -ENOMEM;
++
++	/* fuse_mount_remove() takes the write side before destroying a mount. */
++	down_read(&fc->killsb);
++	list_for_each_entry(fm, &fc->mounts, fc_entry) {
++		struct super_block *sb = fm->sb;
++
++		if (!sb || fuse_direct_mount_is_base(fm) ||
++		    !(smp_load_acquire(&sb->s_flags) & SB_BORN))
++			continue;
++		if (views->count == capacity) {
++			err = -EAGAIN;
++			break;
++		}
++		if (atomic_inc_not_zero(&sb->s_active))
++			views->items[views->count++] = sb;
++	}
++	up_read(&fc->killsb);
++	return err;
++}
++
++/* Use the same hash key as fuse_iget(), scoped to a single policy view. */
++static int direct_inode_eq(struct inode *inode, void *key)
++{
++	return get_node_id(inode) == *(u64 *)key;
++}
++
++/* Ignore synthetic roots, incomplete identifiers and reused nodes. */
++static bool direct_same(struct inode *inode, const struct direct_id *id)
++{
++	return le64_to_cpu(id->node) > FUSE_ROOT_ID && id->ino &&
++		get_node_id(inode) == le64_to_cpu(id->node) &&
++		READ_ONCE(get_fuse_inode(inode)->orig_ino) == le64_to_cpu(id->ino);
++}
++
++/* Return a counted, initialized inode only on an exact live pair. */
++static struct inode *direct_cached(struct super_block *sb,
++				   const struct direct_id *id)
++{
++	u64 node = le64_to_cpu(id->node);
++	struct inode *inode;
++
++	if (node <= FUSE_ROOT_ID || !id->ino)
++		return NULL;
++	inode = ilookup5(sb, node, direct_inode_eq, &node);
++	if (inode && (fuse_is_bad(inode) || !direct_same(inode, id))) {
++		iput(inode);
++		inode = NULL;
++	}
++	return inode;
++}
++
++/*
++ * A name-only hint can identify a watched directory, never a target inode.
++ * FSNOTIFY_EVENT_INODE requires a real object, including for fanotify FIDs.
++ */
++static void direct_name_event(struct inode *parent, const struct qstr *name,
++			      struct inode *child, u32 mask)
++{
++	int type = child ? FSNOTIFY_EVENT_INODE : FSNOTIFY_EVENT_NONE;
++
++	fsnotify_name(mask, child, type, parent, name, 0);
++}
++
++/* A regular file's inode and interested parent receive the same ordered pair. */
++static void direct_written(struct inode *parent, const struct qstr *name,
++			   struct inode *file)
++{
++	if (!S_ISREG(file->i_mode))
++		return;
++
++	fsnotify(FS_MODIFY | FS_EVENT_ON_CHILD, file, FSNOTIFY_EVENT_INODE,
++		 parent, name, file, 0);
++	fsnotify(FS_CLOSE_WRITE | FS_EVENT_ON_CHILD, file, FSNOTIFY_EVENT_INODE,
++		 parent, name, file, 0);
++}
++
++/*
++ * Pin a parent alias even after dcache reclaim. The ordinary one-component
++ * lookup checks search permission as the caller under the selected policy.
++ * No open, symlink traversal, mount crossing or credential override.
++ */
++static struct dentry *direct_lookup(struct inode *parent, struct dentry *dir,
++				    struct qstr *name)
++{
++	struct dentry *entry;
++
++	if (dir)
++		return d_unlinked(dir) ? ERR_PTR(-ENOENT) :
++			lookup_one(&nop_mnt_idmap, name, dir);
++
++	/* A directory watch can outlive every alias. d_obtain_alias consumes
++	 * our extra reference and FUSE addresses the directory by node ID.
++	 */
++	ihold(parent);
++	dir = d_obtain_alias(parent);
++	if (IS_ERR(dir))
++		return dir;
++	entry = lookup_one(&nop_mnt_idmap, name, dir);
++	dput(dir);
++	return entry;
++}
++
++/*
++ * Gate confirmation on consumers of this name. A held inode can have a
++ * write listener, but says nothing about a different link to that inode.
++ */
++static bool direct_interested(struct inode *parent, struct inode *old,
++			      const struct direct_entry *record)
++{
++	const u32 writes = FS_MODIFY | FS_CLOSE_WRITE;
++	u32 global = READ_ONCE(parent->i_sb->s_fsnotify_mask);
++	u32 names = READ_ONCE(parent->i_fsnotify_mask) | global;
++	u32 previous = old ? READ_ONCE(old->i_fsnotify_mask) : 0;
++	struct inode *held;
++	bool interested;
++
++	/* Dirent marks do not require FS_EVENT_ON_CHILD. */
++	if (names & (old ? FS_MOVED_TO : FS_CREATE))
++		return true;
++	if (old && ((previous | global) & FS_ATTRIB))
++		return true;
++	if (record->observation & DIRECT_DIRECTORY)
++		return false;
++	if ((global | previous | fsnotify_inode_watches_children(parent)) & writes)
++		return true;
++
++	/* A file-only mark can survive dentry reclaim or a rename. */
++	held = direct_cached(parent->i_sb, &record->object);
++	if (!held)
++		return false;
++	interested = READ_ONCE(held->i_fsnotify_mask) & writes;
++	iput(held);
++	return interested;
++}
++
++/*
++ * Revalidating a replaced directory through lookup_one() could prune its
++ * subtree and detach mounts. Check the same search permission, then use
++ * FUSE's normal name operation without changing the old directory alias.
++ * The caller drops the fuse_iget() reference. Eviction owns FORGET.
++ */
++static struct inode *direct_probe(struct inode *parent, struct dentry *dir,
++				  const struct qstr *name)
++{
++	struct fuse_entry_out out;
++	struct inode *file;
++	bool locked;
++	int err;
++
++	/* The name already passed the single-component check in direct_valid. */
++	if (!dir || d_unlinked(dir) ||
++	    inode_permission(&nop_mnt_idmap, parent, MAY_EXEC))
++		return NULL;
++
++	/* Serialize with readdir as in fuse_lookup(). */
++	locked = fuse_lock_inode(parent);
++	err = fuse_lookup_name(parent->i_sb, get_node_id(parent), name,
++			       &out, &file);
++	fuse_unlock_inode(parent, locked);
++	return err ? NULL : file;
++}
++
++/*
++ * Confirm the binding in this view. Keep ordinary results pinned by their
++ * dentry. A directory probe returns its own inode reference instead.
++ */
++static struct inode *direct_confirm(struct inode *parent, struct dentry *dir,
++				    struct qstr *name, struct inode *old,
++				    const struct direct_entry *record,
++				    struct dentry **binding)
++{
++	const struct direct_id *id = &record->object;
++	bool directory = record->observation & DIRECT_DIRECTORY;
++	struct dentry *entry;
++	struct inode *file;
++
++	/* A partial pair or synthetic node cannot supply a live identity. */
++	if (!direct_unknown(id) &&
++	    (le64_to_cpu(id->node) <= FUSE_ROOT_ID || !id->ino))
++		return NULL;
++	if (!direct_interested(parent, old, record))
++		return NULL;
++
++	/* Learn an ordinary cold binding even if another view knows the ID. */
++	if (old && S_ISDIR(old->i_mode)) {
++		file = direct_probe(parent, dir, name);
++	} else {
++		entry = direct_lookup(parent, dir, name);
++		if (IS_ERR(entry))
++			return NULL;
++		*binding = entry;
++		file = d_inode(entry);
++	}
++
++	/* A disappeared name, type conflict or stale pair has no event. */
++	if (!file)
++		return NULL;
++	if (fuse_is_bad(parent) || !direct_same(parent, &record->parent) ||
++	    fuse_is_bad(file) || get_node_id(file) <= FUSE_ROOT_ID ||
++	    !!S_ISDIR(file->i_mode) != directory || IS_AUTOMOUNT(file) ||
++	    (!direct_unknown(id) && !direct_same(file, id))) {
++		if (!*binding)
++			iput(file);
++		return NULL;
++	}
++	return file;
++}
++
++/* Classify one name in one view while its parent remains locked. */
++static void direct_apply(struct inode *parent, struct dentry *dir,
++			 struct qstr *name, const struct direct_entry *record)
++{
++	struct dentry *entry = NULL, *binding = NULL;
++	struct inode *old = NULL, *file = NULL;
++	u8 flags = record->observation;
++	u32 kind = flags & DIRECT_DIRECTORY ? FS_ISDIR : 0;
++	bool same, watched;
++
++	/* Find the local mapping without querying or borrowing from other views. */
++	if (dir) {
++		name->hash = full_name_hash(dir, (const char *)name->name, name->len);
++		entry = d_lookup(dir, name);
++		if (entry)
++			old = d_inode(entry);
++	}
++	same = old && !fuse_is_bad(old) && direct_same(old, &record->object);
++
++	/* Preserve only a confirmed file's or directory's original timeout. No
++	 * event extends it. An expired dentry is dropped once unused, but a
++	 * watch pins only the directory's inode: each later name would then be
++	 * looked up under a disconnected alias and forgotten at once. Expire
++	 * negative, removed and uncertain names.
++	 */
++	if (entry && !(same &&
++		       ((flags == DIRECT_PRESENT && S_ISREG(old->i_mode)) ||
++			(flags == (DIRECT_PRESENT | DIRECT_DIRECTORY) &&
++			 S_ISDIR(old->i_mode)))))
++		fuse_invalidate_entry_cache(entry);
++	if (old)
++		fuse_invalidate_attr(old);
++
++	/* Check an uncertain binding before invalidating parent permission
++	 * attributes. Expire the parent before waking even the first watcher.
++	 */
++	watched = fsnotify_sb_has_watchers(parent->i_sb);
++	if (watched && (flags & DIRECT_PRESENT) && !same &&
++	    !(entry && d_mountpoint(entry)) && !(old && IS_AUTOMOUNT(old)))
++		file = direct_confirm(parent, dir, name, old, record, &binding);
++	fuse_invalidate_attr(parent);
++	if (!watched)
++		goto out;
++
++	/* A disappearance can carry no object. Never substitute another one. */
++	if (!(flags & DIRECT_PRESENT)) {
++		struct inode *gone = old && !fuse_is_bad(old) ? old : NULL;
++
++		if (!same && !direct_unknown(&record->object))
++			goto out;
++		if (gone)
++			kind = S_ISDIR(gone->i_mode) ? FS_ISDIR : 0;
++		direct_name_event(parent, name, gone, FS_DELETE | kind);
++		if (gone)
++			fsnotify_inode(gone, FS_ATTRIB);
++	} else if (same) {
++		if (!kind)
++			direct_written(parent, name, old);
++	} else if (file) {
++		/* An inode held at another name does not make this name old.
++		 * A replacement is also a possible editor save. Notify listeners
++		 * of the new regular file even when they watch only close.
++		 */
++		if (!old) {
++			direct_name_event(parent, name, file, FS_CREATE | kind);
++		} else if (old != file) {
++			direct_name_event(parent, name, file, FS_MOVED_TO | kind);
++			if (!fuse_is_bad(old))
++				fsnotify_inode(old, FS_ATTRIB);
++		}
++		direct_written(parent, name, file);
++	}
++out:
++	if (binding)
++		dput(binding);
++	else
++		iput(file);
++	dput(entry);
++}
++
++/* A held parent must still match after waiting for its directory lock. */
++static bool direct_deliver(struct super_block *sb,
++			   const struct direct_entry *record, struct qstr *name)
++{
++	struct inode *parent = direct_cached(sb, &record->parent);
++	struct dentry *dir;
++	bool matched = false;
++
++	if (!parent)
++		return false;
++	if (!S_ISDIR(parent->i_mode))
++		goto out;
++	inode_lock_nested(parent, I_MUTEX_PARENT);
++	if (!IS_DEADDIR(parent) && !fuse_is_bad(parent) &&
++	    direct_same(parent, &record->parent)) {
++		dir = d_find_alias(parent);
++		direct_apply(parent, dir, name, record);
++		dput(dir);
++		matched = true;
++	}
++	inode_unlock(parent);
++out:
++	iput(parent);
++	return matched;
++}
++
++/* Count each record once across all exact matches, in observation order. */
++static long direct_observe(struct fuse_conn *fc, const struct direct_entry *entries,
++			   u32 count, const u8 *names)
++{
++	struct direct_views views = {};
++	long matched;
++	u32 i;
++
++	/* Retry only a sizing race, before the first effect on any view. */
++	matched = direct_pin(fc, &views);
++	if (matched == -EAGAIN) {
++		direct_unpin(&views);
++		matched = direct_pin(fc, &views);
++	}
++	if (matched)
++		goto out;
++	for (i = 0; i < count; i++) {
++		const struct direct_entry *record = &entries[i];
++		char bytes[NAME_MAX + 1];
++		u16 len = le16_to_cpu(record->len);
++		struct qstr name = QSTR_INIT((const unsigned char *)bytes, len);
++		bool found = false;
++		size_t j;
++
++		/* Loss breaks continuity. It invents no names, lookups or replay. */
++		if (record->observation == DIRECT_LOSS)
++			continue;
++		memcpy(bytes, names + le32_to_cpu(record->offset), len);
++		bytes[len] = 0;
++
++		/* A match on one policy must not short-circuit the others. */
++		for (j = 0; j < views.count; j++) {
++			if (direct_deliver(views.items[j], record, &name))
++				found = true;
++			cond_resched();
++		}
++		matched += found;
++	}
++out:
++	direct_unpin(&views);
++	return matched;
++}
++
++/* Accept a bounded native V1 submission on exactly the admin root. */
++long fuse_direct_observe(struct file *file,
++			 const struct fuse_direct_observe_v1 __user *batch)
++{
++	struct inode *inode = file_inode(file);
++	struct fuse_conn *fc = get_fuse_conn(inode);
++	struct fuse_direct_observe_v1 header;
++	struct direct_entry *entries;
++	const u8 *names;
++	u32 count, bytes, size;
++	long result = -EINVAL;
++
++	/* The caller and the original opener must both hold initial-ns rights. */
++	if (!capable(CAP_SYS_ADMIN) ||
++	    !file_ns_capable(file, &init_user_ns, CAP_SYS_ADMIN))
++		return -EPERM;
++	if (!fuse_direct_policy(fc) ||
++	    !fuse_direct_mount_is_base(get_fuse_mount(inode)) ||
++	    file->f_path.dentry != inode->i_sb->s_root)
++		return -ENOTTY;
++
++	/* Read each byte once. Only the private header determines the copy size. */
++	if (copy_from_user(&header, batch, sizeof(header)))
++		return -EFAULT;
++	count = le32_to_cpu(header.count);
++	size = le32_to_cpu(header.names_len);
++	if (le32_to_cpu(header.version) != 1 || header.reserved ||
++	    count > DIRECT_MAX_RECORDS)
++		return -EINVAL;
++	bytes = count * sizeof(*entries);
++	if (size > DIRECT_MAX_BYTES - sizeof(header) - bytes)
++		return -EINVAL;
++	if (!count)
++		return size ? -EINVAL : 0;
++
++	/* No record has side effects before the last name is validated. */
++	entries = vmemdup_user(batch + 1, bytes + size);
++	if (IS_ERR(entries))
++		return PTR_ERR(entries);
++	names = (const u8 *)(entries + count);
++	if (direct_valid(entries, count, names, size))
++		result = size ? direct_observe(fc, entries, count, names) : 0;
++	kvfree(entries);
++	return result;
++}
+diff --git a/fs/fuse/ioctl.c b/fs/fuse/ioctl.c
+index 3614ea603913989213b7bc2f940041eda009ddb2..aa1e390de3f636b59c3b4bef3c88a4d3b0bee1fc 100644
+--- a/fs/fuse/ioctl.c
++++ b/fs/fuse/ioctl.c
+@@ -2,8 +2,15 @@
+ /*
+  * Copyright (C) 2017 Red Hat, Inc.
+  */
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/ioctl.c from Linux 7.3.11.
++ * Change: handle the directory observation command on Direct mounts locally.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ #include "fuse_i.h"
++#include "direct.h"
+ 
+ #include <linux/uio.h>
+ #include <linux/compat.h>
+@@ -422,6 +429,15 @@ long fuse_ioctl_common(struct file *file, unsigned int cmd,
+ 	if (fuse_is_bad(inode))
+ 		return -EIO;
+ 
++	/* Keep even malformed observation commands local on Direct. */
++	if (_IOC_TYPE(cmd) == _IOC_TYPE(FUSE_DIRECT_OBSERVE_V1) &&
++	    _IOC_NR(cmd) == _IOC_NR(FUSE_DIRECT_OBSERVE_V1) &&
++	    fuse_direct_policy(fc)) {
++		if (cmd != FUSE_DIRECT_OBSERVE_V1 || flags != FUSE_IOCTL_DIR)
++			return -ENOTTY;
++		return fuse_direct_observe(file, (const void __user *)arg);
++	}
++
+ 	return fuse_do_ioctl(file, cmd, arg, flags);
+ }
+ 

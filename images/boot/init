@@ -1,0 +1,50 @@
+#!/bin/busybox sh
+# SPDX-License-Identifier: GPL-2.0-only
+# Run an independent, networkless rescue console on a local serial terminal.
+set -eu
+export PATH=/sbin:/usr/sbin:/bin:/usr/bin
+/bin/busybox mount -t devtmpfs devtmpfs /dev
+exec </dev/console >/dev/console 2>&1
+/bin/busybox mount -t proc proc /proc
+/bin/busybox mount -t sysfs sysfs /sys
+/bin/busybox mount -t tmpfs tmpfs /run
+
+# Booting Utility must not mount or write any attached disk.
+root=/
+if [ -e /etc/guest-workload ]; then
+    for _ in $(seq 1 50); do
+        [ ! -b /dev/vda3 ] || break
+        sleep 0.1
+    done
+    mount -t ext4 /dev/vda3 /mnt
+    root=/mnt
+    for dir in dev sys proc run; do
+        mount -o bind "/$dir" "/mnt/$dir"
+    done
+fi
+
+# The explicit self-test path has no interactive shell or network requests.
+case " $(cat /proc/cmdline) " in
+    *" guest.selftest=1 "*)
+        modprobe virtiofs
+        modprobe xetafs
+        for name in fuse virtiofs xetafs; do
+            test "$(cat "/sys/module/$name/initstate")" = live
+        done
+        if [ "$root" = / ]; then
+            /sbin/mkfs.ext4 -V
+            /sbin/mkfs.xfs -V
+            /sbin/mkfs.btrfs --version
+            /sbin/sfdisk --version
+        else
+            chroot /mnt /bin/sh -ec 'test -s /etc/os-release; cat /etc/os-release'
+        fi
+        echo "guest disk self-test passed"
+        ;;
+    *)
+        echo 'Local root console. Exit the shell to power off.'
+        chroot "$root" /bin/sh -i || true
+        ;;
+esac
+sync
+poweroff -f

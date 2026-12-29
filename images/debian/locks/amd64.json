@@ -1,0 +1,5029 @@
+{
+  "architecture": "amd64",
+  "snapshot": "20261220T000000Z",
+  "packages": [
+    {
+      "name": "adduser",
+      "version": "3.152",
+      "architecture": "all",
+      "source": "adduser",
+      "sourceVersion": "3.152"
+    },
+    {
+      "name": "apt",
+      "version": "3.0.4",
+      "architecture": "amd64",
+      "source": "apt",
+      "sourceVersion": "3.0.4"
+    },
+    {
+      "name": "base-files",
+      "version": "13.8+deb13u8",
+      "architecture": "amd64",
+      "source": "base-files",
+      "sourceVersion": "13.8+deb13u8"
+    },
+    {
+      "name": "base-passwd",
+      "version": "3.6.7",
+      "architecture": "amd64",
+      "source": "base-passwd",
+      "sourceVersion": "3.6.7"
+    },
+    {
+      "name": "bash",
+      "version": "5.2.37-2+b10",
+      "architecture": "amd64",
+      "source": "bash",
+      "sourceVersion": "5.2.37-2"
+    },
+    {
+      "name": "bsdutils",
+      "version": "1:2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20250419+deb13u1",
+      "architecture": "all",
+      "source": "ca-certificates",
+      "sourceVersion": "20250419+deb13u1"
+    },
+    {
+      "name": "coreutils",
+      "version": "9.7-3",
+      "architecture": "amd64",
+      "source": "coreutils",
+      "sourceVersion": "9.7-3"
+    },
+    {
+      "name": "curl",
+      "version": "8.14.1-2+deb13u7",
+      "architecture": "amd64",
+      "source": "curl",
+      "sourceVersion": "8.14.1-2+deb13u7"
+    },
+    {
+      "name": "dash",
+      "version": "0.5.12-12",
+      "architecture": "amd64",
+      "source": "dash",
+      "sourceVersion": "0.5.12-12"
+    },
+    {
+      "name": "dbus",
+      "version": "1.16.6-0+deb13u1",
+      "architecture": "amd64",
+      "source": "dbus",
+      "sourceVersion": "1.16.6-0+deb13u1"
+    },
+    {
+      "name": "dbus-bin",
+      "version": "1.16.6-0+deb13u1",
+      "architecture": "amd64",
+      "source": "dbus",
+      "sourceVersion": "1.16.6-0+deb13u1"
+    },
+    {
+      "name": "dbus-daemon",
+      "version": "1.16.6-0+deb13u1",
+      "architecture": "amd64",
+      "source": "dbus",
+      "sourceVersion": "1.16.6-0+deb13u1"
+    },
+    {
+      "name": "dbus-session-bus-common",
+      "version": "1.16.6-0+deb13u1",
+      "architecture": "all",
+      "source": "dbus",
+      "sourceVersion": "1.16.6-0+deb13u1"
+    },
+    {
+      "name": "dbus-system-bus-common",
+      "version": "1.16.6-0+deb13u1",
+      "architecture": "all",
+      "source": "dbus",
+      "sourceVersion": "1.16.6-0+deb13u1"
+    },
+    {
+      "name": "debconf",
+      "version": "1.5.91",
+      "architecture": "all",
+      "source": "debconf",
+      "sourceVersion": "1.5.91"
+    },
+    {
+      "name": "debian-archive-keyring",
+      "version": "2025.1",
+      "architecture": "all",
+      "source": "debian-archive-keyring",
+      "sourceVersion": "2025.1"
+    },
+    {
+      "name": "debianutils",
+      "version": "5.23.2",
+      "architecture": "amd64",
+      "source": "debianutils",
+      "sourceVersion": "5.23.2"
+    },
+    {
+      "name": "diffutils",
+      "version": "1:3.10-4",
+      "architecture": "amd64",
+      "source": "diffutils",
+      "sourceVersion": "1:3.10-4"
+    },
+    {
+      "name": "dpkg",
+      "version": "1.22.22",
+      "architecture": "amd64",
+      "source": "dpkg",
+      "sourceVersion": "1.22.22"
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.2-3"
+    },
+    {
+      "name": "findutils",
+      "version": "4.10.0-3",
+      "architecture": "amd64",
+      "source": "findutils",
+      "sourceVersion": "4.10.0-3"
+    },
+    {
+      "name": "gcc-14-base",
+      "version": "14.2.0-19",
+      "architecture": "amd64",
+      "source": "gcc-14",
+      "sourceVersion": "14.2.0-19"
+    },
+    {
+      "name": "grep",
+      "version": "3.11-4",
+      "architecture": "amd64",
+      "source": "grep",
+      "sourceVersion": "3.11-4"
+    },
+    {
+      "name": "gzip",
+      "version": "1.13-1+deb13u1",
+      "architecture": "amd64",
+      "source": "gzip",
+      "sourceVersion": "1.13-1+deb13u1"
+    },
+    {
+      "name": "hostname",
+      "version": "3.25",
+      "architecture": "amd64",
+      "source": "hostname",
+      "sourceVersion": "3.25"
+    },
+    {
+      "name": "init-system-helpers",
+      "version": "1.69~deb13u1",
+      "architecture": "all",
+      "source": "init-system-helpers",
+      "sourceVersion": "1.69~deb13u1"
+    },
+    {
+      "name": "iproute2",
+      "version": "6.15.0-1",
+      "architecture": "amd64",
+      "source": "iproute2",
+      "sourceVersion": "6.15.0-1"
+    },
+    {
+      "name": "iputils-ping",
+      "version": "3:20240905-3",
+      "architecture": "amd64",
+      "source": "iputils",
+      "sourceVersion": "3:20240905-3"
+    },
+    {
+      "name": "jq",
+      "version": "1.7.1-6+deb13u4",
+      "architecture": "amd64",
+      "source": "jq",
+      "sourceVersion": "1.7.1-6+deb13u4"
+    },
+    {
+      "name": "kmod",
+      "version": "34.2-2",
+      "architecture": "amd64",
+      "source": "kmod",
+      "sourceVersion": "34.2-2"
+    },
+    {
+      "name": "less",
+      "version": "668-1",
+      "architecture": "amd64",
+      "source": "less",
+      "sourceVersion": "668-1"
+    },
+    {
+      "name": "libacl1",
+      "version": "2.3.2-2+b1",
+      "architecture": "amd64",
+      "source": "acl",
+      "sourceVersion": "2.3.2-2"
+    },
+    {
+      "name": "libapparmor1",
+      "version": "4.1.0-1",
+      "architecture": "amd64",
+      "source": "apparmor",
+      "sourceVersion": "4.1.0-1"
+    },
+    {
+      "name": "libapt-pkg7.0",
+      "version": "3.0.4",
+      "architecture": "amd64",
+      "source": "apt",
+      "sourceVersion": "3.0.4"
+    },
+    {
+      "name": "libattr1",
+      "version": "1:2.5.2-3",
+      "architecture": "amd64",
+      "source": "attr",
+      "sourceVersion": "1:2.5.2-3"
+    },
+    {
+      "name": "libaudit-common",
+      "version": "1:4.0.2-2+deb13u1",
+      "architecture": "all",
+      "source": "audit",
+      "sourceVersion": "1:4.0.2-2+deb13u1"
+    },
+    {
+      "name": "libaudit1",
+      "version": "1:4.0.2-2+deb13u1",
+      "architecture": "amd64",
+      "source": "audit",
+      "sourceVersion": "1:4.0.2-2+deb13u1"
+    },
+    {
+      "name": "libblkid1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "libbpf1",
+      "version": "1:1.5.0-3",
+      "architecture": "amd64",
+      "source": "libbpf",
+      "sourceVersion": "1.5.0-3"
+    },
+    {
+      "name": "libbrotli1",
+      "version": "1.1.0-2+deb13u1",
+      "architecture": "amd64",
+      "source": "brotli",
+      "sourceVersion": "1.1.0-2+deb13u1"
+    },
+    {
+      "name": "libbsd0",
+      "version": "0.12.2-2",
+      "architecture": "amd64",
+      "source": "libbsd",
+      "sourceVersion": "0.12.2-2"
+    },
+    {
+      "name": "libbz2-1.0",
+      "version": "1.0.8-6",
+      "architecture": "amd64",
+      "source": "bzip2",
+      "sourceVersion": "1.0.8-6"
+    },
+    {
+      "name": "libc-bin",
+      "version": "2.41-12+deb13u6",
+      "architecture": "amd64",
+      "source": "glibc",
+      "sourceVersion": "2.41-12+deb13u6"
+    },
+    {
+      "name": "libc6",
+      "version": "2.41-12+deb13u6",
+      "architecture": "amd64",
+      "source": "glibc",
+      "sourceVersion": "2.41-12+deb13u6"
+    },
+    {
+      "name": "libcap-ng0",
+      "version": "0.8.5-4+b1",
+      "architecture": "amd64",
+      "source": "libcap-ng",
+      "sourceVersion": "0.8.5-4"
+    },
+    {
+      "name": "libcap2",
+      "version": "1:2.75-10+deb13u1+b3",
+      "architecture": "amd64",
+      "source": "libcap2",
+      "sourceVersion": "1:2.75-10+deb13u1"
+    },
+    {
+      "name": "libcap2-bin",
+      "version": "1:2.75-10+deb13u1+b3",
+      "architecture": "amd64",
+      "source": "libcap2",
+      "sourceVersion": "1:2.75-10+deb13u1"
+    },
+    {
+      "name": "libcom-err2",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.2-3"
+    },
+    {
+      "name": "libcrypt1",
+      "version": "1:4.4.38-1",
+      "architecture": "amd64",
+      "source": "libxcrypt",
+      "sourceVersion": "1:4.4.38-1"
+    },
+    {
+      "name": "libcurl4t64",
+      "version": "8.14.1-2+deb13u7",
+      "architecture": "amd64",
+      "source": "curl",
+      "sourceVersion": "8.14.1-2+deb13u7"
+    },
+    {
+      "name": "libdb5.3t64",
+      "version": "5.3.28+dfsg2-9",
+      "architecture": "amd64",
+      "source": "db5.3",
+      "sourceVersion": "5.3.28+dfsg2-9"
+    },
+    {
+      "name": "libdbus-1-3",
+      "version": "1.16.6-0+deb13u1",
+      "architecture": "amd64",
+      "source": "dbus",
+      "sourceVersion": "1.16.6-0+deb13u1"
+    },
+    {
+      "name": "libdebconfclient0",
+      "version": "0.280",
+      "architecture": "amd64",
+      "source": "cdebconf",
+      "sourceVersion": "0.280"
+    },
+    {
+      "name": "libelf1t64",
+      "version": "0.192-4",
+      "architecture": "amd64",
+      "source": "elfutils",
+      "sourceVersion": "0.192-4"
+    },
+    {
+      "name": "libexpat1",
+      "version": "2.9.0-1~deb13u1",
+      "architecture": "amd64",
+      "source": "expat",
+      "sourceVersion": "2.9.0-1~deb13u1"
+    },
+    {
+      "name": "libext2fs2t64",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.2-3"
+    },
+    {
+      "name": "libffi8",
+      "version": "3.4.8-2",
+      "architecture": "amd64",
+      "source": "libffi",
+      "sourceVersion": "3.4.8-2"
+    },
+    {
+      "name": "libgcc-s1",
+      "version": "14.2.0-19",
+      "architecture": "amd64",
+      "source": "gcc-14",
+      "sourceVersion": "14.2.0-19"
+    },
+    {
+      "name": "libgmp10",
+      "version": "2:6.3.0+dfsg-3",
+      "architecture": "amd64",
+      "source": "gmp",
+      "sourceVersion": "2:6.3.0+dfsg-3"
+    },
+    {
+      "name": "libgnutls30t64",
+      "version": "3.8.9-3+deb13u4",
+      "architecture": "amd64",
+      "source": "gnutls28",
+      "sourceVersion": "3.8.9-3+deb13u4"
+    },
+    {
+      "name": "libgssapi-krb5-2",
+      "version": "1.21.3-5+deb13u2",
+      "architecture": "amd64",
+      "source": "krb5",
+      "sourceVersion": "1.21.3-5+deb13u2"
+    },
+    {
+      "name": "libhogweed6t64",
+      "version": "3.10.1-1",
+      "architecture": "amd64",
+      "source": "nettle",
+      "sourceVersion": "3.10.1-1"
+    },
+    {
+      "name": "libidn2-0",
+      "version": "2.3.8-2",
+      "architecture": "amd64",
+      "source": "libidn2",
+      "sourceVersion": "2.3.8-2"
+    },
+    {
+      "name": "libjq1",
+      "version": "1.7.1-6+deb13u4",
+      "architecture": "amd64",
+      "source": "jq",
+      "sourceVersion": "1.7.1-6+deb13u4"
+    },
+    {
+      "name": "libk5crypto3",
+      "version": "1.21.3-5+deb13u2",
+      "architecture": "amd64",
+      "source": "krb5",
+      "sourceVersion": "1.21.3-5+deb13u2"
+    },
+    {
+      "name": "libkeyutils1",
+      "version": "1.6.3-6",
+      "architecture": "amd64",
+      "source": "keyutils",
+      "sourceVersion": "1.6.3-6"
+    },
+    {
+      "name": "libkmod2",
+      "version": "34.2-2",
+      "architecture": "amd64",
+      "source": "kmod",
+      "sourceVersion": "34.2-2"
+    },
+    {
+      "name": "libkrb5-3",
+      "version": "1.21.3-5+deb13u2",
+      "architecture": "amd64",
+      "source": "krb5",
+      "sourceVersion": "1.21.3-5+deb13u2"
+    },
+    {
+      "name": "libkrb5support0",
+      "version": "1.21.3-5+deb13u2",
+      "architecture": "amd64",
+      "source": "krb5",
+      "sourceVersion": "1.21.3-5+deb13u2"
+    },
+    {
+      "name": "liblastlog2-2",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "libldap2",
+      "version": "2.6.10+dfsg-1",
+      "architecture": "amd64",
+      "source": "openldap",
+      "sourceVersion": "2.6.10+dfsg-1"
+    },
+    {
+      "name": "liblz4-1",
+      "version": "1.10.0-4",
+      "architecture": "amd64",
+      "source": "lz4",
+      "sourceVersion": "1.10.0-4"
+    },
+    {
+      "name": "liblzma5",
+      "version": "5.8.1-1+deb13u2",
+      "architecture": "amd64",
+      "source": "xz-utils",
+      "sourceVersion": "5.8.1-1+deb13u2"
+    },
+    {
+      "name": "libmd0",
+      "version": "1.1.0-2+b1",
+      "architecture": "amd64",
+      "source": "libmd",
+      "sourceVersion": "1.1.0-2"
+    },
+    {
+      "name": "libmnl0",
+      "version": "1.0.5-3",
+      "architecture": "amd64",
+      "source": "libmnl",
+      "sourceVersion": "1.0.5-3"
+    },
+    {
+      "name": "libmount1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "libncursesw6",
+      "version": "6.5+20250216-2",
+      "architecture": "amd64",
+      "source": "ncurses",
+      "sourceVersion": "6.5+20250216-2"
+    },
+    {
+      "name": "libnettle8t64",
+      "version": "3.10.1-1",
+      "architecture": "amd64",
+      "source": "nettle",
+      "sourceVersion": "3.10.1-1"
+    },
+    {
+      "name": "libnghttp2-14",
+      "version": "1.64.0-1.1+deb13u2",
+      "architecture": "amd64",
+      "source": "nghttp2",
+      "sourceVersion": "1.64.0-1.1+deb13u2"
+    },
+    {
+      "name": "libnghttp3-9",
+      "version": "1.8.0-1",
+      "architecture": "amd64",
+      "source": "nghttp3",
+      "sourceVersion": "1.8.0-1"
+    },
+    {
+      "name": "libonig5",
+      "version": "6.9.9-1+b1",
+      "architecture": "amd64",
+      "source": "libonig",
+      "sourceVersion": "6.9.9-1"
+    },
+    {
+      "name": "libp11-kit0",
+      "version": "0.25.5-3",
+      "architecture": "amd64",
+      "source": "p11-kit",
+      "sourceVersion": "0.25.5-3"
+    },
+    {
+      "name": "libpam-modules",
+      "version": "1.7.0-5",
+      "architecture": "amd64",
+      "source": "pam",
+      "sourceVersion": "1.7.0-5"
+    },
+    {
+      "name": "libpam-modules-bin",
+      "version": "1.7.0-5",
+      "architecture": "amd64",
+      "source": "pam",
+      "sourceVersion": "1.7.0-5"
+    },
+    {
+      "name": "libpam-runtime",
+      "version": "1.7.0-5",
+      "architecture": "all",
+      "source": "pam",
+      "sourceVersion": "1.7.0-5"
+    },
+    {
+      "name": "libpam-systemd",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "libpam0g",
+      "version": "1.7.0-5",
+      "architecture": "amd64",
+      "source": "pam",
+      "sourceVersion": "1.7.0-5"
+    },
+    {
+      "name": "libpcre2-8-0",
+      "version": "10.46-1~deb13u3",
+      "architecture": "amd64",
+      "source": "pcre2",
+      "sourceVersion": "10.46-1~deb13u3"
+    },
+    {
+      "name": "libproc2-0",
+      "version": "2:4.0.4-9",
+      "architecture": "amd64",
+      "source": "procps",
+      "sourceVersion": "2:4.0.4-9"
+    },
+    {
+      "name": "libpsl5t64",
+      "version": "0.21.2-1.1+b1",
+      "architecture": "amd64",
+      "source": "libpsl",
+      "sourceVersion": "0.21.2-1.1"
+    },
+    {
+      "name": "librtmp1",
+      "version": "2.4+20151223.gitfa8646d.1-2+b5",
+      "architecture": "amd64",
+      "source": "rtmpdump",
+      "sourceVersion": "2.4+20151223.gitfa8646d.1-2"
+    },
+    {
+      "name": "libsasl2-2",
+      "version": "2.1.28+dfsg1-9",
+      "architecture": "amd64",
+      "source": "cyrus-sasl2",
+      "sourceVersion": "2.1.28+dfsg1-9"
+    },
+    {
+      "name": "libsasl2-modules-db",
+      "version": "2.1.28+dfsg1-9",
+      "architecture": "amd64",
+      "source": "cyrus-sasl2",
+      "sourceVersion": "2.1.28+dfsg1-9"
+    },
+    {
+      "name": "libseccomp2",
+      "version": "2.6.0-2",
+      "architecture": "amd64",
+      "source": "libseccomp",
+      "sourceVersion": "2.6.0-2"
+    },
+    {
+      "name": "libselinux1",
+      "version": "3.8.1-1",
+      "architecture": "amd64",
+      "source": "libselinux",
+      "sourceVersion": "3.8.1-1"
+    },
+    {
+      "name": "libsemanage-common",
+      "version": "3.8.1-1",
+      "architecture": "all",
+      "source": "libsemanage",
+      "sourceVersion": "3.8.1-1"
+    },
+    {
+      "name": "libsemanage2",
+      "version": "3.8.1-1",
+      "architecture": "amd64",
+      "source": "libsemanage",
+      "sourceVersion": "3.8.1-1"
+    },
+    {
+      "name": "libsepol2",
+      "version": "3.8.1-1",
+      "architecture": "amd64",
+      "source": "libsepol",
+      "sourceVersion": "3.8.1-1"
+    },
+    {
+      "name": "libsmartcols1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "libsqlite3-0",
+      "version": "3.46.1-7+deb13u2",
+      "architecture": "amd64",
+      "source": "sqlite3",
+      "sourceVersion": "3.46.1-7+deb13u2"
+    },
+    {
+      "name": "libss2",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.2-3"
+    },
+    {
+      "name": "libssh2-1t64",
+      "version": "1.11.1-1+deb13u2",
+      "architecture": "amd64",
+      "source": "libssh2",
+      "sourceVersion": "1.11.1-1+deb13u2"
+    },
+    {
+      "name": "libssl3t64",
+      "version": "3.5.10-1~deb13u1",
+      "architecture": "amd64",
+      "source": "openssl",
+      "sourceVersion": "3.5.10-1~deb13u1"
+    },
+    {
+      "name": "libstdc++6",
+      "version": "14.2.0-19",
+      "architecture": "amd64",
+      "source": "gcc-14",
+      "sourceVersion": "14.2.0-19"
+    },
+    {
+      "name": "libsystemd-shared",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "libsystemd0",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "libtasn1-6",
+      "version": "4.20.0-2+deb13u1",
+      "architecture": "amd64",
+      "source": "libtasn1-6",
+      "sourceVersion": "4.20.0-2+deb13u1"
+    },
+    {
+      "name": "libtinfo6",
+      "version": "6.5+20250216-2",
+      "architecture": "amd64",
+      "source": "ncurses",
+      "sourceVersion": "6.5+20250216-2"
+    },
+    {
+      "name": "libtirpc-common",
+      "version": "1.3.6+ds-1",
+      "architecture": "all",
+      "source": "libtirpc",
+      "sourceVersion": "1.3.6+ds-1"
+    },
+    {
+      "name": "libtirpc3t64",
+      "version": "1.3.6+ds-1",
+      "architecture": "amd64",
+      "source": "libtirpc",
+      "sourceVersion": "1.3.6+ds-1"
+    },
+    {
+      "name": "libudev1",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "libunistring5",
+      "version": "1.3-2",
+      "architecture": "amd64",
+      "source": "libunistring",
+      "sourceVersion": "1.3-2"
+    },
+    {
+      "name": "libuuid1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "libxtables12",
+      "version": "1.8.11-2",
+      "architecture": "amd64",
+      "source": "iptables",
+      "sourceVersion": "1.8.11-2"
+    },
+    {
+      "name": "libxxhash0",
+      "version": "0.8.3-2",
+      "architecture": "amd64",
+      "source": "xxhash",
+      "sourceVersion": "0.8.3-2"
+    },
+    {
+      "name": "libzstd1",
+      "version": "1.5.7+dfsg-1+deb13u1",
+      "architecture": "amd64",
+      "source": "libzstd",
+      "sourceVersion": "1.5.7+dfsg-1+deb13u1"
+    },
+    {
+      "name": "login",
+      "version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "login.defs",
+      "version": "1:4.17.5-0+deb13u1",
+      "architecture": "all",
+      "source": "shadow",
+      "sourceVersion": "1:4.17.5-0+deb13u1"
+    },
+    {
+      "name": "logsave",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.2-3"
+    },
+    {
+      "name": "mawk",
+      "version": "1.3.4.20250131-1",
+      "architecture": "amd64",
+      "source": "mawk",
+      "sourceVersion": "1.3.4.20250131-1"
+    },
+    {
+      "name": "mount",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "nano",
+      "version": "8.4-1+deb13u1",
+      "architecture": "amd64",
+      "source": "nano",
+      "sourceVersion": "8.4-1+deb13u1"
+    },
+    {
+      "name": "ncurses-base",
+      "version": "6.5+20250216-2",
+      "architecture": "all",
+      "source": "ncurses",
+      "sourceVersion": "6.5+20250216-2"
+    },
+    {
+      "name": "ncurses-bin",
+      "version": "6.5+20250216-2",
+      "architecture": "amd64",
+      "source": "ncurses",
+      "sourceVersion": "6.5+20250216-2"
+    },
+    {
+      "name": "netbase",
+      "version": "6.5",
+      "architecture": "all",
+      "source": "netbase",
+      "sourceVersion": "6.5"
+    },
+    {
+      "name": "openssl",
+      "version": "3.5.10-1~deb13u1",
+      "architecture": "amd64",
+      "source": "openssl",
+      "sourceVersion": "3.5.10-1~deb13u1"
+    },
+    {
+      "name": "openssl-provider-legacy",
+      "version": "3.5.10-1~deb13u1",
+      "architecture": "amd64",
+      "source": "openssl",
+      "sourceVersion": "3.5.10-1~deb13u1"
+    },
+    {
+      "name": "passwd",
+      "version": "1:4.17.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "shadow",
+      "sourceVersion": "1:4.17.5-0+deb13u1"
+    },
+    {
+      "name": "perl-base",
+      "version": "5.40.1-6+deb13u1",
+      "architecture": "amd64",
+      "source": "perl",
+      "sourceVersion": "5.40.1-6+deb13u1"
+    },
+    {
+      "name": "procps",
+      "version": "2:4.0.4-9",
+      "architecture": "amd64",
+      "source": "procps",
+      "sourceVersion": "2:4.0.4-9"
+    },
+    {
+      "name": "sed",
+      "version": "4.9-2+deb13u1",
+      "architecture": "amd64",
+      "source": "sed",
+      "sourceVersion": "4.9-2+deb13u1"
+    },
+    {
+      "name": "sqv",
+      "version": "1.3.0-3+b2",
+      "architecture": "amd64",
+      "source": "rust-sequoia-sqv",
+      "sourceVersion": "1.3.0-3"
+    },
+    {
+      "name": "systemd",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "systemd-sysv",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "sysvinit-utils",
+      "version": "3.14-4",
+      "architecture": "amd64",
+      "source": "sysvinit",
+      "sourceVersion": "3.14-4"
+    },
+    {
+      "name": "tar",
+      "version": "1.35+dfsg-3.1",
+      "architecture": "amd64",
+      "source": "tar",
+      "sourceVersion": "1.35+dfsg-3.1"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-0+deb13u1",
+      "architecture": "all",
+      "source": "tzdata",
+      "sourceVersion": "2026f-0+deb13u1"
+    },
+    {
+      "name": "udev",
+      "version": "257.13-1~deb13u1",
+      "architecture": "amd64",
+      "source": "systemd",
+      "sourceVersion": "257.13-1~deb13u1"
+    },
+    {
+      "name": "util-linux",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64",
+      "source": "util-linux",
+      "sourceVersion": "2.41.5-0+deb13u1"
+    },
+    {
+      "name": "xz-utils",
+      "version": "5.8.1-1+deb13u2",
+      "architecture": "amd64",
+      "source": "xz-utils",
+      "sourceVersion": "5.8.1-1+deb13u2"
+    },
+    {
+      "name": "zlib1g",
+      "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+      "architecture": "amd64",
+      "source": "zlib",
+      "sourceVersion": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+    }
+  ],
+  "sources": [
+    {
+      "name": "acl",
+      "version": "2.3.2-2",
+      "dsc": "debian/pool/main/a/acl/acl_2.3.2-2.dsc"
+    },
+    {
+      "name": "adduser",
+      "version": "3.152",
+      "dsc": "debian/pool/main/a/adduser/adduser_3.152.dsc"
+    },
+    {
+      "name": "apparmor",
+      "version": "4.1.0-1",
+      "dsc": "debian/pool/main/a/apparmor/apparmor_4.1.0-1.dsc"
+    },
+    {
+      "name": "apt",
+      "version": "3.0.4",
+      "dsc": "debian/pool/main/a/apt/apt_3.0.4.dsc"
+    },
+    {
+      "name": "attr",
+      "version": "1:2.5.2-3",
+      "dsc": "debian/pool/main/a/attr/attr_2.5.2-3.dsc"
+    },
+    {
+      "name": "audit",
+      "version": "1:4.0.2-2+deb13u1",
+      "dsc": "debian/pool/main/a/audit/audit_4.0.2-2+deb13u1.dsc"
+    },
+    {
+      "name": "base-files",
+      "version": "13.8+deb13u8",
+      "dsc": "debian/pool/main/b/base-files/base-files_13.8+deb13u8.dsc"
+    },
+    {
+      "name": "base-passwd",
+      "version": "3.6.7",
+      "dsc": "debian/pool/main/b/base-passwd/base-passwd_3.6.7.dsc"
+    },
+    {
+      "name": "bash",
+      "version": "5.2.37-2",
+      "dsc": "debian/pool/main/b/bash/bash_5.2.37-2.dsc"
+    },
+    {
+      "name": "brotli",
+      "version": "1.1.0-2+deb13u1",
+      "dsc": "debian/pool/main/b/brotli/brotli_1.1.0-2+deb13u1.dsc"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8-6",
+      "dsc": "debian/pool/main/b/bzip2/bzip2_1.0.8-6.dsc"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20250419+deb13u1",
+      "dsc": "debian/pool/main/c/ca-certificates/ca-certificates_20250419+deb13u1.dsc"
+    },
+    {
+      "name": "cdebconf",
+      "version": "0.280",
+      "dsc": "debian/pool/main/c/cdebconf/cdebconf_0.280.dsc"
+    },
+    {
+      "name": "coreutils",
+      "version": "9.7-3",
+      "dsc": "debian/pool/main/c/coreutils/coreutils_9.7-3.dsc"
+    },
+    {
+      "name": "curl",
+      "version": "8.14.1-2+deb13u7",
+      "dsc": "debian/pool/main/c/curl/curl_8.14.1-2+deb13u7.dsc"
+    },
+    {
+      "name": "cyrus-sasl2",
+      "version": "2.1.28+dfsg1-9",
+      "dsc": "debian/pool/main/c/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1-9.dsc"
+    },
+    {
+      "name": "dash",
+      "version": "0.5.12-12",
+      "dsc": "debian/pool/main/d/dash/dash_0.5.12-12.dsc"
+    },
+    {
+      "name": "db5.3",
+      "version": "5.3.28+dfsg2-9",
+      "dsc": "debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.dsc"
+    },
+    {
+      "name": "dbus",
+      "version": "1.16.6-0+deb13u1",
+      "dsc": "debian-security/pool/updates/main/d/dbus/dbus_1.16.6-0+deb13u1.dsc"
+    },
+    {
+      "name": "debconf",
+      "version": "1.5.91",
+      "dsc": "debian/pool/main/d/debconf/debconf_1.5.91.dsc"
+    },
+    {
+      "name": "debian-archive-keyring",
+      "version": "2025.1",
+      "dsc": "debian/pool/main/d/debian-archive-keyring/debian-archive-keyring_2025.1.dsc"
+    },
+    {
+      "name": "debianutils",
+      "version": "5.23.2",
+      "dsc": "debian/pool/main/d/debianutils/debianutils_5.23.2.dsc"
+    },
+    {
+      "name": "diffutils",
+      "version": "1:3.10-4",
+      "dsc": "debian/pool/main/d/diffutils/diffutils_3.10-4.dsc"
+    },
+    {
+      "name": "dpkg",
+      "version": "1.22.22",
+      "dsc": "debian/pool/main/d/dpkg/dpkg_1.22.22.dsc"
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.47.2-3",
+      "dsc": "debian/pool/main/e/e2fsprogs/e2fsprogs_1.47.2-3.dsc"
+    },
+    {
+      "name": "elfutils",
+      "version": "0.192-4",
+      "dsc": "debian/pool/main/e/elfutils/elfutils_0.192-4.dsc"
+    },
+    {
+      "name": "expat",
+      "version": "2.9.0-1~deb13u1",
+      "dsc": "debian/pool/main/e/expat/expat_2.9.0-1~deb13u1.dsc"
+    },
+    {
+      "name": "findutils",
+      "version": "4.10.0-3",
+      "dsc": "debian/pool/main/f/findutils/findutils_4.10.0-3.dsc"
+    },
+    {
+      "name": "gcc-14",
+      "version": "14.2.0-19",
+      "dsc": "debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.dsc"
+    },
+    {
+      "name": "glibc",
+      "version": "2.41-12+deb13u6",
+      "dsc": "debian-security/pool/updates/main/g/glibc/glibc_2.41-12+deb13u6.dsc"
+    },
+    {
+      "name": "gmp",
+      "version": "2:6.3.0+dfsg-3",
+      "dsc": "debian/pool/main/g/gmp/gmp_6.3.0+dfsg-3.dsc"
+    },
+    {
+      "name": "gnutls28",
+      "version": "3.8.9-3+deb13u4",
+      "dsc": "debian/pool/main/g/gnutls28/gnutls28_3.8.9-3+deb13u4.dsc"
+    },
+    {
+      "name": "grep",
+      "version": "3.11-4",
+      "dsc": "debian/pool/main/g/grep/grep_3.11-4.dsc"
+    },
+    {
+      "name": "gzip",
+      "version": "1.13-1+deb13u1",
+      "dsc": "debian/pool/main/g/gzip/gzip_1.13-1+deb13u1.dsc"
+    },
+    {
+      "name": "hostname",
+      "version": "3.25",
+      "dsc": "debian/pool/main/h/hostname/hostname_3.25.dsc"
+    },
+    {
+      "name": "init-system-helpers",
+      "version": "1.69~deb13u1",
+      "dsc": "debian/pool/main/i/init-system-helpers/init-system-helpers_1.69~deb13u1.dsc"
+    },
+    {
+      "name": "iproute2",
+      "version": "6.15.0-1",
+      "dsc": "debian/pool/main/i/iproute2/iproute2_6.15.0-1.dsc"
+    },
+    {
+      "name": "iptables",
+      "version": "1.8.11-2",
+      "dsc": "debian/pool/main/i/iptables/iptables_1.8.11-2.dsc"
+    },
+    {
+      "name": "iputils",
+      "version": "3:20240905-3",
+      "dsc": "debian/pool/main/i/iputils/iputils_20240905-3.dsc"
+    },
+    {
+      "name": "jq",
+      "version": "1.7.1-6+deb13u4",
+      "dsc": "debian/pool/main/j/jq/jq_1.7.1-6+deb13u4.dsc"
+    },
+    {
+      "name": "keyutils",
+      "version": "1.6.3-6",
+      "dsc": "debian/pool/main/k/keyutils/keyutils_1.6.3-6.dsc"
+    },
+    {
+      "name": "kmod",
+      "version": "34.2-2",
+      "dsc": "debian/pool/main/k/kmod/kmod_34.2-2.dsc"
+    },
+    {
+      "name": "krb5",
+      "version": "1.21.3-5+deb13u2",
+      "dsc": "debian-security/pool/updates/main/k/krb5/krb5_1.21.3-5+deb13u2.dsc"
+    },
+    {
+      "name": "less",
+      "version": "668-1",
+      "dsc": "debian/pool/main/l/less/less_668-1.dsc"
+    },
+    {
+      "name": "libbpf",
+      "version": "1.5.0-3",
+      "dsc": "debian/pool/main/libb/libbpf/libbpf_1.5.0-3.dsc"
+    },
+    {
+      "name": "libbsd",
+      "version": "0.12.2-2",
+      "dsc": "debian/pool/main/libb/libbsd/libbsd_0.12.2-2.dsc"
+    },
+    {
+      "name": "libcap-ng",
+      "version": "0.8.5-4",
+      "dsc": "debian/pool/main/libc/libcap-ng/libcap-ng_0.8.5-4.dsc"
+    },
+    {
+      "name": "libcap2",
+      "version": "1:2.75-10+deb13u1",
+      "dsc": "debian/pool/main/libc/libcap2/libcap2_2.75-10+deb13u1.dsc"
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.8-2",
+      "dsc": "debian/pool/main/libf/libffi/libffi_3.4.8-2.dsc"
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.8-2",
+      "dsc": "debian/pool/main/libi/libidn2/libidn2_2.3.8-2.dsc"
+    },
+    {
+      "name": "libmd",
+      "version": "1.1.0-2",
+      "dsc": "debian/pool/main/libm/libmd/libmd_1.1.0-2.dsc"
+    },
+    {
+      "name": "libmnl",
+      "version": "1.0.5-3",
+      "dsc": "debian/pool/main/libm/libmnl/libmnl_1.0.5-3.dsc"
+    },
+    {
+      "name": "libonig",
+      "version": "6.9.9-1",
+      "dsc": "debian/pool/main/libo/libonig/libonig_6.9.9-1.dsc"
+    },
+    {
+      "name": "libpsl",
+      "version": "0.21.2-1.1",
+      "dsc": "debian/pool/main/libp/libpsl/libpsl_0.21.2-1.1.dsc"
+    },
+    {
+      "name": "libseccomp",
+      "version": "2.6.0-2",
+      "dsc": "debian/pool/main/libs/libseccomp/libseccomp_2.6.0-2.dsc"
+    },
+    {
+      "name": "libselinux",
+      "version": "3.8.1-1",
+      "dsc": "debian/pool/main/libs/libselinux/libselinux_3.8.1-1.dsc"
+    },
+    {
+      "name": "libsemanage",
+      "version": "3.8.1-1",
+      "dsc": "debian/pool/main/libs/libsemanage/libsemanage_3.8.1-1.dsc"
+    },
+    {
+      "name": "libsepol",
+      "version": "3.8.1-1",
+      "dsc": "debian/pool/main/libs/libsepol/libsepol_3.8.1-1.dsc"
+    },
+    {
+      "name": "libssh2",
+      "version": "1.11.1-1+deb13u2",
+      "dsc": "debian/pool/main/libs/libssh2/libssh2_1.11.1-1+deb13u2.dsc"
+    },
+    {
+      "name": "libtasn1-6",
+      "version": "4.20.0-2+deb13u1",
+      "dsc": "debian/pool/main/libt/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1.dsc"
+    },
+    {
+      "name": "libtirpc",
+      "version": "1.3.6+ds-1",
+      "dsc": "debian/pool/main/libt/libtirpc/libtirpc_1.3.6+ds-1.dsc"
+    },
+    {
+      "name": "libunistring",
+      "version": "1.3-2",
+      "dsc": "debian/pool/main/libu/libunistring/libunistring_1.3-2.dsc"
+    },
+    {
+      "name": "libxcrypt",
+      "version": "1:4.4.38-1",
+      "dsc": "debian/pool/main/libx/libxcrypt/libxcrypt_4.4.38-1.dsc"
+    },
+    {
+      "name": "libzstd",
+      "version": "1.5.7+dfsg-1+deb13u1",
+      "dsc": "debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg-1+deb13u1.dsc"
+    },
+    {
+      "name": "lz4",
+      "version": "1.10.0-4",
+      "dsc": "debian/pool/main/l/lz4/lz4_1.10.0-4.dsc"
+    },
+    {
+      "name": "mawk",
+      "version": "1.3.4.20250131-1",
+      "dsc": "debian/pool/main/m/mawk/mawk_1.3.4.20250131-1.dsc"
+    },
+    {
+      "name": "nano",
+      "version": "8.4-1+deb13u1",
+      "dsc": "debian/pool/main/n/nano/nano_8.4-1+deb13u1.dsc"
+    },
+    {
+      "name": "ncurses",
+      "version": "6.5+20250216-2",
+      "dsc": "debian/pool/main/n/ncurses/ncurses_6.5+20250216-2.dsc"
+    },
+    {
+      "name": "netbase",
+      "version": "6.5",
+      "dsc": "debian/pool/main/n/netbase/netbase_6.5.dsc"
+    },
+    {
+      "name": "nettle",
+      "version": "3.10.1-1",
+      "dsc": "debian/pool/main/n/nettle/nettle_3.10.1-1.dsc"
+    },
+    {
+      "name": "nghttp2",
+      "version": "1.64.0-1.1+deb13u2",
+      "dsc": "debian/pool/main/n/nghttp2/nghttp2_1.64.0-1.1+deb13u2.dsc"
+    },
+    {
+      "name": "nghttp3",
+      "version": "1.8.0-1",
+      "dsc": "debian/pool/main/n/nghttp3/nghttp3_1.8.0-1.dsc"
+    },
+    {
+      "name": "openldap",
+      "version": "2.6.10+dfsg-1",
+      "dsc": "debian/pool/main/o/openldap/openldap_2.6.10+dfsg-1.dsc"
+    },
+    {
+      "name": "openssl",
+      "version": "3.5.10-1~deb13u1",
+      "dsc": "debian-security/pool/updates/main/o/openssl/openssl_3.5.10-1~deb13u1.dsc"
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.25.5-3",
+      "dsc": "debian/pool/main/p/p11-kit/p11-kit_0.25.5-3.dsc"
+    },
+    {
+      "name": "pam",
+      "version": "1.7.0-5",
+      "dsc": "debian/pool/main/p/pam/pam_1.7.0-5.dsc"
+    },
+    {
+      "name": "pcre2",
+      "version": "10.46-1~deb13u3",
+      "dsc": "debian/pool/main/p/pcre2/pcre2_10.46-1~deb13u3.dsc"
+    },
+    {
+      "name": "perl",
+      "version": "5.40.1-6+deb13u1",
+      "dsc": "debian/pool/main/p/perl/perl_5.40.1-6+deb13u1.dsc"
+    },
+    {
+      "name": "procps",
+      "version": "2:4.0.4-9",
+      "dsc": "debian/pool/main/p/procps/procps_4.0.4-9.dsc"
+    },
+    {
+      "name": "rtmpdump",
+      "version": "2.4+20151223.gitfa8646d.1-2",
+      "dsc": "debian/pool/main/r/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1-2.dsc"
+    },
+    {
+      "name": "rust-aho-corasick",
+      "version": "1.1.3-1",
+      "dsc": "debian/pool/main/r/rust-aho-corasick/rust-aho-corasick_1.1.3-1.dsc"
+    },
+    {
+      "name": "rust-anstream",
+      "version": "0.6.15-1",
+      "dsc": "debian/pool/main/r/rust-anstream/rust-anstream_0.6.15-1.dsc"
+    },
+    {
+      "name": "rust-anstyle",
+      "version": "1.0.8-1",
+      "dsc": "debian/pool/main/r/rust-anstyle/rust-anstyle_1.0.8-1.dsc"
+    },
+    {
+      "name": "rust-anstyle-parse",
+      "version": "0.2.1-1",
+      "dsc": "debian/pool/main/r/rust-anstyle-parse/rust-anstyle-parse_0.2.1-1.dsc"
+    },
+    {
+      "name": "rust-anstyle-query",
+      "version": "1.0.0-1",
+      "dsc": "debian/pool/main/r/rust-anstyle-query/rust-anstyle-query_1.0.0-1.dsc"
+    },
+    {
+      "name": "rust-anyhow",
+      "version": "1.0.95-1",
+      "dsc": "debian/pool/main/r/rust-anyhow/rust-anyhow_1.0.95-1.dsc"
+    },
+    {
+      "name": "rust-argon2",
+      "version": "0.5.3-1",
+      "dsc": "debian/pool/main/r/rust-argon2/rust-argon2_0.5.3-1.dsc"
+    },
+    {
+      "name": "rust-base64",
+      "version": "0.22.1-1",
+      "dsc": "debian/pool/main/r/rust-base64/rust-base64_0.22.1-1.dsc"
+    },
+    {
+      "name": "rust-base64ct",
+      "version": "1.6.0-1",
+      "dsc": "debian/pool/main/r/rust-base64ct/rust-base64ct_1.6.0-1.dsc"
+    },
+    {
+      "name": "rust-bitflags",
+      "version": "2.8.0-1",
+      "dsc": "debian/pool/main/r/rust-bitflags/rust-bitflags_2.8.0-1.dsc"
+    },
+    {
+      "name": "rust-blake2",
+      "version": "0.10.6-3",
+      "dsc": "debian/pool/main/r/rust-blake2/rust-blake2_0.10.6-3.dsc"
+    },
+    {
+      "name": "rust-block-buffer",
+      "version": "0.10.4-1",
+      "dsc": "debian/pool/main/r/rust-block-buffer/rust-block-buffer_0.10.4-1.dsc"
+    },
+    {
+      "name": "rust-buffered-reader",
+      "version": "1.3.1-2",
+      "dsc": "debian/pool/main/r/rust-buffered-reader/rust-buffered-reader_1.3.1-2.dsc"
+    },
+    {
+      "name": "rust-cfg-if",
+      "version": "1.0.0-1",
+      "dsc": "debian/pool/main/r/rust-cfg-if/rust-cfg-if_1.0.0-1.dsc"
+    },
+    {
+      "name": "rust-chrono",
+      "version": "0.4.39-2",
+      "dsc": "debian/pool/main/r/rust-chrono/rust-chrono_0.4.39-2.dsc"
+    },
+    {
+      "name": "rust-clap",
+      "version": "4.5.23-1",
+      "dsc": "debian/pool/main/r/rust-clap/rust-clap_4.5.23-1.dsc"
+    },
+    {
+      "name": "rust-clap-builder",
+      "version": "4.5.23-1",
+      "dsc": "debian/pool/main/r/rust-clap-builder/rust-clap-builder_4.5.23-1.dsc"
+    },
+    {
+      "name": "rust-clap-lex",
+      "version": "0.7.4-1",
+      "dsc": "debian/pool/main/r/rust-clap-lex/rust-clap-lex_0.7.4-1.dsc"
+    },
+    {
+      "name": "rust-colorchoice",
+      "version": "1.0.0-1",
+      "dsc": "debian/pool/main/r/rust-colorchoice/rust-colorchoice_1.0.0-1.dsc"
+    },
+    {
+      "name": "rust-cpufeatures",
+      "version": "0.2.16-1",
+      "dsc": "debian/pool/main/r/rust-cpufeatures/rust-cpufeatures_0.2.16-1.dsc"
+    },
+    {
+      "name": "rust-crypto-common",
+      "version": "0.1.6-1",
+      "dsc": "debian/pool/main/r/rust-crypto-common/rust-crypto-common_0.1.6-1.dsc"
+    },
+    {
+      "name": "rust-digest",
+      "version": "0.10.7-2",
+      "dsc": "debian/pool/main/r/rust-digest/rust-digest_0.10.7-2.dsc"
+    },
+    {
+      "name": "rust-dyn-clone",
+      "version": "1.0.16-1",
+      "dsc": "debian/pool/main/r/rust-dyn-clone/rust-dyn-clone_1.0.16-1.dsc"
+    },
+    {
+      "name": "rust-generic-array",
+      "version": "0.14.7-1",
+      "dsc": "debian/pool/main/r/rust-generic-array/rust-generic-array_0.14.7-1.dsc"
+    },
+    {
+      "name": "rust-getrandom",
+      "version": "0.2.15-1",
+      "dsc": "debian/pool/main/r/rust-getrandom/rust-getrandom_0.2.15-1.dsc"
+    },
+    {
+      "name": "rust-iana-time-zone",
+      "version": "0.1.63-1",
+      "dsc": "debian/pool/main/r/rust-iana-time-zone/rust-iana-time-zone_0.1.63-1.dsc"
+    },
+    {
+      "name": "rust-idna",
+      "version": "1.0.3-2",
+      "dsc": "debian/pool/main/r/rust-idna/rust-idna_1.0.3-2.dsc"
+    },
+    {
+      "name": "rust-idna-adapter",
+      "version": "1.1.0-1",
+      "dsc": "debian/pool/main/r/rust-idna-adapter/rust-idna-adapter_1.1.0-1.dsc"
+    },
+    {
+      "name": "rust-idna-mapping",
+      "version": "1.0.0-1",
+      "dsc": "debian/pool/main/r/rust-idna-mapping/rust-idna-mapping_1.0.0-1.dsc"
+    },
+    {
+      "name": "rust-lalrpop-util",
+      "version": "0.20.0-1",
+      "dsc": "debian/pool/main/r/rust-lalrpop-util/rust-lalrpop-util_0.20.0-1.dsc"
+    },
+    {
+      "name": "rust-lazy-static",
+      "version": "1.5.0-1",
+      "dsc": "debian/pool/main/r/rust-lazy-static/rust-lazy-static_1.5.0-1.dsc"
+    },
+    {
+      "name": "rust-libc",
+      "version": "0.2.169-1",
+      "dsc": "debian/pool/main/r/rust-libc/rust-libc_0.2.169-1.dsc"
+    },
+    {
+      "name": "rust-linux-raw-sys",
+      "version": "0.4.14-1",
+      "dsc": "debian/pool/main/r/rust-linux-raw-sys/rust-linux-raw-sys_0.4.14-1.dsc"
+    },
+    {
+      "name": "rust-memchr",
+      "version": "2.7.4-1",
+      "dsc": "debian/pool/main/r/rust-memchr/rust-memchr_2.7.4-1.dsc"
+    },
+    {
+      "name": "rust-memsec",
+      "version": "0.7.0-1",
+      "dsc": "debian/pool/main/r/rust-memsec/rust-memsec_0.7.0-1.dsc"
+    },
+    {
+      "name": "rust-nettle",
+      "version": "7.3.0-1",
+      "dsc": "debian/pool/main/r/rust-nettle/rust-nettle_7.3.0-1.dsc"
+    },
+    {
+      "name": "rust-nettle-sys",
+      "version": "2.3.1-1",
+      "dsc": "debian/pool/main/r/rust-nettle-sys/rust-nettle-sys_2.3.1-1.dsc"
+    },
+    {
+      "name": "rust-num-traits",
+      "version": "0.2.19-2",
+      "dsc": "debian/pool/main/r/rust-num-traits/rust-num-traits_0.2.19-2.dsc"
+    },
+    {
+      "name": "rust-password-hash",
+      "version": "0.5.0-1",
+      "dsc": "debian/pool/main/r/rust-password-hash/rust-password-hash_0.5.0-1.dsc"
+    },
+    {
+      "name": "rust-rand-core",
+      "version": "0.6.4-2",
+      "dsc": "debian/pool/main/r/rust-rand-core/rust-rand-core_0.6.4-2.dsc"
+    },
+    {
+      "name": "rust-regex",
+      "version": "1.11.1-2",
+      "dsc": "debian/pool/main/r/rust-regex/rust-regex_1.11.1-2.dsc"
+    },
+    {
+      "name": "rust-regex-automata",
+      "version": "0.4.9-2",
+      "dsc": "debian/pool/main/r/rust-regex-automata/rust-regex-automata_0.4.9-2.dsc"
+    },
+    {
+      "name": "rust-regex-syntax",
+      "version": "0.8.5-1",
+      "dsc": "debian/pool/main/r/rust-regex-syntax/rust-regex-syntax_0.8.5-1.dsc"
+    },
+    {
+      "name": "rust-rustix",
+      "version": "0.38.37-4",
+      "dsc": "debian/pool/main/r/rust-rustix/rust-rustix_0.38.37-4.dsc"
+    },
+    {
+      "name": "rust-sequoia-openpgp",
+      "version": "2.0.0-2+deb13u1",
+      "dsc": "debian/pool/main/r/rust-sequoia-openpgp/rust-sequoia-openpgp_2.0.0-2+deb13u1.dsc"
+    },
+    {
+      "name": "rust-sequoia-policy-config",
+      "version": "0.8.0-1",
+      "dsc": "debian/pool/main/r/rust-sequoia-policy-config/rust-sequoia-policy-config_0.8.0-1.dsc"
+    },
+    {
+      "name": "rust-sequoia-sqv",
+      "version": "1.3.0-3",
+      "dsc": "debian/pool/main/r/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0-3.dsc"
+    },
+    {
+      "name": "rust-serde",
+      "version": "1.0.217-1",
+      "dsc": "debian/pool/main/r/rust-serde/rust-serde_1.0.217-1.dsc"
+    },
+    {
+      "name": "rust-sha1collisiondetection",
+      "version": "0.3.2-1",
+      "dsc": "debian/pool/main/r/rust-sha1collisiondetection/rust-sha1collisiondetection_0.3.2-1.dsc"
+    },
+    {
+      "name": "rust-smallvec",
+      "version": "1.13.2-1",
+      "dsc": "debian/pool/main/r/rust-smallvec/rust-smallvec_1.13.2-1.dsc"
+    },
+    {
+      "name": "rust-strsim-0.10",
+      "version": "0.10.0-4",
+      "dsc": "debian/pool/main/r/rust-strsim-0.10/rust-strsim-0.10_0.10.0-4.dsc"
+    },
+    {
+      "name": "rust-subtle",
+      "version": "2.6.1-1",
+      "dsc": "debian/pool/main/r/rust-subtle/rust-subtle_2.6.1-1.dsc"
+    },
+    {
+      "name": "rust-terminal-size",
+      "version": "0.4.1-2",
+      "dsc": "debian/pool/main/r/rust-terminal-size/rust-terminal-size_0.4.1-2.dsc"
+    },
+    {
+      "name": "rust-thiserror",
+      "version": "2.0.11-1",
+      "dsc": "debian/pool/main/r/rust-thiserror/rust-thiserror_2.0.11-1.dsc"
+    },
+    {
+      "name": "rust-thiserror-1",
+      "version": "1.0.69-1",
+      "dsc": "debian/pool/main/r/rust-thiserror-1/rust-thiserror-1_1.0.69-1.dsc"
+    },
+    {
+      "name": "rust-tinyvec",
+      "version": "1.6.0-2",
+      "dsc": "debian/pool/main/r/rust-tinyvec/rust-tinyvec_1.6.0-2.dsc"
+    },
+    {
+      "name": "rust-tinyvec-macros",
+      "version": "0.1.0-1",
+      "dsc": "debian/pool/main/r/rust-tinyvec-macros/rust-tinyvec-macros_0.1.0-1.dsc"
+    },
+    {
+      "name": "rust-toml-0.5",
+      "version": "0.5.11-4",
+      "dsc": "debian/pool/main/r/rust-toml-0.5/rust-toml-0.5_0.5.11-4.dsc"
+    },
+    {
+      "name": "rust-typenum",
+      "version": "1.17.0-3",
+      "dsc": "debian/pool/main/r/rust-typenum/rust-typenum_1.17.0-3.dsc"
+    },
+    {
+      "name": "rust-unicode-bidi",
+      "version": "0.3.17-1",
+      "dsc": "debian/pool/main/r/rust-unicode-bidi/rust-unicode-bidi_0.3.17-1.dsc"
+    },
+    {
+      "name": "rust-unicode-joining-type",
+      "version": "1.0.0-1",
+      "dsc": "debian/pool/main/r/rust-unicode-joining-type/rust-unicode-joining-type_1.0.0-1.dsc"
+    },
+    {
+      "name": "rust-unicode-normalization",
+      "version": "0.1.24-1",
+      "dsc": "debian/pool/main/r/rust-unicode-normalization/rust-unicode-normalization_0.1.24-1.dsc"
+    },
+    {
+      "name": "rust-utf8-iter",
+      "version": "1.0.4-1",
+      "dsc": "debian/pool/main/r/rust-utf8-iter/rust-utf8-iter_1.0.4-1.dsc"
+    },
+    {
+      "name": "rust-utf8parse",
+      "version": "0.2.1-1",
+      "dsc": "debian/pool/main/r/rust-utf8parse/rust-utf8parse_0.2.1-1.dsc"
+    },
+    {
+      "name": "rust-xxhash-rust",
+      "version": "0.8.15-1",
+      "dsc": "debian/pool/main/r/rust-xxhash-rust/rust-xxhash-rust_0.8.15-1.dsc"
+    },
+    {
+      "name": "rustc",
+      "version": "1.85.0+dfsg3-1",
+      "dsc": "debian/pool/main/r/rustc/rustc_1.85.0+dfsg3-1.dsc"
+    },
+    {
+      "name": "sed",
+      "version": "4.9-2+deb13u1",
+      "dsc": "debian/pool/main/s/sed/sed_4.9-2+deb13u1.dsc"
+    },
+    {
+      "name": "shadow",
+      "version": "1:4.17.5-0+deb13u1",
+      "dsc": "debian-security/pool/updates/main/s/shadow/shadow_4.17.5-0+deb13u1.dsc"
+    },
+    {
+      "name": "sqlite3",
+      "version": "3.46.1-7+deb13u2",
+      "dsc": "debian/pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.dsc"
+    },
+    {
+      "name": "systemd",
+      "version": "257.13-1~deb13u1",
+      "dsc": "debian/pool/main/s/systemd/systemd_257.13-1~deb13u1.dsc"
+    },
+    {
+      "name": "sysvinit",
+      "version": "3.14-4",
+      "dsc": "debian/pool/main/s/sysvinit/sysvinit_3.14-4.dsc"
+    },
+    {
+      "name": "tar",
+      "version": "1.35+dfsg-3.1",
+      "dsc": "debian/pool/main/t/tar/tar_1.35+dfsg-3.1.dsc"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-0+deb13u1",
+      "dsc": "debian/pool/main/t/tzdata/tzdata_2026f-0+deb13u1.dsc"
+    },
+    {
+      "name": "util-linux",
+      "version": "2.41.5-0+deb13u1",
+      "dsc": "debian/pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.dsc"
+    },
+    {
+      "name": "xxhash",
+      "version": "0.8.3-2",
+      "dsc": "debian/pool/main/x/xxhash/xxhash_0.8.3-2.dsc"
+    },
+    {
+      "name": "xz-utils",
+      "version": "5.8.1-1+deb13u2",
+      "dsc": "debian/pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.dsc"
+    },
+    {
+      "name": "zlib",
+      "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+      "dsc": "debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc"
+    }
+  ],
+  "files": [
+    {
+      "path": "debian-security/dists/trixie-security/InRelease",
+      "size": 43409,
+      "sha256": "849d9db7cc55094d693c970955388339b96b83ee0b933b41d4b5db2078e4d027"
+    },
+    {
+      "path": "debian-security/dists/trixie-security/main/binary-amd64/Packages.xz",
+      "size": 331312,
+      "sha256": "8239a8f862b79cc034eeae947d39b69c2de51f44492df5b976b98e4979cde439"
+    },
+    {
+      "path": "debian-security/dists/trixie-security/main/source/Sources.xz",
+      "size": 278764,
+      "sha256": "3b858a81da4b66fa381ec22c9d6fb03e1c99fd59a1fb81eb3f35bca3b5fbfe1c"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus-bin_1.16.6-0+deb13u1_amd64.deb",
+      "size": 82868,
+      "sha256": "749af5481ce26326b6b5febd5d43c2cbeafbe2a989f069e1dffa374863dd215f"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus-daemon_1.16.6-0+deb13u1_amd64.deb",
+      "size": 161888,
+      "sha256": "37b0bb08391522f51e9fa335eba0a006cccf23798ec87a779c19ebcb7cef25a2"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus-session-bus-common_1.16.6-0+deb13u1_all.deb",
+      "size": 55056,
+      "sha256": "4c4226e33b3b1b9270fe7ee9493d4f5673bf2c6c484e9527417302ad52ee6a88"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus-system-bus-common_1.16.6-0+deb13u1_all.deb",
+      "size": 56356,
+      "sha256": "015d0f220a5e4592e53026b0ffc3e5fd74e2a9297b99ff971dce4f295918ddd6"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus_1.16.6-0+deb13u1.debian.tar.xz",
+      "size": 67436,
+      "sha256": "f219a7cf012eba82aad1ab020e8f20978da38000dd2e625c6f17dd7f4ffaf7a1"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus_1.16.6-0+deb13u1.dsc",
+      "size": 3650,
+      "sha256": "ba415c8d4bfa92559bba448270003d841d2a0c7a513179a633ac95ca6130e056"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus_1.16.6-0+deb13u1_amd64.deb",
+      "size": 74344,
+      "sha256": "52a555806e87c876f4a29918e3cb10e57b245b7b15a4712ec62250a0567096fd"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus_1.16.6.orig.tar.xz",
+      "size": 1126320,
+      "sha256": "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/dbus_1.16.6.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "d0a6e4cbeaef381d8b56f78aa942679d63b3f3c4051d1c48fde2557fe60c818d"
+    },
+    {
+      "path": "debian-security/pool/updates/main/d/dbus/libdbus-1-3_1.16.6-0+deb13u1_amd64.deb",
+      "size": 180808,
+      "sha256": "d31c57efd9f75dbc86732f016ef7fb244edd9d0908186aaeddc7b6fb9109ff99"
+    },
+    {
+      "path": "debian-security/pool/updates/main/g/glibc/glibc_2.41-12+deb13u6.debian.tar.xz",
+      "size": 538464,
+      "sha256": "04dbed3792de0b90cef921e4c52720f62b1706703943dc3883d8249ecc2bf1e0"
+    },
+    {
+      "path": "debian-security/pool/updates/main/g/glibc/glibc_2.41-12+deb13u6.dsc",
+      "size": 7576,
+      "sha256": "9d517f8d3de5e02723cae4a72cecb6716c12124650a1a5b64512cea6b5193bb3"
+    },
+    {
+      "path": "debian-security/pool/updates/main/g/glibc/glibc_2.41.orig.tar.xz",
+      "size": 20323540,
+      "sha256": "f24aa441021121a79266f0d75242706cab8843a47901fefe74527491807f1998"
+    },
+    {
+      "path": "debian-security/pool/updates/main/g/glibc/libc-bin_2.41-12+deb13u6_amd64.deb",
+      "size": 640492,
+      "sha256": "dd40c7d860e114b554160c0c2834b91dd2d8f01d0ed20c7c429621aee15dd3b0"
+    },
+    {
+      "path": "debian-security/pool/updates/main/g/glibc/libc6_2.41-12+deb13u6_amd64.deb",
+      "size": 2852508,
+      "sha256": "e9bb3497fa0def62266ef6300d07ce830ef52d52922352723417d3719ef87f0e"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/krb5_1.21.3-5+deb13u2.debian.tar.xz",
+      "size": 123616,
+      "sha256": "68e3ce5ebfffb8c47a7378b09b36b279791b1994b9df3d9a016d5e105f42a02b"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/krb5_1.21.3-5+deb13u2.dsc",
+      "size": 3429,
+      "sha256": "72f1fd2681f4688b64a762599480fbd7612d0f5f2cb9f4ce1b21a9eaeee4791d"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/krb5_1.21.3.orig.tar.gz",
+      "size": 9136145,
+      "sha256": "b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/krb5_1.21.3.orig.tar.gz.asc",
+      "size": 833,
+      "sha256": "85047c935fe949ef2e275885451b168557b923dd13a5aab0ef8fe6acd27b94d7"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb",
+      "size": 139256,
+      "sha256": "92e4d11b61d702ae5bcb4293c9af69625ea1cd62aac0d87db9b0344217d749be"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/libk5crypto3_1.21.3-5+deb13u2_amd64.deb",
+      "size": 82028,
+      "sha256": "782e113c8186a413b422ff2bf989874f9a5496002fd6f0ca05bd136eaca4b8b3"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/libkrb5-3_1.21.3-5+deb13u2_amd64.deb",
+      "size": 328056,
+      "sha256": "cf58784dc2160fbab7968edbfa8a789c7149b5c81ae2e8300286f98763c4d92d"
+    },
+    {
+      "path": "debian-security/pool/updates/main/k/krb5/libkrb5support0_1.21.3-5+deb13u2_amd64.deb",
+      "size": 33960,
+      "sha256": "b4e2515f3d5ebda994498cee895d7ba3942ac9182570087acbd1638df2b8acf4"
+    },
+    {
+      "path": "debian-security/pool/updates/main/libz/libzstd/libzstd1_1.5.7+dfsg-1+deb13u1_amd64.deb",
+      "size": 304140,
+      "sha256": "23a6f8a774d5dceda5f759b4ecdcdd652dfbefbf8271912e6a7ab0ee3250dc75"
+    },
+    {
+      "path": "debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg-1+deb13u1.debian.tar.xz",
+      "size": 24276,
+      "sha256": "adc44c628b74a7a4eff4fbed4681e8fdc8ffe8e4bc31aa9ea6a41a07a2281d23"
+    },
+    {
+      "path": "debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg-1+deb13u1.dsc",
+      "size": 2403,
+      "sha256": "32f2d49685864a4f03f639ac59cfd19674b650e1f2b007705b01342cb0fd5cc3"
+    },
+    {
+      "path": "debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg.orig.tar.xz",
+      "size": 1834780,
+      "sha256": "0c092ef267edce57ba7f3f2645c861f72eaf5e76273c6c3632869423464b90a5"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/libssl3t64_3.5.10-1~deb13u1_amd64.deb",
+      "size": 2472404,
+      "sha256": "0637cf06d62cb22ef7b285b2e9b43a2ad6c27efcd6cc477e4b17115ded573031"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/openssl-provider-legacy_3.5.10-1~deb13u1_amd64.deb",
+      "size": 325656,
+      "sha256": "15c713d20c7a6793d71cd1fc701410d4dd263ca4dd993361387dce1d48bb0bda"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/openssl_3.5.10-1~deb13u1.debian.tar.xz",
+      "size": 55316,
+      "sha256": "f7070b93df6b523fedf2c54e1e4e9d7081e01d9bc1d34f8a305ba82390648d50"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/openssl_3.5.10-1~deb13u1.dsc",
+      "size": 2717,
+      "sha256": "6f27da43277909bd1552ee6b8e3b004d42d49f3482366fb5a87338f354771b8f"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/openssl_3.5.10-1~deb13u1_amd64.deb",
+      "size": 1524276,
+      "sha256": "e525d011b6f9911b831260b9204e421c0fc1c3bf007b0070d4928ee7f7f4b890"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/openssl_3.5.10.orig.tar.gz",
+      "size": 53337293,
+      "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+    },
+    {
+      "path": "debian-security/pool/updates/main/o/openssl/openssl_3.5.10.orig.tar.gz.asc",
+      "size": 931,
+      "sha256": "4e5d2a47208b18db1859b1c612bdb09b57a53c2941b643ace215081a0582798d"
+    },
+    {
+      "path": "debian-security/pool/updates/main/s/shadow/login.defs_4.17.5-0+deb13u1_all.deb",
+      "size": 186252,
+      "sha256": "3fb067d6e9491eb88024ed12f2356394c1ae60e6da50291830ec9bccb28bd798"
+    },
+    {
+      "path": "debian-security/pool/updates/main/s/shadow/passwd_4.17.5-0+deb13u1_amd64.deb",
+      "size": 1227048,
+      "sha256": "35deae8ce611c865bc9fc88120d9e4eaa93e001324a1db8403adfec280ce693b"
+    },
+    {
+      "path": "debian-security/pool/updates/main/s/shadow/shadow_4.17.5-0+deb13u1.debian.tar.xz",
+      "size": 171060,
+      "sha256": "8d337cd156ae632f89d8e58162c96248463fbc698c66b9e2d15ebaaaf9af3797"
+    },
+    {
+      "path": "debian-security/pool/updates/main/s/shadow/shadow_4.17.5-0+deb13u1.dsc",
+      "size": 2278,
+      "sha256": "dae5ace68b44a9d2cf832c46fcf264cd4a7110be481df2d96eb13408d11c5855"
+    },
+    {
+      "path": "debian-security/pool/updates/main/s/shadow/shadow_4.17.5.orig.tar.xz",
+      "size": 2329156,
+      "sha256": "6c1aa7a3784221462bb80f959bd72add9109f019fcfbd13062f38226a66f3744"
+    },
+    {
+      "path": "debian-security/pool/updates/main/s/shadow/shadow_4.17.5.orig.tar.xz.asc",
+      "size": 488,
+      "sha256": "43f094cdf6e11396886b9b054dba2d69b376d31b9daf29703c7f31650e658d06"
+    },
+    {
+      "path": "debian/dists/trixie-updates/InRelease",
+      "size": 47340,
+      "sha256": "604d627ebbef69dc4aef3f4b7dcf9c6e1dac8771fc7d89988a4ed4276dc51809"
+    },
+    {
+      "path": "debian/dists/trixie-updates/main/binary-amd64/Packages.xz",
+      "size": 1108,
+      "sha256": "eea860c5dea11680e64299adb2736c2367c4235763a66f2b70ca61ce1b51978a"
+    },
+    {
+      "path": "debian/dists/trixie-updates/main/source/Sources.xz",
+      "size": 1400,
+      "sha256": "810077786dba4b427b1f8aa18a6a3e72cf3e4226cd1c52dea02e91de020bdf50"
+    },
+    {
+      "path": "debian/dists/trixie/InRelease",
+      "size": 140420,
+      "sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870"
+    },
+    {
+      "path": "debian/dists/trixie/main/binary-amd64/Packages.xz",
+      "size": 9679304,
+      "sha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412"
+    },
+    {
+      "path": "debian/dists/trixie/main/source/Sources.xz",
+      "size": 10538456,
+      "sha256": "b449439c113900c8607c1005f7a1ec0704d0f3b7376ba312b2150c79e4e4e06c"
+    },
+    {
+      "path": "debian/pool/main/a/acl/acl_2.3.2-2.debian.tar.xz",
+      "size": 24296,
+      "sha256": "e27b6e194c0a7554595d76f96acdceb800631bdc46c36457b73bc7e4a0c5f2ee"
+    },
+    {
+      "path": "debian/pool/main/a/acl/acl_2.3.2-2.dsc",
+      "size": 2604,
+      "sha256": "1f42130ccb5442fe2db2aee1dcc03c51a31512dd2519a38e8fc9270c5abbc807"
+    },
+    {
+      "path": "debian/pool/main/a/acl/acl_2.3.2.orig.tar.xz",
+      "size": 371680,
+      "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd"
+    },
+    {
+      "path": "debian/pool/main/a/acl/acl_2.3.2.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "184c6a903490885a096095db67b433a04542c6569f167cbe8115268c0f227273"
+    },
+    {
+      "path": "debian/pool/main/a/acl/libacl1_2.3.2-2+b1_amd64.deb",
+      "size": 32860,
+      "sha256": "08074f01e384bc07c0c2d79a58cf4a6523f71cf75d1808101c79617656c9a39d"
+    },
+    {
+      "path": "debian/pool/main/a/adduser/adduser_3.152.dsc",
+      "size": 1678,
+      "sha256": "5ad23648a879d006e7a57d351720d4cbbbe3fb5e274ea52beb4f619896b9d520"
+    },
+    {
+      "path": "debian/pool/main/a/adduser/adduser_3.152.tar.xz",
+      "size": 334252,
+      "sha256": "484cdde2d48053be40657b564375469fc577e89f3b984b01aed247b6081355b8"
+    },
+    {
+      "path": "debian/pool/main/a/adduser/adduser_3.152_all.deb",
+      "size": 190932,
+      "sha256": "e50984d2e1ef6300e3fd51303839842189a077b10cb5cadff1923df10c61c493"
+    },
+    {
+      "path": "debian/pool/main/a/apparmor/apparmor_4.1.0-1.debian.tar.xz",
+      "size": 93168,
+      "sha256": "85d693ea43458bd07a98fe9504ae6a2da309cb5820eef62871e1a6ed43d34084"
+    },
+    {
+      "path": "debian/pool/main/a/apparmor/apparmor_4.1.0-1.dsc",
+      "size": 3269,
+      "sha256": "db02d7e4a32280d01ee91aaf5b38f31a9b12f3ebf187c74ccd5f903dbde32b50"
+    },
+    {
+      "path": "debian/pool/main/a/apparmor/apparmor_4.1.0.orig.tar.gz",
+      "size": 8496942,
+      "sha256": "c4422381941a6f30b7a5c9ee1defb7bc4efe3adbee3f99d642aa6e9bb8bcffcf"
+    },
+    {
+      "path": "debian/pool/main/a/apparmor/apparmor_4.1.0.orig.tar.gz.asc",
+      "size": 870,
+      "sha256": "9c606402ec543f494c43ee9707f993da21a0ac68dccd8cdd4ca3e308b436addb"
+    },
+    {
+      "path": "debian/pool/main/a/apparmor/libapparmor1_4.1.0-1_amd64.deb",
+      "size": 43688,
+      "sha256": "4158976c77038b93021967f425b4cc505df18c4f5e3f444732399e7ed4af4419"
+    },
+    {
+      "path": "debian/pool/main/a/apt/apt_3.0.4.dsc",
+      "size": 3091,
+      "sha256": "efc029dbfb0e264dfb38a8bf34398a8d3709cd35a463c270153b59e2e4ffb404"
+    },
+    {
+      "path": "debian/pool/main/a/apt/apt_3.0.4.tar.xz",
+      "size": 2423460,
+      "sha256": "e853aec49afbe520ebcd4dbcbc98e1c55262c6bf1c119cf43e6aec69752443c6"
+    },
+    {
+      "path": "debian/pool/main/a/apt/apt_3.0.4_amd64.deb",
+      "size": 1453228,
+      "sha256": "15c2030e0fb46580af4f1b4cc303f4bd26da781b004e99763bc9eff7cf8e19b8"
+    },
+    {
+      "path": "debian/pool/main/a/apt/libapt-pkg7.0_3.0.4_amd64.deb",
+      "size": 1113872,
+      "sha256": "577eb8f489de419290102364892dbd13ca256297b61f96d61b114fd4ac18be41"
+    },
+    {
+      "path": "debian/pool/main/a/attr/attr_2.5.2-3.debian.tar.xz",
+      "size": 32260,
+      "sha256": "153f98c87575277ea021e24dae36293b7738699174438a2060b47e8312b771e3"
+    },
+    {
+      "path": "debian/pool/main/a/attr/attr_2.5.2-3.dsc",
+      "size": 2576,
+      "sha256": "c2ae3e15db059029030ddf4fdac179d8f90d423f2310a6ef8c745ba28ac18b0a"
+    },
+    {
+      "path": "debian/pool/main/a/attr/attr_2.5.2.orig.tar.xz",
+      "size": 334180,
+      "sha256": "f2e97b0ab7ce293681ab701915766190d607a1dba7fae8a718138150b700a70b"
+    },
+    {
+      "path": "debian/pool/main/a/attr/attr_2.5.2.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "eeac729088d3c6379e91b7596cb3582e46b047c47f0fa3c5c77f9c9e84dc3a4c"
+    },
+    {
+      "path": "debian/pool/main/a/attr/libattr1_2.5.2-3_amd64.deb",
+      "size": 22876,
+      "sha256": "606b5ee12ea2786be607a17f40c1fb5e65c76ceaff66665bdf8f8c6c1b71d1fb"
+    },
+    {
+      "path": "debian/pool/main/a/audit/audit_4.0.2-2+deb13u1.debian.tar.xz",
+      "size": 25008,
+      "sha256": "ab39cb2d6dc6b0440da37f085b643dffc86d8cc5370b5cc6502d36b53edaa862"
+    },
+    {
+      "path": "debian/pool/main/a/audit/audit_4.0.2-2+deb13u1.dsc",
+      "size": 2761,
+      "sha256": "f72198219d4a50967e328a143c9c0a7ba981c8f3790b2880465b8a80ac33850e"
+    },
+    {
+      "path": "debian/pool/main/a/audit/audit_4.0.2.orig.tar.gz",
+      "size": 1198769,
+      "sha256": "d5d1b5d50ee4a2d0d17875bc6ae6bd6a7d5b34d9557ea847a39faec531faaa0a"
+    },
+    {
+      "path": "debian/pool/main/a/audit/libaudit-common_4.0.2-2+deb13u1_all.deb",
+      "size": 12812,
+      "sha256": "b9d32e5ff04fd747aacb7d6b3ebbbbf734ddefb2f1695f0b1b2a4b5e51b1052e"
+    },
+    {
+      "path": "debian/pool/main/a/audit/libaudit1_4.0.2-2+deb13u1_amd64.deb",
+      "size": 57680,
+      "sha256": "3d1dd3f031a56f01b747e2acc0e14575212580e6fa63d800c44cb0a31f1edfd7"
+    },
+    {
+      "path": "debian/pool/main/b/base-files/base-files_13.8+deb13u8.dsc",
+      "size": 1247,
+      "sha256": "034d399f488ceb536a407fd1138eb6b564ec709be4c19f636ff9166bb7295472"
+    },
+    {
+      "path": "debian/pool/main/b/base-files/base-files_13.8+deb13u8.tar.xz",
+      "size": 83524,
+      "sha256": "a86beb649384499dfa575d52dca5cc8418a51b60b4ea081dd00a68c1abd792c2"
+    },
+    {
+      "path": "debian/pool/main/b/base-files/base-files_13.8+deb13u8_amd64.deb",
+      "size": 88324,
+      "sha256": "f5a0546098f38bad5843380521781fe7214e5a283d3bed63f79c505545f262af"
+    },
+    {
+      "path": "debian/pool/main/b/base-passwd/base-passwd_3.6.7.dsc",
+      "size": 1891,
+      "sha256": "23dafe71f85d7595d9e20efba17729c1c975a33bd469cf09bfad9e96b1f542f3"
+    },
+    {
+      "path": "debian/pool/main/b/base-passwd/base-passwd_3.6.7.tar.xz",
+      "size": 60872,
+      "sha256": "cf869870fed7862b57bfa9e99cd5cd6f365e2349705a1b65af7fc182629bd1ab"
+    },
+    {
+      "path": "debian/pool/main/b/base-passwd/base-passwd_3.6.7_amd64.deb",
+      "size": 53712,
+      "sha256": "cf31c6956ab5f65815d9d9ea1615c4f78ecd2893c31119658248a4756cee83e7"
+    },
+    {
+      "path": "debian/pool/main/b/bash/bash_5.2.37-2+b10_amd64.deb",
+      "size": 1500792,
+      "sha256": "2fd7b04f1b7caa29c4e683f5216e6af354a41e3cdcf6e75394d7cda680f9ab82"
+    },
+    {
+      "path": "debian/pool/main/b/bash/bash_5.2.37-2.debian.tar.xz",
+      "size": 88360,
+      "sha256": "42e03ef523258b61fa765b8c9719d7bf461f2a274260d07fbe45ca7e4627923a"
+    },
+    {
+      "path": "debian/pool/main/b/bash/bash_5.2.37-2.dsc",
+      "size": 2162,
+      "sha256": "7e5f6d5a26093e812f8841d5cf3245054102e86986017d8edd859417b03707f9"
+    },
+    {
+      "path": "debian/pool/main/b/bash/bash_5.2.37.orig.tar.xz",
+      "size": 5600932,
+      "sha256": "370704c9c859f4060b7df19055e43bb9b5fa09d887699cf6ba87885c5485d36a"
+    },
+    {
+      "path": "debian/pool/main/b/brotli/brotli_1.1.0-2+deb13u1.debian.tar.xz",
+      "size": 7764,
+      "sha256": "848994612c6eb5e413d7df0e307ec7661855f5383c8cd10507e890fb7ee809ff"
+    },
+    {
+      "path": "debian/pool/main/b/brotli/brotli_1.1.0-2+deb13u1.dsc",
+      "size": 2469,
+      "sha256": "64a1cd7422150e5c639d9892d6ffa837438b341f521e68ac4e75f6ef4eca49a2"
+    },
+    {
+      "path": "debian/pool/main/b/brotli/brotli_1.1.0.orig.tar.gz",
+      "size": 512036,
+      "sha256": "10973f4b4199eafa1d5735ef661ddb2ec2f97319ee9fd1824d4aabe08cff5265"
+    },
+    {
+      "path": "debian/pool/main/b/brotli/libbrotli1_1.1.0-2+deb13u1_amd64.deb",
+      "size": 303640,
+      "sha256": "db46824c60fee46aff3cc0be3e5f736bc606cae669b1fb17516a41e8073251a9"
+    },
+    {
+      "path": "debian/pool/main/b/bzip2/bzip2_1.0.8-6.debian.tar.bz2",
+      "size": 26991,
+      "sha256": "648ed0dac9a041ba6951e0cca521628aa39947cefee78139f7b934a5dc502095"
+    },
+    {
+      "path": "debian/pool/main/b/bzip2/bzip2_1.0.8-6.dsc",
+      "size": 1604,
+      "sha256": "cd3bfd77254a6b5ef1be144bdc90a0dd374bc8206afd98ba4abf828741b79820"
+    },
+    {
+      "path": "debian/pool/main/b/bzip2/bzip2_1.0.8.orig.tar.gz",
+      "size": 810029,
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269"
+    },
+    {
+      "path": "debian/pool/main/b/bzip2/libbz2-1.0_1.0.8-6_amd64.deb",
+      "size": 37912,
+      "sha256": "cba4cda04244b5e481bb15524bc3c983a7d1b6f330013b9b381706a2fcb65310"
+    },
+    {
+      "path": "debian/pool/main/c/ca-certificates/ca-certificates_20250419+deb13u1.dsc",
+      "size": 1924,
+      "sha256": "347487e99c0b9f09150c8d78ad03e3552545c3904d5e0d7f731ef2ef79d484d4"
+    },
+    {
+      "path": "debian/pool/main/c/ca-certificates/ca-certificates_20250419+deb13u1.tar.xz",
+      "size": 277284,
+      "sha256": "1b2e3d0b90cfc62ac8033d64e18ea4649fbb2a01c937c9ac9d36e762da6b9446"
+    },
+    {
+      "path": "debian/pool/main/c/ca-certificates/ca-certificates_20250419+deb13u1_all.deb",
+      "size": 160720,
+      "sha256": "c10585ac22c7f617a73d394eea29ba71d0356f350ae973b19043d1b017f80f54"
+    },
+    {
+      "path": "debian/pool/main/c/cdebconf/cdebconf_0.280.dsc",
+      "size": 2703,
+      "sha256": "36cdaa45fca445d2164fbdd81faad9918d748fa703678d8af237354d5744b1d1"
+    },
+    {
+      "path": "debian/pool/main/c/cdebconf/cdebconf_0.280.tar.xz",
+      "size": 286132,
+      "sha256": "c42115131939845e452a323ceded937efad3b2e3e1b80a1a186f9d5c494a43a2"
+    },
+    {
+      "path": "debian/pool/main/c/cdebconf/libdebconfclient0_0.280_amd64.deb",
+      "size": 10632,
+      "sha256": "25acadc8b394bc86d05df16e70975e523f8f839a7d8d6d5e22c1cafdcef741aa"
+    },
+    {
+      "path": "debian/pool/main/c/coreutils/coreutils_9.7-3.debian.tar.xz",
+      "size": 26820,
+      "sha256": "483f77876a080577f63da1d004cc1cf17d16df65d6925aefdd3294c6101eccfb"
+    },
+    {
+      "path": "debian/pool/main/c/coreutils/coreutils_9.7-3.dsc",
+      "size": 2122,
+      "sha256": "c3a207e3aaad165765c7a6fab89045f5fd20035fea6830b9f9ebbb92ebfbff89"
+    },
+    {
+      "path": "debian/pool/main/c/coreutils/coreutils_9.7-3_amd64.deb",
+      "size": 3023556,
+      "sha256": "1299ab6f9389a288eb2f5f3dd222c26cc777b9a2d5ecb6ee4cbd340cebcdada2"
+    },
+    {
+      "path": "debian/pool/main/c/coreutils/coreutils_9.7.orig.tar.xz",
+      "size": 6158960,
+      "sha256": "e8bb26ad0293f9b5a1fc43fb42ba970e312c66ce92c1b0b16713d7500db251bf"
+    },
+    {
+      "path": "debian/pool/main/c/coreutils/coreutils_9.7.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "5070e9428bd372a7fa1f66b395b81092bb40c98f9f56a2e2bc55c47fd387e901"
+    },
+    {
+      "path": "debian/pool/main/c/curl/curl_8.14.1-2+deb13u7.debian.tar.xz",
+      "size": 75756,
+      "sha256": "e0f627ee2b9ae61078b2835edc25c8b94a0b57e180a1bc72dd8636ef260c370b"
+    },
+    {
+      "path": "debian/pool/main/c/curl/curl_8.14.1-2+deb13u7.dsc",
+      "size": 3263,
+      "sha256": "a559b829ff852b2ee1ac0e448b5d9c18e0f94875bc820d037609d4d807ac6f57"
+    },
+    {
+      "path": "debian/pool/main/c/curl/curl_8.14.1-2+deb13u7_amd64.deb",
+      "size": 270212,
+      "sha256": "135636bd8b713c582d33e50ec4e36ea55cc3c5da3f12bbeb6b87d2bcbd3a0649"
+    },
+    {
+      "path": "debian/pool/main/c/curl/curl_8.14.1.orig.tar.gz",
+      "size": 4250332,
+      "sha256": "6766ada7101d292b42b8b15681120acd68effa4a9660935853cf6d61f0d984d4"
+    },
+    {
+      "path": "debian/pool/main/c/curl/curl_8.14.1.orig.tar.gz.asc",
+      "size": 488,
+      "sha256": "39cc2ec8ddc39d04e3e7101bbed46d858d0875cbb297a6bfa20959fa2bc7d5c7"
+    },
+    {
+      "path": "debian/pool/main/c/curl/libcurl4t64_8.14.1-2+deb13u7_amd64.deb",
+      "size": 391640,
+      "sha256": "4f89bd3e7a33bbd8f7422817a8a8e2233c9e194fda9c331e33bf98705f525bfc"
+    },
+    {
+      "path": "debian/pool/main/c/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1-9.debian.tar.xz",
+      "size": 99180,
+      "sha256": "8215afa01ee2907da0a650bfa6b9cf0fae12f2611a098eedd853b5e71adf6623"
+    },
+    {
+      "path": "debian/pool/main/c/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1-9.dsc",
+      "size": 3306,
+      "sha256": "179cda376ee9f9a54098f902174299dd183ae78c703f72b86bd4c3297db4c153"
+    },
+    {
+      "path": "debian/pool/main/c/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1.orig.tar.xz",
+      "size": 794540,
+      "sha256": "e796a5d85d1a85e1b433d43504e467f9075c7ebc0b45730a3996cf11b1deada4"
+    },
+    {
+      "path": "debian/pool/main/c/cyrus-sasl2/libsasl2-2_2.1.28+dfsg1-9_amd64.deb",
+      "size": 57512,
+      "sha256": "66e49d7ae026811b49a0050f18b0325960a2625ffd1ff60d91b7844a815fa9d2"
+    },
+    {
+      "path": "debian/pool/main/c/cyrus-sasl2/libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb",
+      "size": 19768,
+      "sha256": "a5c38659fbd62c33c6d9bfa2be43e75a572d1818531aad32dd74d0a58cc4bd19"
+    },
+    {
+      "path": "debian/pool/main/d/dash/dash_0.5.12-12.debian.tar.xz",
+      "size": 47300,
+      "sha256": "a278acb5d9a1f5d9a086d36a547287cbf3105b8f33c0e62d86d264decf5ba1ad"
+    },
+    {
+      "path": "debian/pool/main/d/dash/dash_0.5.12-12.dsc",
+      "size": 1460,
+      "sha256": "589efc4d87a4ae4745c273bdb33198d7c4f28a71736a8ece81d3677cf9c6e5ce"
+    },
+    {
+      "path": "debian/pool/main/d/dash/dash_0.5.12-12_amd64.deb",
+      "size": 98504,
+      "sha256": "a8902cb6d8650134764a25fb80aec8589d858ef71ece1680a62e84816c37bb04"
+    },
+    {
+      "path": "debian/pool/main/d/dash/dash_0.5.12.orig.tar.gz",
+      "size": 246054,
+      "sha256": "6a474ac46e8b0b32916c4c60df694c82058d3297d8b385b74508030ca4a8f28a"
+    },
+    {
+      "path": "debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.debian.tar.xz",
+      "size": 36412,
+      "sha256": "21fe6ee0491c83d0c34fe52e0e0e423946172eff68262584a0cc8ef880c36b74"
+    },
+    {
+      "path": "debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.dsc",
+      "size": 2373,
+      "sha256": "045f392c75dffc9d4f3bd44978b90ca8d45b935cf0ae4202bf79a760f2ce07b1"
+    },
+    {
+      "path": "debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2.orig.tar.xz",
+      "size": 21287688,
+      "sha256": "ad41b507415dec8316e828b2230242af2251d2c86eefa3c7aa9ef47c5239ef33"
+    },
+    {
+      "path": "debian/pool/main/d/db5.3/libdb5.3t64_5.3.28+dfsg2-9_amd64.deb",
+      "size": 703676,
+      "sha256": "18d02510ee78b67e4504ba050176797a200ff24214a7cd318082ab60ad7bf3fc"
+    },
+    {
+      "path": "debian/pool/main/d/debconf/debconf_1.5.91.dsc",
+      "size": 2035,
+      "sha256": "1aa3ceaef24ef533cfffe7f9ca750c6325dbaea86a7abca77cb4439ceae930d8"
+    },
+    {
+      "path": "debian/pool/main/d/debconf/debconf_1.5.91.tar.xz",
+      "size": 609964,
+      "sha256": "18f3f43924ccc870be483d7c5f1a9be59e51ae1da403059d654666b5a175bf15"
+    },
+    {
+      "path": "debian/pool/main/d/debconf/debconf_1.5.91_all.deb",
+      "size": 121088,
+      "sha256": "1ddc7e6c5925f748eefb7ca811d98e049f18c158bb21fbc7e122262ce6011e49"
+    },
+    {
+      "path": "debian/pool/main/d/debian-archive-keyring/debian-archive-keyring_2025.1.dsc",
+      "size": 1267,
+      "sha256": "09604bd8d4562a1e942e5d1a19a6b82447cbdeb2e7c7f0df7c32a2503647ea47"
+    },
+    {
+      "path": "debian/pool/main/d/debian-archive-keyring/debian-archive-keyring_2025.1.tar.xz",
+      "size": 138248,
+      "sha256": "2d019c3fa19c42da4d37571e473c296286dad0214cb3bd5cafd99f04a8bf5471"
+    },
+    {
+      "path": "debian/pool/main/d/debian-archive-keyring/debian-archive-keyring_2025.1_all.deb",
+      "size": 179244,
+      "sha256": "9ea7778e443144ca490668737a8ab22dd3e748bb99e805e22ec055abeb3c7fac"
+    },
+    {
+      "path": "debian/pool/main/d/debianutils/debianutils_5.23.2.dsc",
+      "size": 1908,
+      "sha256": "471b65deec232bb033f3e3e06d5bf64dac0ced474c6fd61d41538f3f3de876f8"
+    },
+    {
+      "path": "debian/pool/main/d/debianutils/debianutils_5.23.2.tar.xz",
+      "size": 82376,
+      "sha256": "79e524b7526dba2ec5c409d0ee52ebec135815cf5b2907375d444122e0594b69"
+    },
+    {
+      "path": "debian/pool/main/d/debianutils/debianutils_5.23.2_amd64.deb",
+      "size": 92360,
+      "sha256": "720e43fda316676076498b4224ad3318049deafe60cc7c601011048de03ee97d"
+    },
+    {
+      "path": "debian/pool/main/d/diffutils/diffutils_3.10-4.debian.tar.xz",
+      "size": 14304,
+      "sha256": "8588b6ffb897ccff46c583e58ef50500b2511eee41949b21e8afa5439712c2c7"
+    },
+    {
+      "path": "debian/pool/main/d/diffutils/diffutils_3.10-4.dsc",
+      "size": 1875,
+      "sha256": "087b414ddfc92161a30186926bc4b4ac02c7cba589b0323561cacd54c8b48392"
+    },
+    {
+      "path": "debian/pool/main/d/diffutils/diffutils_3.10-4_amd64.deb",
+      "size": 386504,
+      "sha256": "d3412669f7ae53ba895c3a509620ea7494ec1a36faa204c5215442ced381a479"
+    },
+    {
+      "path": "debian/pool/main/d/diffutils/diffutils_3.10.orig.tar.xz",
+      "size": 1624240,
+      "sha256": "90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e"
+    },
+    {
+      "path": "debian/pool/main/d/diffutils/diffutils_3.10.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "a94faf8f1baa04ff220f7b2ccb137c16337284e023ebc4a1d5df475c08d810f7"
+    },
+    {
+      "path": "debian/pool/main/d/dpkg/dpkg_1.22.22.dsc",
+      "size": 3449,
+      "sha256": "fc481d9b87cd4416cd55673cc1fa716b57480a6b23253ac0d87c1abbfad4c964"
+    },
+    {
+      "path": "debian/pool/main/d/dpkg/dpkg_1.22.22.tar.xz",
+      "size": 5746724,
+      "sha256": "d5ea9f132deec8030b50ab2a02ade2b49f0c7a195805a302c8301156fe833a57"
+    },
+    {
+      "path": "debian/pool/main/d/dpkg/dpkg_1.22.22_amd64.deb",
+      "size": 1537216,
+      "sha256": "3e800c6d75e8e709007ed1c356e5fa8509a75c1694fb0a1183709abc9cfdc1f3"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/e2fsprogs_1.47.2-3+b12_amd64.deb",
+      "size": 591288,
+      "sha256": "e9e638eb3e22b5f14d01ce0b28aa512a5a22fcc0e70d1c733444579b67ea236b"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/e2fsprogs_1.47.2-3.debian.tar.xz",
+      "size": 103684,
+      "sha256": "5517aae5ce5196e49fa314492f0639ad7a1692c9521d703b6c81acff77a1564e"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/e2fsprogs_1.47.2-3.dsc",
+      "size": 3035,
+      "sha256": "860abb653ecbe01a11bb7e41c9e09a45e83847bffa585f7a3d3c0f9401c9d4bb"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/e2fsprogs_1.47.2.orig.tar.gz",
+      "size": 9996725,
+      "sha256": "6dcd67ff9d8b13274ba3f088e4318be4f5b71412cd863524423fc49d39a6371f"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/e2fsprogs_1.47.2.orig.tar.gz.asc",
+      "size": 488,
+      "sha256": "2063f62a198dd3df21f789c990c2cf9b4a5de24ed55f0b78d86e97e98daffc9d"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/libcom-err2_1.47.2-3+b12_amd64.deb",
+      "size": 25036,
+      "sha256": "bd43e020b8fed399db3eebf098111f10fba4c436fff99ccad72cc7e27c9764ec"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/libext2fs2t64_1.47.2-3+b12_amd64.deb",
+      "size": 212664,
+      "sha256": "9f5783fa48239e42260d41846fbc6c8b19c233251063524456096195660eaa09"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/libss2_1.47.2-3+b12_amd64.deb",
+      "size": 29724,
+      "sha256": "c5d38d71984c1bf774c1254238636e605fc4e0dc24d853f709921eb740327f4a"
+    },
+    {
+      "path": "debian/pool/main/e/e2fsprogs/logsave_1.47.2-3+b12_amd64.deb",
+      "size": 24864,
+      "sha256": "aa028720743b79bd054749af34c501c093f0ab5e044e4dc44273765be5e95de5"
+    },
+    {
+      "path": "debian/pool/main/e/elfutils/elfutils_0.192-4.debian.tar.xz",
+      "size": 44456,
+      "sha256": "a18efee3ae99ea25e10a0b8c4b731a28dee685361ae89ea8136e9065c86c8942"
+    },
+    {
+      "path": "debian/pool/main/e/elfutils/elfutils_0.192-4.dsc",
+      "size": 3314,
+      "sha256": "37d101658c45a25afc15d2053a1378df2381dadbb368e262ede2cea79241779f"
+    },
+    {
+      "path": "debian/pool/main/e/elfutils/elfutils_0.192.orig.tar.bz2",
+      "size": 11913897,
+      "sha256": "616099beae24aba11f9b63d86ca6cc8d566d968b802391334c91df54eab416b4"
+    },
+    {
+      "path": "debian/pool/main/e/elfutils/libelf1t64_0.192-4_amd64.deb",
+      "size": 189408,
+      "sha256": "94497b7e17b6f574a0605b380d454e20d3f01a9c63b70c2a2263f679d30053e1"
+    },
+    {
+      "path": "debian/pool/main/e/expat/expat_2.9.0-1~deb13u1.debian.tar.xz",
+      "size": 14348,
+      "sha256": "0c1575a3dc3d039f9e6751821efcdfd5246e04c6af4939defa01226d94541fba"
+    },
+    {
+      "path": "debian/pool/main/e/expat/expat_2.9.0-1~deb13u1.dsc",
+      "size": 2157,
+      "sha256": "09fe168e2186a2672e077d9fda02287b51fa08f73914fcc425b3307b503df8ff"
+    },
+    {
+      "path": "debian/pool/main/e/expat/expat_2.9.0.orig.tar.gz",
+      "size": 8488503,
+      "sha256": "6e8ce7b52ebbaa423c59becc7cf1e6875c42e49228c062ac8123c10e700cec27"
+    },
+    {
+      "path": "debian/pool/main/e/expat/libexpat1_2.9.0-1~deb13u1_amd64.deb",
+      "size": 125744,
+      "sha256": "feff874772cae904ae4d24e917b35664952bec4b4ae9100a4edda5a7fa746832"
+    },
+    {
+      "path": "debian/pool/main/f/findutils/findutils_4.10.0-3.debian.tar.xz",
+      "size": 33364,
+      "sha256": "7d19668508523a6fcfb7731f5646305a8b1a00a3105ee3f0a5f167adf93a8a46"
+    },
+    {
+      "path": "debian/pool/main/f/findutils/findutils_4.10.0-3.dsc",
+      "size": 2291,
+      "sha256": "fa6b67056d9e5b4d8edbfc8ab95ac15ac769b140284426973f6a1ef07a4594ec"
+    },
+    {
+      "path": "debian/pool/main/f/findutils/findutils_4.10.0-3_amd64.deb",
+      "size": 700008,
+      "sha256": "3edf02b016456b6a98cefdbab99c5ce6f829b786f63affe970badea221aecfc7"
+    },
+    {
+      "path": "debian/pool/main/f/findutils/findutils_4.10.0.orig.tar.xz",
+      "size": 2240712,
+      "sha256": "1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5"
+    },
+    {
+      "path": "debian/pool/main/f/findutils/findutils_4.10.0.orig.tar.xz.asc",
+      "size": 488,
+      "sha256": "7f53670eea6bd114e014571221eb652855c1129a3ed99f2a9257c2a313cc216f"
+    },
+    {
+      "path": "debian/pool/main/g/gcc-14/gcc-14-base_14.2.0-19_amd64.deb",
+      "size": 49432,
+      "sha256": "5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6"
+    },
+    {
+      "path": "debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.debian.tar.xz",
+      "size": 2577016,
+      "sha256": "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781"
+    },
+    {
+      "path": "debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.dsc",
+      "size": 47347,
+      "sha256": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847"
+    },
+    {
+      "path": "debian/pool/main/g/gcc-14/gcc-14_14.2.0.orig.tar.gz",
+      "size": 94299633,
+      "sha256": "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29"
+    },
+    {
+      "path": "debian/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_amd64.deb",
+      "size": 72772,
+      "sha256": "3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150"
+    },
+    {
+      "path": "debian/pool/main/g/gcc-14/libstdc++6_14.2.0-19_amd64.deb",
+      "size": 713628,
+      "sha256": "ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0"
+    },
+    {
+      "path": "debian/pool/main/g/gmp/gmp_6.3.0+dfsg-3.debian.tar.xz",
+      "size": 19912,
+      "sha256": "1d890bbe25dd649d2ddba1926483176520e50f22115a00566f250b613b8c20ad"
+    },
+    {
+      "path": "debian/pool/main/g/gmp/gmp_6.3.0+dfsg-3.dsc",
+      "size": 2251,
+      "sha256": "f7b64af28f52b7346bb8581e01d3c19daf769639345f234f8ae1e29c42171443"
+    },
+    {
+      "path": "debian/pool/main/g/gmp/gmp_6.3.0+dfsg.orig.tar.xz",
+      "size": 1870556,
+      "sha256": "bd2966e6d277f79328e894a5a9f3ba3fbf2ed2be81def5f48623e30c23fb1572"
+    },
+    {
+      "path": "debian/pool/main/g/gmp/libgmp10_6.3.0+dfsg-3_amd64.deb",
+      "size": 560220,
+      "sha256": "d0d0265eb01770f17afd0f7c8c0622f80479dcfbbe13653a0debeec61464e622"
+    },
+    {
+      "path": "debian/pool/main/g/gnutls28/gnutls28_3.8.9-3+deb13u4.debian.tar.xz",
+      "size": 140880,
+      "sha256": "f0b9c7d182072f0bbdb281304686aa6e2bfd343dadefa432ec4dab4893e9841f"
+    },
+    {
+      "path": "debian/pool/main/g/gnutls28/gnutls28_3.8.9-3+deb13u4.dsc",
+      "size": 3271,
+      "sha256": "f1153e91212bdf60acf66cb62713ad4ed577f2e85f578a04df31a5619624c1e1"
+    },
+    {
+      "path": "debian/pool/main/g/gnutls28/gnutls28_3.8.9.orig.tar.xz",
+      "size": 6847364,
+      "sha256": "69e113d802d1670c4d5ac1b99040b1f2d5c7c05daec5003813c049b5184820ed"
+    },
+    {
+      "path": "debian/pool/main/g/gnutls28/gnutls28_3.8.9.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "7631d47762865d4ef494492cca794cf0fe6a8be892a4aa02f362ae29006d3054"
+    },
+    {
+      "path": "debian/pool/main/g/gnutls28/libgnutls30t64_3.8.9-3+deb13u4_amd64.deb",
+      "size": 1469024,
+      "sha256": "18a8bdfd91c7e3bcb01719d55a2b56849c7160b34f1f52b1c4fdfdd41bf1352b"
+    },
+    {
+      "path": "debian/pool/main/g/grep/grep_3.11-4.debian.tar.xz",
+      "size": 20468,
+      "sha256": "f10394b7589c58ca7de4b580692b1b59431f898cb2068e86222c174e093fdf49"
+    },
+    {
+      "path": "debian/pool/main/g/grep/grep_3.11-4.dsc",
+      "size": 1642,
+      "sha256": "dd6f8eb933bc05446e483f7792c8bf0a1aba9d498e65c6ccafe64e9bf27ac054"
+    },
+    {
+      "path": "debian/pool/main/g/grep/grep_3.11-4_amd64.deb",
+      "size": 431488,
+      "sha256": "2d78ed07d86a530ebf538f05cb2415f37c8daf908596bc32fc2563cc7e88c55a"
+    },
+    {
+      "path": "debian/pool/main/g/grep/grep_3.11.orig.tar.xz",
+      "size": 1703776,
+      "sha256": "1db2aedde89d0dea42b16d9528f894c8d15dae4e190b59aecc78f5a951276eab"
+    },
+    {
+      "path": "debian/pool/main/g/grep/grep_3.11.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "89ec23ffd59b68822732dc8204fc89883c3af30a90ae390feb94346d9d09a589"
+    },
+    {
+      "path": "debian/pool/main/g/gzip/gzip_1.13-1+deb13u1.debian.tar.xz",
+      "size": 21364,
+      "sha256": "ffc69d13290009f42dbb4d10a34839350eff3fdaf4be1fda03d10b238ba2f77d"
+    },
+    {
+      "path": "debian/pool/main/g/gzip/gzip_1.13-1+deb13u1.dsc",
+      "size": 1708,
+      "sha256": "0c25763da4f7242fbe7e9185b69bcb3f986011b04446b66a84c52bbdf731d308"
+    },
+    {
+      "path": "debian/pool/main/g/gzip/gzip_1.13-1+deb13u1_amd64.deb",
+      "size": 138608,
+      "sha256": "74cf12212beee4ab8d473bdc0107abf9e8cef737492198e2f4944a19f142b0ac"
+    },
+    {
+      "path": "debian/pool/main/g/gzip/gzip_1.13.orig.tar.xz",
+      "size": 838248,
+      "sha256": "7454eb6935db17c6655576c2e1b0fabefd38b4d0936e0f87f48cd062ce91a057"
+    },
+    {
+      "path": "debian/pool/main/h/hostname/hostname_3.25.dsc",
+      "size": 1519,
+      "sha256": "80aadf116c3423044be69a4cef8ba2766f412bd4d46a500aacb61f303c19c4ef"
+    },
+    {
+      "path": "debian/pool/main/h/hostname/hostname_3.25.tar.xz",
+      "size": 12804,
+      "sha256": "5bb5d1be011158090157c9e7587ae5606c262a5020ecdc5caac6686b9910592e"
+    },
+    {
+      "path": "debian/pool/main/h/hostname/hostname_3.25_amd64.deb",
+      "size": 11024,
+      "sha256": "9c2a27e5d4d87137211fe46631b05b2ee8892ec76aae926304e4485ba02e1015"
+    },
+    {
+      "path": "debian/pool/main/i/init-system-helpers/init-system-helpers_1.69~deb13u1.dsc",
+      "size": 2266,
+      "sha256": "873082d72727267b6207e38df47e3002aeb0ed554f876db17c7bbfeb26174ee6"
+    },
+    {
+      "path": "debian/pool/main/i/init-system-helpers/init-system-helpers_1.69~deb13u1.tar.xz",
+      "size": 45852,
+      "sha256": "bbd65c63420b6335b91cbf5daad9a70632a087657eb9078ea000f0a16c2d83da"
+    },
+    {
+      "path": "debian/pool/main/i/init-system-helpers/init-system-helpers_1.69~deb13u1_all.deb",
+      "size": 39360,
+      "sha256": "addf78073e1cbc5a5508937e11d2571055e29835e00ee8fab52a66775649378f"
+    },
+    {
+      "path": "debian/pool/main/i/iproute2/iproute2_6.15.0-1.debian.tar.xz",
+      "size": 39920,
+      "sha256": "780375193dffeb85f310a918b806f2f4e480f76b815a1f0f1eac5d0488ea1a8f"
+    },
+    {
+      "path": "debian/pool/main/i/iproute2/iproute2_6.15.0-1.dsc",
+      "size": 2348,
+      "sha256": "2558690474d6cdda5e2c4022b520935623ddd41fbf8e936315e3f4314f6f21dd"
+    },
+    {
+      "path": "debian/pool/main/i/iproute2/iproute2_6.15.0-1_amd64.deb",
+      "size": 1089184,
+      "sha256": "7b2dcade4a83ded723fcab21c5a53c47f29352c9c5e1661a089a1e481b3fb48a"
+    },
+    {
+      "path": "debian/pool/main/i/iproute2/iproute2_6.15.0.orig.tar.xz",
+      "size": 930908,
+      "sha256": "8041854a882583ad5263466736c9c8c68c74b1a35754ab770d23343f947528fb"
+    },
+    {
+      "path": "debian/pool/main/i/iptables/iptables_1.8.11-2.debian.tar.xz",
+      "size": 29888,
+      "sha256": "59f5d10a7f95c4da660499bce38332f6d369a58863458b5fd1fb03ae1a801694"
+    },
+    {
+      "path": "debian/pool/main/i/iptables/iptables_1.8.11-2.dsc",
+      "size": 2934,
+      "sha256": "c58e202f7a61a8a86aec499cacc443fb1ff4cdfa781a1c3641616e38f3e1f32c"
+    },
+    {
+      "path": "debian/pool/main/i/iptables/iptables_1.8.11.orig.tar.xz",
+      "size": 649284,
+      "sha256": "d87303d55ef8c92bcad4dd3f978b26d272013642b029425775f5bad1009fe7b2"
+    },
+    {
+      "path": "debian/pool/main/i/iptables/iptables_1.8.11.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "bb1775b8a1b978ef96c0bde2e597d9f375848b38bc25143a91357e61e5d19144"
+    },
+    {
+      "path": "debian/pool/main/i/iptables/libxtables12_1.8.11-2_amd64.deb",
+      "size": 31896,
+      "sha256": "4de5aa59faef5e98d6ba9f5f521a915be5641f224f597862f8d29e8319e8db16"
+    },
+    {
+      "path": "debian/pool/main/i/iputils/iputils-ping_20240905-3_amd64.deb",
+      "size": 51248,
+      "sha256": "a78f6118527796bde8c34d410dda1e5457f4e4e2de080a0b852cd59d7058ef6f"
+    },
+    {
+      "path": "debian/pool/main/i/iputils/iputils_20240905-3.debian.tar.xz",
+      "size": 10580,
+      "sha256": "5a793bde24830b931355e5c4b341a2fbc580e34426797806f0721e4bb0cb6ce0"
+    },
+    {
+      "path": "debian/pool/main/i/iputils/iputils_20240905-3.dsc",
+      "size": 2159,
+      "sha256": "afc7bbd48f2f949553bdfdaf2a802e1301ee7fe9b7033176533bdd8a3d4bc9d8"
+    },
+    {
+      "path": "debian/pool/main/i/iputils/iputils_20240905.orig.tar.xz",
+      "size": 450500,
+      "sha256": "f62c2f2d9ae273bf8af9ed8fd488ecd5f7385109ed3b02bc8f525f21e89c78ec"
+    },
+    {
+      "path": "debian/pool/main/j/jq/jq_1.7.1-6+deb13u4.debian.tar.xz",
+      "size": 35488,
+      "sha256": "212a072699dfaaff63406ce9f846827ba00b048726f1c644d159cffb1008b067"
+    },
+    {
+      "path": "debian/pool/main/j/jq/jq_1.7.1-6+deb13u4.dsc",
+      "size": 1687,
+      "sha256": "5d569aab638047a984eb5df48943d626083fced2ed7bd85e1ce21228504c787f"
+    },
+    {
+      "path": "debian/pool/main/j/jq/jq_1.7.1-6+deb13u4_amd64.deb",
+      "size": 78900,
+      "sha256": "7350392f700e20e46b7ae174a57f54e4ea106dd559753646d629b4e618bf2bff"
+    },
+    {
+      "path": "debian/pool/main/j/jq/jq_1.7.1.orig.tar.gz",
+      "size": 1323338,
+      "sha256": "fc75b1824aba7a954ef0886371d951c3bf4b6e0a921d1aefc553f309702d6ed1"
+    },
+    {
+      "path": "debian/pool/main/j/jq/libjq1_1.7.1-6+deb13u4_amd64.deb",
+      "size": 167808,
+      "sha256": "70bb2cbd66d5ada4349067ae9f61d0560b3b359d4203f2c051ca5773153ae0ba"
+    },
+    {
+      "path": "debian/pool/main/k/keyutils/keyutils_1.6.3-6.debian.tar.xz",
+      "size": 16588,
+      "sha256": "6fc3c1217b8e92df9dff73e4919c45dff4ada5fd414ab57329af487f4476466a"
+    },
+    {
+      "path": "debian/pool/main/k/keyutils/keyutils_1.6.3-6.dsc",
+      "size": 2100,
+      "sha256": "e63869474c390d5d5bdee8492f7b2f4d6034ff10d8190da18593620c0f35fbf8"
+    },
+    {
+      "path": "debian/pool/main/k/keyutils/keyutils_1.6.3.orig.tar.gz",
+      "size": 137022,
+      "sha256": "a61d5706136ae4c05bd48f86186bcfdbd88dd8bd5107e3e195c924cfc1b39bb4"
+    },
+    {
+      "path": "debian/pool/main/k/keyutils/libkeyutils1_1.6.3-6_amd64.deb",
+      "size": 9456,
+      "sha256": "0b11ad17be0300b63ad4eeb4c6450fed24d34b7b740f23e5363dcb29ee6d5eba"
+    },
+    {
+      "path": "debian/pool/main/k/kmod/kmod_34.2-2.debian.tar.xz",
+      "size": 12144,
+      "sha256": "93c9d227cf07a7c18a7292a79e51c94a6ea23e0ef4626ab2c31b5d711c73cefe"
+    },
+    {
+      "path": "debian/pool/main/k/kmod/kmod_34.2-2.dsc",
+      "size": 1819,
+      "sha256": "a36884eceaccc3647b5181233282578548d1f1fc39bfb5c1d4459982fb52505a"
+    },
+    {
+      "path": "debian/pool/main/k/kmod/kmod_34.2-2_amd64.deb",
+      "size": 95704,
+      "sha256": "d56f9311beb17cd15447d11d91fd4de94d23a47d4619e8806b1b807b40c72e53"
+    },
+    {
+      "path": "debian/pool/main/k/kmod/kmod_34.2.orig.tar.xz",
+      "size": 192520,
+      "sha256": "012d16e2099115486d8aa9f2c2a23d058d3d0cad83113a60512647d25d3869e8"
+    },
+    {
+      "path": "debian/pool/main/k/kmod/libkmod2_34.2-2_amd64.deb",
+      "size": 63196,
+      "sha256": "ee6c50ebac79aa9795e8bf9aa01d94c99984d09d22598c66be0f8ba917b62179"
+    },
+    {
+      "path": "debian/pool/main/l/less/less_668-1.debian.tar.xz",
+      "size": 22332,
+      "sha256": "83e659f43c11ee8591685744cd71e6b99e8cb430224649ac98557068d881e4ce"
+    },
+    {
+      "path": "debian/pool/main/l/less/less_668-1.dsc",
+      "size": 1889,
+      "sha256": "84c63a051999d30deab36131d98345d4277105dadfd5d7c63ffea6a631f498f1"
+    },
+    {
+      "path": "debian/pool/main/l/less/less_668-1_amd64.deb",
+      "size": 161148,
+      "sha256": "ba3c216e68298a2d375d4e386baa935e245f0f23ddb74502b12582f8de061d4f"
+    },
+    {
+      "path": "debian/pool/main/l/less/less_668.orig.tar.gz",
+      "size": 649770,
+      "sha256": "2819f55564d86d542abbecafd82ff61e819a3eec967faa36cd3e68f1596a44b8"
+    },
+    {
+      "path": "debian/pool/main/l/less/less_668.orig.tar.gz.asc",
+      "size": 195,
+      "sha256": "5b24942fb8e4352fc22ddff6ccaa61eb978d590fb3eecd26591f5cca8965ab03"
+    },
+    {
+      "path": "debian/pool/main/l/lz4/liblz4-1_1.10.0-4_amd64.deb",
+      "size": 63900,
+      "sha256": "c31ec4c7c82755a38b2f3fe066fc0c5518cc91a601a268fbcd19bdacb1f22e1e"
+    },
+    {
+      "path": "debian/pool/main/l/lz4/lz4_1.10.0-4.debian.tar.xz",
+      "size": 8080,
+      "sha256": "8d276c3254182c2c9cf319b9a6504cf257c56b441f37d3db8ad97d33d46a0911"
+    },
+    {
+      "path": "debian/pool/main/l/lz4/lz4_1.10.0-4.dsc",
+      "size": 1941,
+      "sha256": "394c635aa75a21cd5896680e48821c05336645072ae866b2717d53f36b9ba851"
+    },
+    {
+      "path": "debian/pool/main/l/lz4/lz4_1.10.0.orig.tar.gz",
+      "size": 387114,
+      "sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b"
+    },
+    {
+      "path": "debian/pool/main/libb/libbpf/libbpf1_1.5.0-3_amd64.deb",
+      "size": 168832,
+      "sha256": "04c96ead3024888d80d08c8d08cc8cf4589f4614627acc69519f87ffb5adc1c2"
+    },
+    {
+      "path": "debian/pool/main/libb/libbpf/libbpf_1.5.0-3.debian.tar.xz",
+      "size": 9064,
+      "sha256": "b526c99fc75f632540306a958576fe3923890cba95d4999efc458784802da460"
+    },
+    {
+      "path": "debian/pool/main/libb/libbpf/libbpf_1.5.0-3.dsc",
+      "size": 1921,
+      "sha256": "b8fdd3a9c58a13d13e9da0927062f1237303db3a804207e423ec4335119d3245"
+    },
+    {
+      "path": "debian/pool/main/libb/libbpf/libbpf_1.5.0.orig.tar.gz",
+      "size": 1036613,
+      "sha256": "53492aff6dd47e4da04ef5e672d753b9743848bdb38e9d90eafbe190b7983c44"
+    },
+    {
+      "path": "debian/pool/main/libb/libbsd/libbsd0_0.12.2-2_amd64.deb",
+      "size": 130968,
+      "sha256": "e5a85986fa6bec3307ab1bc860736b478b331882bc45e17675a7bdf88eecb43a"
+    },
+    {
+      "path": "debian/pool/main/libb/libbsd/libbsd_0.12.2-2.debian.tar.xz",
+      "size": 18688,
+      "sha256": "36c878a32c1f190ca2cb474de5c6139990a6c029906493d3566770b1ebd569bf"
+    },
+    {
+      "path": "debian/pool/main/libb/libbsd/libbsd_0.12.2-2.dsc",
+      "size": 2446,
+      "sha256": "01eb1d0c896096f9038213f5f00376ecfd1c0d1def21b7042f28ae070e4837e3"
+    },
+    {
+      "path": "debian/pool/main/libb/libbsd/libbsd_0.12.2.orig.tar.xz",
+      "size": 446032,
+      "sha256": "b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014"
+    },
+    {
+      "path": "debian/pool/main/libb/libbsd/libbsd_0.12.2.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "620dc92f158ebe0a650c0e92214a8121b927276895dc9a1dcaa38f627fa0fcb0"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap-ng/libcap-ng0_0.8.5-4+b1_amd64.deb",
+      "size": 17584,
+      "sha256": "20a9e4b0619a3eb2566338223bed135dde5a601eaa2f8fdd5f20b94506addcac"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap-ng/libcap-ng_0.8.5-4.debian.tar.xz",
+      "size": 7816,
+      "sha256": "f5d4e7f38bdbca87de77317ce95f973883081370ef257019b484e29e3368a20d"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap-ng/libcap-ng_0.8.5-4.dsc",
+      "size": 1710,
+      "sha256": "a5745b7d68a11068ae5beddcc7fbc94cd87dd81cb2d7495e7d48610603be3526"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap-ng/libcap-ng_0.8.5.orig.tar.gz",
+      "size": 59265,
+      "sha256": "e4be07fdd234f10b866433f224d183626003c65634ed0552b02e654a380244c2"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap2/libcap2-bin_2.75-10+deb13u1+b3_amd64.deb",
+      "size": 36456,
+      "sha256": "6404b8ee315ce3eb8e273981650e419ff0e91aed5213d4975a6895f98944ea80"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap2/libcap2_2.75-10+deb13u1+b3_amd64.deb",
+      "size": 28988,
+      "sha256": "89fc4d34fc7a28ad6f0fcd0c561ab253b9dedf6f77f5a000b47c276c8295bf67"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap2/libcap2_2.75-10+deb13u1.debian.tar.xz",
+      "size": 24628,
+      "sha256": "d375de2f743f112835fc0eef2a9c305c1109371954cf53e109b7f046fe58c1bc"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap2/libcap2_2.75-10+deb13u1.dsc",
+      "size": 2714,
+      "sha256": "cb6af220de216655ec55bb1f5abf3fa8f03e82c9956f120b313056e895c02ea6"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap2/libcap2_2.75.orig.tar.xz",
+      "size": 197868,
+      "sha256": "de4e7e064c9ba451d5234dd46e897d7c71c96a9ebf9a0c445bc04f4742d83632"
+    },
+    {
+      "path": "debian/pool/main/libc/libcap2/libcap2_2.75.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "c71b593e7c3160fd7f406641074d93462bbc4906c9243937a0e232f42d5c54d2"
+    },
+    {
+      "path": "debian/pool/main/libf/libffi/libffi8_3.4.8-2_amd64.deb",
+      "size": 24144,
+      "sha256": "0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68"
+    },
+    {
+      "path": "debian/pool/main/libf/libffi/libffi_3.4.8-2.debian.tar.xz",
+      "size": 11220,
+      "sha256": "f23ac79a19895ebb6bbb539263d0d945ebc2d3e91217a597f5819777f08b401c"
+    },
+    {
+      "path": "debian/pool/main/libf/libffi/libffi_3.4.8-2.dsc",
+      "size": 1948,
+      "sha256": "4424defe3f37c0084f062e03330b2ba3d3f927367c33be455cfacf7f85a78161"
+    },
+    {
+      "path": "debian/pool/main/libf/libffi/libffi_3.4.8.orig.tar.gz",
+      "size": 595051,
+      "sha256": "cbb7f0b3b095dc506387ec1e35b891bfb4891d05b90a495bc69a10f2293f80ff"
+    },
+    {
+      "path": "debian/pool/main/libi/libidn2/libidn2-0_2.3.8-2_amd64.deb",
+      "size": 109096,
+      "sha256": "90b039bcdc4578f8e1c4935adf8dbb525e36a164deefdbbb8c45bac347d48278"
+    },
+    {
+      "path": "debian/pool/main/libi/libidn2/libidn2_2.3.8-2.debian.tar.xz",
+      "size": 17532,
+      "sha256": "ab95c2bab110557505ba437bc162f67a5a85fa9d8a2e55501245dc7f0fe2e412"
+    },
+    {
+      "path": "debian/pool/main/libi/libidn2/libidn2_2.3.8-2.dsc",
+      "size": 2961,
+      "sha256": "af3327227dbbf12fff281f71b7feb90371d2dbe597f3129e38b93c3faadcea61"
+    },
+    {
+      "path": "debian/pool/main/libi/libidn2/libidn2_2.3.8.orig.tar.gz",
+      "size": 718637,
+      "sha256": "bbad1678d35d28e2c62e6a2577083829461402d9e47b908791c55314a5cb5e04"
+    },
+    {
+      "path": "debian/pool/main/libi/libidn2/libidn2_2.3.8.orig.tar.gz.asc",
+      "size": 1223,
+      "sha256": "8995cab7db361d9d6989eab26d9b521c74236960a5d78250121c8d369b013bd8"
+    },
+    {
+      "path": "debian/pool/main/libm/libmd/libmd0_1.1.0-2+b1_amd64.deb",
+      "size": 36272,
+      "sha256": "7244ec3839b61fac0c1884fe08aaa040f26e8f1f35f1f5d3482eacefd30d1b44"
+    },
+    {
+      "path": "debian/pool/main/libm/libmd/libmd_1.1.0-2.debian.tar.xz",
+      "size": 8244,
+      "sha256": "3b6ff35fc921eb5450fa9bf2d300c9e058e3771f96f8f13f759768fadd53324c"
+    },
+    {
+      "path": "debian/pool/main/libm/libmd/libmd_1.1.0-2.dsc",
+      "size": 2280,
+      "sha256": "46cc951cd6d71bbfeff4522de66f968fb92601ec4cc622b07f6ac0a2a36ac5f0"
+    },
+    {
+      "path": "debian/pool/main/libm/libmd/libmd_1.1.0.orig.tar.xz",
+      "size": 271228,
+      "sha256": "1bd6aa42275313af3141c7cf2e5b964e8b1fd488025caf2f971f43b00776b332"
+    },
+    {
+      "path": "debian/pool/main/libm/libmd/libmd_1.1.0.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "402fd3024e43ab975733d09e661804a58ca58697194e4b15216b1217cfe1dadb"
+    },
+    {
+      "path": "debian/pool/main/libm/libmnl/libmnl0_1.0.5-3_amd64.deb",
+      "size": 11928,
+      "sha256": "4ec9c1096e0b954e3bdb03a62314ee7f49999045d3d55be3e4ded520ffc9baf5"
+    },
+    {
+      "path": "debian/pool/main/libm/libmnl/libmnl_1.0.5-3.debian.tar.xz",
+      "size": 10168,
+      "sha256": "b5629925e76672654cff2f8c067961c72613c347f053a2b3fe381487bb36139c"
+    },
+    {
+      "path": "debian/pool/main/libm/libmnl/libmnl_1.0.5-3.dsc",
+      "size": 2501,
+      "sha256": "a9449e856f44552d40dc91957416f1f21d4996de0736182655b2111fcd0b05b3"
+    },
+    {
+      "path": "debian/pool/main/libm/libmnl/libmnl_1.0.5.orig.tar.bz2",
+      "size": 314791,
+      "sha256": "274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525"
+    },
+    {
+      "path": "debian/pool/main/libm/libmnl/libmnl_1.0.5.orig.tar.bz2.asc",
+      "size": 833,
+      "sha256": "7175ee1de6c831e6d7ffae3540af7fcd9c64f302351af55ff12966ecbe6a5b71"
+    },
+    {
+      "path": "debian/pool/main/libo/libonig/libonig5_6.9.9-1+b1_amd64.deb",
+      "size": 189396,
+      "sha256": "3abee130696244050500bcc7870e3b4cb82ddd87149ece3fd55010c3d4e1d18c"
+    },
+    {
+      "path": "debian/pool/main/libo/libonig/libonig_6.9.9-1.debian.tar.xz",
+      "size": 8960,
+      "sha256": "01be609556b8e1f175464054bf87f7d64dc06ae01b2f78a6f731a837a4582a19"
+    },
+    {
+      "path": "debian/pool/main/libo/libonig/libonig_6.9.9-1.dsc",
+      "size": 1862,
+      "sha256": "c20de5d65f043340e776db59d6cfd1599a9e5260f853e48cef9149e13c4bfe06"
+    },
+    {
+      "path": "debian/pool/main/libo/libonig/libonig_6.9.9.orig.tar.gz",
+      "size": 645616,
+      "sha256": "001aa1202e78448f4c0bf1a48c76e556876b36f16d92ce3207eccfd61d99f2a0"
+    },
+    {
+      "path": "debian/pool/main/libp/libpsl/libpsl5t64_0.21.2-1.1+b1_amd64.deb",
+      "size": 57188,
+      "sha256": "59d42bb1f9ebc0d1776fe616efb08a7a8568b05982e00f70b03c63863db768ab"
+    },
+    {
+      "path": "debian/pool/main/libp/libpsl/libpsl_0.21.2-1.1.debian.tar.xz",
+      "size": 12120,
+      "sha256": "0eccab147b6dfbfb7f5ad40fb5bd9f888d72a0fe44e7d1801811c34a9acad1a7"
+    },
+    {
+      "path": "debian/pool/main/libp/libpsl/libpsl_0.21.2-1.1.dsc",
+      "size": 2285,
+      "sha256": "b9b5496ca2bffb827cb0b2d997469908a2b7a7475c20a11c02f9dcd1ed2a0cc9"
+    },
+    {
+      "path": "debian/pool/main/libp/libpsl/libpsl_0.21.2.orig.tar.xz",
+      "size": 1870352,
+      "sha256": "11e34380f2c81d6e72c710464aae3b680df4ddcc1007826c630fb03c7ca6aa54"
+    },
+    {
+      "path": "debian/pool/main/libs/libseccomp/libseccomp2_2.6.0-2_amd64.deb",
+      "size": 51712,
+      "sha256": "89d5138e05fb6a86b9afd8b54dc0fb4b14f4c27c05e6c5f767c2132bdf808531"
+    },
+    {
+      "path": "debian/pool/main/libs/libseccomp/libseccomp_2.6.0-2.debian.tar.xz",
+      "size": 20800,
+      "sha256": "ed705ec85719403e77d004c99c0b06b795f090c66fcae265c4bcf37ffea9cc27"
+    },
+    {
+      "path": "debian/pool/main/libs/libseccomp/libseccomp_2.6.0-2.dsc",
+      "size": 2622,
+      "sha256": "d05f94536558d34fa339326c6f958a3357b51efac8234470b5d97b69472db765"
+    },
+    {
+      "path": "debian/pool/main/libs/libseccomp/libseccomp_2.6.0.orig.tar.gz",
+      "size": 685655,
+      "sha256": "83b6085232d1588c379dc9b9cae47bb37407cf262e6e74993c61ba72d2a784dc"
+    },
+    {
+      "path": "debian/pool/main/libs/libseccomp/libseccomp_2.6.0.orig.tar.gz.asc",
+      "size": 833,
+      "sha256": "52e338fa958128293cbd25d2be189e34da41c4f4abbb1b641cf58f373c001f94"
+    },
+    {
+      "path": "debian/pool/main/libs/libselinux/libselinux1_3.8.1-1_amd64.deb",
+      "size": 84680,
+      "sha256": "68bb8d32bd8d6d7d2f5952a169db03d1484b46ae1e52abccdec42a19dccea5d5"
+    },
+    {
+      "path": "debian/pool/main/libs/libselinux/libselinux_3.8.1-1.debian.tar.xz",
+      "size": 37812,
+      "sha256": "1af25952374f083cf3d6d0edd5beb938f2e53c30eb404afa1e32fcd1cb127db7"
+    },
+    {
+      "path": "debian/pool/main/libs/libselinux/libselinux_3.8.1-1.dsc",
+      "size": 3013,
+      "sha256": "e430b782a396e266f86c32fa779efadebfd40e6a0d10ddbd786fc47905f723b9"
+    },
+    {
+      "path": "debian/pool/main/libs/libselinux/libselinux_3.8.1.orig.tar.gz",
+      "size": 204411,
+      "sha256": "ec2d2789f931152d21c1db1eb4bc202ce4eccede34d9be9e360e3b45243cee2c"
+    },
+    {
+      "path": "debian/pool/main/libs/libselinux/libselinux_3.8.1.orig.tar.gz.asc",
+      "size": 833,
+      "sha256": "7f983714a780d89f7677e7ba140ce29974022b8ba225f60246b6c33de1477dd6"
+    },
+    {
+      "path": "debian/pool/main/libs/libsemanage/libsemanage-common_3.8.1-1_all.deb",
+      "size": 7812,
+      "sha256": "65375d886749c236bd1da4d9990b7c2469d2fe66019a28e5614f6814376d3dcb"
+    },
+    {
+      "path": "debian/pool/main/libs/libsemanage/libsemanage2_3.8.1-1_amd64.deb",
+      "size": 95284,
+      "sha256": "f97da7505d17ad3bdd8fc56302256df7e158e5e0d8b02cb766654199cbc406a9"
+    },
+    {
+      "path": "debian/pool/main/libs/libsemanage/libsemanage_3.8.1-1.debian.tar.xz",
+      "size": 37572,
+      "sha256": "6d1e5bd4d06bbd25ced1b75fba394c3e2157bd604cf1cd33fb581793d70bd7b8"
+    },
+    {
+      "path": "debian/pool/main/libs/libsemanage/libsemanage_3.8.1-1.dsc",
+      "size": 2992,
+      "sha256": "b22bfc4ab2cd47fac46cc9e45d418bb30eb540c3e5c1052d6c669f53e180e4e5"
+    },
+    {
+      "path": "debian/pool/main/libs/libsemanage/libsemanage_3.8.1.orig.tar.gz",
+      "size": 184618,
+      "sha256": "7b39127b219cc70bfd935a4af6b0f2ba83d4b35c916f253c7e942c23ab490f07"
+    },
+    {
+      "path": "debian/pool/main/libs/libsemanage/libsemanage_3.8.1.orig.tar.gz.asc",
+      "size": 833,
+      "sha256": "5b4856cb5823fba1b247ff1b5355692706da68a4df61a936d1b33b1f9e9b2f3d"
+    },
+    {
+      "path": "debian/pool/main/libs/libsepol/libsepol2_3.8.1-1_amd64.deb",
+      "size": 295588,
+      "sha256": "3595d2d3a6d24695e7953f4f00cdfe6974c9242d9a8dfee8998e77fbf7b2ba09"
+    },
+    {
+      "path": "debian/pool/main/libs/libsepol/libsepol_3.8.1-1.debian.tar.xz",
+      "size": 21432,
+      "sha256": "7aac515a941f8dd19581b16c664b3098962e6a8ed7fa0afdafd306a85c667619"
+    },
+    {
+      "path": "debian/pool/main/libs/libsepol/libsepol_3.8.1-1.dsc",
+      "size": 2347,
+      "sha256": "0351ffc8c3f66918c9e4ecae9244ae2af27857d8795e424e384ddda794718c34"
+    },
+    {
+      "path": "debian/pool/main/libs/libsepol/libsepol_3.8.1.orig.tar.gz",
+      "size": 513830,
+      "sha256": "0e78705305f955abd4c0654d37a5477ee26349ab74db9e2b03a7868897ae1ddf"
+    },
+    {
+      "path": "debian/pool/main/libs/libsepol/libsepol_3.8.1.orig.tar.gz.asc",
+      "size": 833,
+      "sha256": "183f6cf96054986704d4224f89518e9139370385c43a533078f45ca688dca8b6"
+    },
+    {
+      "path": "debian/pool/main/libs/libssh2/libssh2-1t64_1.11.1-1+deb13u2_amd64.deb",
+      "size": 245240,
+      "sha256": "dbb1024c192d4d292b7cfa902b96076cfe81b56a5eed4fb28da36e8bf543e49a"
+    },
+    {
+      "path": "debian/pool/main/libs/libssh2/libssh2_1.11.1-1+deb13u2.debian.tar.xz",
+      "size": 20956,
+      "sha256": "ee81e3ea0d65fdbc979c50f1433966d0139e33ac09242d7dc7c83567139126a7"
+    },
+    {
+      "path": "debian/pool/main/libs/libssh2/libssh2_1.11.1-1+deb13u2.dsc",
+      "size": 2351,
+      "sha256": "f584c22bccd948a432cc56f64adb896af2cb26d9b38bcaac13cdc7907e766599"
+    },
+    {
+      "path": "debian/pool/main/libs/libssh2/libssh2_1.11.1.orig.tar.gz",
+      "size": 1093012,
+      "sha256": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7"
+    },
+    {
+      "path": "debian/pool/main/libs/libssh2/libssh2_1.11.1.orig.tar.gz.asc",
+      "size": 488,
+      "sha256": "f5618c9356a1d5a8059d6cf64015d86547f06b2b8b1f542fbbaf381a736c8075"
+    },
+    {
+      "path": "debian/pool/main/libt/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1.debian.tar.xz",
+      "size": 19196,
+      "sha256": "c1ba650436b6a9fc5fac5ea494ab20caf7adb29a3713067e8b665d2f2f325cb1"
+    },
+    {
+      "path": "debian/pool/main/libt/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1.dsc",
+      "size": 2697,
+      "sha256": "3f8b0e7ddd5325278b1164f260e45e785e5907309d76b703c8716d068f9cd7e9"
+    },
+    {
+      "path": "debian/pool/main/libt/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1_amd64.deb",
+      "size": 50112,
+      "sha256": "23fec6e06583ce2bad9b2c04c9b485e90440e259b1abf8677cd80d3ce60831ad"
+    },
+    {
+      "path": "debian/pool/main/libt/libtasn1-6/libtasn1-6_4.20.0.orig.tar.gz",
+      "size": 1783873,
+      "sha256": "92e0e3bd4c02d4aeee76036b2ddd83f0c732ba4cda5cb71d583272b23587a76c"
+    },
+    {
+      "path": "debian/pool/main/libt/libtasn1-6/libtasn1-6_4.20.0.orig.tar.gz.asc",
+      "size": 1223,
+      "sha256": "0faa628b6a3e4bb84ca5f00f127c6dfa1fc96a7ad88030dd7aa048753cf4b201"
+    },
+    {
+      "path": "debian/pool/main/libt/libtirpc/libtirpc-common_1.3.6+ds-1_all.deb",
+      "size": 11004,
+      "sha256": "300f582e2c9151a8d329568c705cadc76252c417147312fe331c4560d2c7a6c3"
+    },
+    {
+      "path": "debian/pool/main/libt/libtirpc/libtirpc3t64_1.3.6+ds-1_amd64.deb",
+      "size": 83300,
+      "sha256": "ef4536c09bf5063554310e22d586ae90990100ba66d2fe7c35660e9e658913b6"
+    },
+    {
+      "path": "debian/pool/main/libt/libtirpc/libtirpc_1.3.6+ds-1.debian.tar.xz",
+      "size": 11924,
+      "sha256": "3aecc6669961a233b6adda8a1d2136777b68dcf64c61dd6986262199b2e5b95b"
+    },
+    {
+      "path": "debian/pool/main/libt/libtirpc/libtirpc_1.3.6+ds-1.dsc",
+      "size": 2154,
+      "sha256": "737f9f15b21f8ea4226a2aa8c18c956e69e6eb3546c4c8ec9f5194380e2cd4e6"
+    },
+    {
+      "path": "debian/pool/main/libt/libtirpc/libtirpc_1.3.6+ds.orig.tar.gz",
+      "size": 704513,
+      "sha256": "f9eeeb368d733e11f18ddb750a41bdf9089ba5f9476404da848c2cd295624f0d"
+    },
+    {
+      "path": "debian/pool/main/libu/libunistring/libunistring5_1.3-2_amd64.deb",
+      "size": 476768,
+      "sha256": "6dd3490bef06ea1096f32d10766b7e016cf579bfae8451d1b7df15ce05b8aa46"
+    },
+    {
+      "path": "debian/pool/main/libu/libunistring/libunistring_1.3-2.debian.tar.xz",
+      "size": 28480,
+      "sha256": "feaf9761d365430178ea46feefeb602b435c21acf5924918e2257238e0378fc9"
+    },
+    {
+      "path": "debian/pool/main/libu/libunistring/libunistring_1.3-2.dsc",
+      "size": 2215,
+      "sha256": "0c09938cace7fbbf36c73af8bc2243fd2f70d3fe336539e8d4c10d0e61742571"
+    },
+    {
+      "path": "debian/pool/main/libu/libunistring/libunistring_1.3.orig.tar.xz",
+      "size": 2753448,
+      "sha256": "f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527"
+    },
+    {
+      "path": "debian/pool/main/libu/libunistring/libunistring_1.3.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "62201b5b7ce9c0b033c50cefa5d7769dff4b7cee8205572e0cf917653cae9e33"
+    },
+    {
+      "path": "debian/pool/main/libx/libxcrypt/libcrypt1_4.4.38-1_amd64.deb",
+      "size": 90072,
+      "sha256": "0ebc144d662e3197982d1bf3a7b8b35ca845e54c68811de0328b1f0d7c67585c"
+    },
+    {
+      "path": "debian/pool/main/libx/libxcrypt/libxcrypt_4.4.38-1.debian.tar.xz",
+      "size": 8512,
+      "sha256": "6b87bcb5325e417ab3f4c01c364233444b4c9008a69ec1d6fababb3f6e693a5e"
+    },
+    {
+      "path": "debian/pool/main/libx/libxcrypt/libxcrypt_4.4.38-1.dsc",
+      "size": 1573,
+      "sha256": "feba1874a84616791c1c17f9a290c9e97562b2904b3b0200edc82a2db54f3f07"
+    },
+    {
+      "path": "debian/pool/main/libx/libxcrypt/libxcrypt_4.4.38.orig.tar.xz",
+      "size": 394216,
+      "sha256": "6a275a356622c64ba9f693892215dbb399c003a7a4afeed9c4c74070eaab20f4"
+    },
+    {
+      "path": "debian/pool/main/m/mawk/mawk_1.3.4.20250131-1.debian.tar.xz",
+      "size": 16008,
+      "sha256": "23dea8244bf4f116ec3cd202ab5d4693207d82d986cd0a3d79442b916be4e2b7"
+    },
+    {
+      "path": "debian/pool/main/m/mawk/mawk_1.3.4.20250131-1.dsc",
+      "size": 2969,
+      "sha256": "147dd01670e2ebf61f3c78470e0025b87d14e69c7ba9cfafd54da32a355dea84"
+    },
+    {
+      "path": "debian/pool/main/m/mawk/mawk_1.3.4.20250131-1_amd64.deb",
+      "size": 140808,
+      "sha256": "ade14470c4dff8921bca6ca8b1ea20eadc0f2178b48caff3c74534b17a633292"
+    },
+    {
+      "path": "debian/pool/main/m/mawk/mawk_1.3.4.20250131.orig.tar.gz",
+      "size": 433213,
+      "sha256": "51bcb82d577b141d896d9d9c3077d7aaa209490132e9f2b9573ba8511b3835be"
+    },
+    {
+      "path": "debian/pool/main/m/mawk/mawk_1.3.4.20250131.orig.tar.gz.asc",
+      "size": 729,
+      "sha256": "bc83f127727edb42a91d516770c8d0d3cdb5f6e541aa3cb5213b79dae494db95"
+    },
+    {
+      "path": "debian/pool/main/n/nano/nano_8.4-1+deb13u1.debian.tar.xz",
+      "size": 35792,
+      "sha256": "5aac3813554a9b8136fa8ce825261298de12cf2c71a5ad5235670411b3c72a5b"
+    },
+    {
+      "path": "debian/pool/main/n/nano/nano_8.4-1+deb13u1.dsc",
+      "size": 2191,
+      "sha256": "1d78da46bdda24af2a4d5ac2617f003a631ae685efbaca828a59c00ebcf1febf"
+    },
+    {
+      "path": "debian/pool/main/n/nano/nano_8.4-1+deb13u1_amd64.deb",
+      "size": 644672,
+      "sha256": "38d496c9e432ca38ef386f6d832f5c18d6a0a48c78d6711223ca1541f4306a04"
+    },
+    {
+      "path": "debian/pool/main/n/nano/nano_8.4.orig.tar.xz",
+      "size": 1691256,
+      "sha256": "5ad29222bbd55624d87ea677928b3106a743114d6c6f9b41f36c97be2a8e628d"
+    },
+    {
+      "path": "debian/pool/main/n/nano/nano_8.4.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "b2726ed18311fdb65da1e2ead64f7ee680992f38de7e4a2b91a56c8cf34510bd"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/libncursesw6_6.5+20250216-2_amd64.deb",
+      "size": 135484,
+      "sha256": "47baa2e11579583654583a066b69bd5a5d2f22423081f707ed6c0c3ba6d538b7"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/libtinfo6_6.5+20250216-2_amd64.deb",
+      "size": 348380,
+      "sha256": "8b9f6a7983e9418564e48a627518de4c03917b56efe68d7f3e93bd8fffa1cc10"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/ncurses-base_6.5+20250216-2_all.deb",
+      "size": 273216,
+      "sha256": "190e775260a38973c415a36ae99f33ad1b37ea6ca99929d7c5d53843fc23e914"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/ncurses-bin_6.5+20250216-2_amd64.deb",
+      "size": 438372,
+      "sha256": "40a525f4761e9ed4b8adcd1783cb9a6467ff8008215ae99b3597825bdefc61e4"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/ncurses_6.5+20250216-2.debian.tar.xz",
+      "size": 50420,
+      "sha256": "546930a8992ae3325d8c38378f290265d969cf6333cfae9648ac6d69e1e8a8a6"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/ncurses_6.5+20250216-2.dsc",
+      "size": 3890,
+      "sha256": "00539cc2bc6bb84be1b8a8a5decf606682e14b6f39b76b9aa090e65d2c2d4580"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/ncurses_6.5+20250216.orig.tar.gz",
+      "size": 3774714,
+      "sha256": "b37baafa436e7133bb12a185cb8f60e1599b1947e9f0181c76f3190acf28b6eb"
+    },
+    {
+      "path": "debian/pool/main/n/ncurses/ncurses_6.5+20250216.orig.tar.gz.asc",
+      "size": 729,
+      "sha256": "64f4d17923322176c44079f18f170e2164a59d551d7e4e9c1a6e4eebedc5dd6f"
+    },
+    {
+      "path": "debian/pool/main/n/netbase/netbase_6.5.dsc",
+      "size": 899,
+      "sha256": "e8691899f57c06fcc383b0f2214b662137df539227d9d7811dc8223f32ebe4c7"
+    },
+    {
+      "path": "debian/pool/main/n/netbase/netbase_6.5.tar.xz",
+      "size": 32544,
+      "sha256": "9116047aebbaa1698934052d01c6e09b4c3aed643e93df63d2ddcbec243c26d1"
+    },
+    {
+      "path": "debian/pool/main/n/netbase/netbase_6.5_all.deb",
+      "size": 12436,
+      "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e"
+    },
+    {
+      "path": "debian/pool/main/n/nettle/libhogweed6t64_3.10.1-1_amd64.deb",
+      "size": 335240,
+      "sha256": "b059ed155115ac09da295322de48ee1ed58ef5fa45edcc9e12ff0e94636ef25f"
+    },
+    {
+      "path": "debian/pool/main/n/nettle/libnettle8t64_3.10.1-1_amd64.deb",
+      "size": 305436,
+      "sha256": "1b03d4a9cd9c8143ba50fe6396f36937e901a317d492d179f4596862c1731cfe"
+    },
+    {
+      "path": "debian/pool/main/n/nettle/nettle_3.10.1-1.debian.tar.xz",
+      "size": 25036,
+      "sha256": "2d40d02ddac5985d8833532a17a0ef96cb685ee0547ee9617ec13793b22e34c6"
+    },
+    {
+      "path": "debian/pool/main/n/nettle/nettle_3.10.1-1.dsc",
+      "size": 2053,
+      "sha256": "7b440850ce04b341363f3f5e23dfb9f96ebf7d52e0ef7ba2d07120c90ca61b3c"
+    },
+    {
+      "path": "debian/pool/main/n/nettle/nettle_3.10.1.orig.tar.gz",
+      "size": 2643267,
+      "sha256": "b0fcdd7fc0cdea6e80dcf1dd85ba794af0d5b4a57e26397eee3bc193272d9132"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp2/libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb",
+      "size": 75412,
+      "sha256": "a5c10b427f9dc625754a9f323b07f2a76932a10161888e6e040c8f9448c13f05"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp2/nghttp2_1.64.0-1.1+deb13u2.debian.tar.xz",
+      "size": 44444,
+      "sha256": "9dacf0e0eb1870bc6bf30b03733639ef6729f402bed9482e6ac5cabb52ce2f5f"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp2/nghttp2_1.64.0-1.1+deb13u2.dsc",
+      "size": 2546,
+      "sha256": "a290ecb88f9a58a8d701e54af0694bb4f5f09268683a32e264c4c770f30e1c9f"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp2/nghttp2_1.64.0.orig.tar.gz",
+      "size": 1069782,
+      "sha256": "b452dc69a1fcbc9375389b8b154175d8b7b125cdd713fc426774c2b79a1ebd77"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp3/libnghttp3-9_1.8.0-1_amd64.deb",
+      "size": 67656,
+      "sha256": "388e4c33b72829cbf0d098afdc8539fa5ba7458eddb077f5538fdb4d5538716b"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp3/nghttp3_1.8.0-1.debian.tar.xz",
+      "size": 8228,
+      "sha256": "fc0cfa954de5b8fef85bd13e1edcbfccb463ce211905e925921b608390c840c9"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp3/nghttp3_1.8.0-1.dsc",
+      "size": 1603,
+      "sha256": "ffc623e78be62361a82f0a2e7b9a19ff0bcdfc371b8bcc1842039499a12adba2"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp3/nghttp3_1.8.0.orig.tar.xz",
+      "size": 398640,
+      "sha256": "a9dd28970977e6802a3eaf2cfaeae6d0fae60c8d2c0f2c4ce600036a7998ee9a"
+    },
+    {
+      "path": "debian/pool/main/n/nghttp3/nghttp3_1.8.0.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "c2549dd50a5ad392610d108244357c1cc750fd5bf4a5ef91de1d94d11c49b0cf"
+    },
+    {
+      "path": "debian/pool/main/o/openldap/libldap2_2.6.10+dfsg-1_amd64.deb",
+      "size": 193576,
+      "sha256": "60069e4a550ca890113fa89d3001417781b18e146ec5d637d31e368dec9909bd"
+    },
+    {
+      "path": "debian/pool/main/o/openldap/openldap_2.6.10+dfsg-1.debian.tar.xz",
+      "size": 170112,
+      "sha256": "2dc95ade5655d67c9043e45b5601734fdb7f668267682d087b595a80de24a500"
+    },
+    {
+      "path": "debian/pool/main/o/openldap/openldap_2.6.10+dfsg-1.dsc",
+      "size": 3285,
+      "sha256": "05cdd431ef995904f094f4464ca78d5d3b2abdbe4eefacd72446ff8443a2ffac"
+    },
+    {
+      "path": "debian/pool/main/o/openldap/openldap_2.6.10+dfsg.orig.tar.xz",
+      "size": 3754560,
+      "sha256": "e871102bda1e42155fd4d6be4825a297e1c593cb0907b84fc7dde888dc847877"
+    },
+    {
+      "path": "debian/pool/main/p/p11-kit/libp11-kit0_0.25.5-3_amd64.deb",
+      "size": 425240,
+      "sha256": "784bf2063e166c8bc851a32623b74ebd85c499043a9d57c5bbd64fa63447f45a"
+    },
+    {
+      "path": "debian/pool/main/p/p11-kit/p11-kit_0.25.5-3.debian.tar.xz",
+      "size": 24184,
+      "sha256": "3800ea81e4615898813f533834ad37ec270f6f7d4c9413c84e712075a197849c"
+    },
+    {
+      "path": "debian/pool/main/p/p11-kit/p11-kit_0.25.5-3.dsc",
+      "size": 2538,
+      "sha256": "65e21a68dd942741bba82f5bf20901f616b64de91a976d92a54a0cb314896544"
+    },
+    {
+      "path": "debian/pool/main/p/p11-kit/p11-kit_0.25.5.orig.tar.xz",
+      "size": 1002056,
+      "sha256": "04d0a86450cdb1be018f26af6699857171a188ac6d5b8c90786a60854e1198e5"
+    },
+    {
+      "path": "debian/pool/main/p/p11-kit/p11-kit_0.25.5.orig.tar.xz.asc",
+      "size": 228,
+      "sha256": "066c92b9d2accb2fda6a2f71e676fb6526fcc153051b1f04ee7d7c8c96a09989"
+    },
+    {
+      "path": "debian/pool/main/p/pam/libpam-modules-bin_1.7.0-5_amd64.deb",
+      "size": 49116,
+      "sha256": "cc72066d008444317738e8e931d6131b301466b4e2dd5ef5baa75fb1a45d61a7"
+    },
+    {
+      "path": "debian/pool/main/p/pam/libpam-modules_1.7.0-5_amd64.deb",
+      "size": 178696,
+      "sha256": "9679ade117f8775ac0471f48a92652ab8e8dcda4e2ff06de75158cded9cfd83c"
+    },
+    {
+      "path": "debian/pool/main/p/pam/libpam-runtime_1.7.0-5_all.deb",
+      "size": 248720,
+      "sha256": "b02792c9ed6174db695a653b95ef3629fdac3a73ba1eff1754ab161b5711bfbf"
+    },
+    {
+      "path": "debian/pool/main/p/pam/libpam0g_1.7.0-5_amd64.deb",
+      "size": 69880,
+      "sha256": "4f5bde27d8df2de6ea8990319b42d9974f56a3ba9907ce7296fd0f8964fc9fb1"
+    },
+    {
+      "path": "debian/pool/main/p/pam/pam_1.7.0-5.debian.tar.xz",
+      "size": 145640,
+      "sha256": "d776d7cb6fc8b08273f96b7f843299356ef13c6756e30468c594ab28faf1701c"
+    },
+    {
+      "path": "debian/pool/main/p/pam/pam_1.7.0-5.dsc",
+      "size": 2210,
+      "sha256": "5c127aa18c7cb52ec9ee91fa2099453b3a851bcc0088e79045384a2a508b341c"
+    },
+    {
+      "path": "debian/pool/main/p/pam/pam_1.7.0.orig.tar.xz",
+      "size": 507824,
+      "sha256": "57dcd7a6b966ecd5bbd95e1d11173734691e16b68692fa59661cdae9b13b1697"
+    },
+    {
+      "path": "debian/pool/main/p/pam/pam_1.7.0.orig.tar.xz.asc",
+      "size": 801,
+      "sha256": "7a8ea18ec7d9dd1f8cbf9055c32128cbca8241aa63e9fea44d56ce6f0e15e441"
+    },
+    {
+      "path": "debian/pool/main/p/pcre2/libpcre2-8-0_10.46-1~deb13u3_amd64.deb",
+      "size": 299148,
+      "sha256": "e226f661d918f04daf38cdbc4806b7ed7d6ef95c7eb0ade692fc350e31970040"
+    },
+    {
+      "path": "debian/pool/main/p/pcre2/pcre2_10.46-1~deb13u3.diff.gz",
+      "size": 20405,
+      "sha256": "28734c85365f431a4494c2efe2cdb42ed432673f962e421826f3c3b7aa76c4cf"
+    },
+    {
+      "path": "debian/pool/main/p/pcre2/pcre2_10.46-1~deb13u3.dsc",
+      "size": 2406,
+      "sha256": "5f317534eff1e33f0a5690a866ba2f2c9399c60ce9b74c89039d4de372420c5c"
+    },
+    {
+      "path": "debian/pool/main/p/pcre2/pcre2_10.46.orig.tar.gz",
+      "size": 2718545,
+      "sha256": "8d28d7f2c3b970c3a4bf3776bcbb5adfc923183ce74bc8df1ebaad8c1985bd07"
+    },
+    {
+      "path": "debian/pool/main/p/perl/perl-base_5.40.1-6+deb13u1_amd64.deb",
+      "size": 1666320,
+      "sha256": "b795464137a0f4d443fc9284f4b93e883fb83883cb533adf300ac660807a352a"
+    },
+    {
+      "path": "debian/pool/main/p/perl/perl_5.40.1-6+deb13u1.debian.tar.xz",
+      "size": 186360,
+      "sha256": "5ee76db601d6f4638433ab9b0f5bd5cfb15b102a79d902ff282e762becb7e724"
+    },
+    {
+      "path": "debian/pool/main/p/perl/perl_5.40.1-6+deb13u1.dsc",
+      "size": 2404,
+      "sha256": "92d1cfb32167d77fada7284f1c291de72f93eb896f5cfd58247d020182b403a8"
+    },
+    {
+      "path": "debian/pool/main/p/perl/perl_5.40.1.orig-regen-configure.tar.xz",
+      "size": 421056,
+      "sha256": "4ea023d08101443f6ed9dc3bdd9bb5f5e08087678dc9e443d195df22da36209a"
+    },
+    {
+      "path": "debian/pool/main/p/perl/perl_5.40.1.orig.tar.xz",
+      "size": 13930924,
+      "sha256": "dfa20c2eef2b4af133525610bbb65dd13777ecf998c9c5b1ccf0d308e732ee3f"
+    },
+    {
+      "path": "debian/pool/main/p/procps/libproc2-0_4.0.4-9_amd64.deb",
+      "size": 65596,
+      "sha256": "c9d61caab1b2ddfc3f17edb95be31b9809fcb2daf27d853dff615bc4ebd08b4b"
+    },
+    {
+      "path": "debian/pool/main/p/procps/procps_4.0.4-9.debian.tar.xz",
+      "size": 45932,
+      "sha256": "4821ca009f83b05522bc97ddac82661898938323ef0808416bca7830ce19bd97"
+    },
+    {
+      "path": "debian/pool/main/p/procps/procps_4.0.4-9.dsc",
+      "size": 2124,
+      "sha256": "0ea43605b8d5d7ac4306af0dcd2d01e237cbaba6603b0cf248dd7cfd4364ac7a"
+    },
+    {
+      "path": "debian/pool/main/p/procps/procps_4.0.4-9_amd64.deb",
+      "size": 882088,
+      "sha256": "4db90bb6776772fc52585d6b1fbfc52ec2a85480e1b4363b743fbb2ffa2a5375"
+    },
+    {
+      "path": "debian/pool/main/p/procps/procps_4.0.4.orig.tar.xz",
+      "size": 1401540,
+      "sha256": "22870d6feb2478adb617ce4f09a787addaf2d260c5a8aa7b17d889a962c5e42e"
+    },
+    {
+      "path": "debian/pool/main/r/rtmpdump/librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb",
+      "size": 58840,
+      "sha256": "93baa2004cbe6c8721b9e81beed078612540aef120970b4751305c51c6697368"
+    },
+    {
+      "path": "debian/pool/main/r/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1-2.debian.tar.xz",
+      "size": 8096,
+      "sha256": "26d47de07d16285e4ca55b0828cbbf1ba35e671f9b3500a87e301fe755d26882"
+    },
+    {
+      "path": "debian/pool/main/r/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1-2.dsc",
+      "size": 2299,
+      "sha256": "a296819cd2ab5880b67ad963ef0867cb10e462f4403e52565aa863eb05bb1370"
+    },
+    {
+      "path": "debian/pool/main/r/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1.orig.tar.gz",
+      "size": 142213,
+      "sha256": "5c032f5c8cc2937eb55a81a94effdfed3b0a0304b6376147b86f951e225e3ab5"
+    },
+    {
+      "path": "debian/pool/main/r/rust-aho-corasick/rust-aho-corasick_1.1.3-1.debian.tar.xz",
+      "size": 3900,
+      "sha256": "88f32007e98ea9aa3aa204bc77fd9bf675a16e2e867e19c569cac46174e25073"
+    },
+    {
+      "path": "debian/pool/main/r/rust-aho-corasick/rust-aho-corasick_1.1.3-1.dsc",
+      "size": 1820,
+      "sha256": "cbf161d93f0afe1eab4799e264ef8923f06de313e1a3b63d1b80103d69c21443"
+    },
+    {
+      "path": "debian/pool/main/r/rust-aho-corasick/rust-aho-corasick_1.1.3.orig.tar.gz",
+      "size": 183311,
+      "sha256": "8e60d3430d3a69478ad0993f19238d2df97c507009a52b3c10addcd7f6bcb916"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstream/rust-anstream_0.6.15-1.debian.tar.xz",
+      "size": 4164,
+      "sha256": "ed2b979e85fc0aa0d434f4b31cfaa84c8561ed44818cf4d7755d8851a1248a7a"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstream/rust-anstream_0.6.15-1.dsc",
+      "size": 2663,
+      "sha256": "7bf37fe0cf8cc662bb5034c43dfb7fa6c9ae2be2b9fa82cb2d4a1a45ad15b953"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstream/rust-anstream_0.6.15.orig.tar.gz",
+      "size": 29231,
+      "sha256": "64e15c1ab1f89faffbf04a634d5e1962e9074f2741eef6d97f3c4e322426d526"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle-parse/rust-anstyle-parse_0.2.1-1.debian.tar.xz",
+      "size": 2816,
+      "sha256": "11943a37abdafa1c97c3fbf3e69713da9d245e0f8ef135e074c33cd724e28969"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle-parse/rust-anstyle-parse_0.2.1-1.dsc",
+      "size": 2502,
+      "sha256": "b396f3b93bcdd3a0a53038627ca8620c5217d259b1ae38942c386684e581c9ae"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle-parse/rust-anstyle-parse_0.2.1.orig.tar.gz",
+      "size": 24802,
+      "sha256": "938874ff5980b03a87c5524b3ae5b59cf99b1d6bc836848df7bc5ada9643c333"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle-query/rust-anstyle-query_1.0.0-1.debian.tar.xz",
+      "size": 2888,
+      "sha256": "a07155c10908d1a0411a97132d8e81c436c6fb997d78152d9268698ff9166314"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle-query/rust-anstyle-query_1.0.0-1.dsc",
+      "size": 2176,
+      "sha256": "27dbc0bf61bce902be1562aa57022bdedaf87a00059292676882f7640d90a901"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle-query/rust-anstyle-query_1.0.0.orig.tar.gz",
+      "size": 8620,
+      "sha256": "5ca11d4be1bab0c8bc8734a9aa7bf4ee8316d462a08c6ac5052f888fef5b494b"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle/rust-anstyle_1.0.8-1.debian.tar.xz",
+      "size": 2708,
+      "sha256": "fdc6c688f98483253db68d934c4403c30bbf76aca4e52048060aa03996a88aff"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle/rust-anstyle_1.0.8-1.dsc",
+      "size": 2232,
+      "sha256": "07f24d2f671b035dd858eb88a6b134d58bd70a924226ec29470748152190ce23"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anstyle/rust-anstyle_1.0.8.orig.tar.gz",
+      "size": 15771,
+      "sha256": "1bec1de6f59aedf83baf9ff929c98f2ad654b97c9510f4e70cf6f661d49fd5b1"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anyhow/rust-anyhow_1.0.95-1.debian.tar.xz",
+      "size": 3452,
+      "sha256": "bcdc9c5144c95c22c7e098ca29e8227fe36a273701d531e19498aa334135d9b9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anyhow/rust-anyhow_1.0.95-1.dsc",
+      "size": 1777,
+      "sha256": "759b1929aa692d8a5f433a9ef03a5034695ee7016f895c96a6006f01268b8e45"
+    },
+    {
+      "path": "debian/pool/main/r/rust-anyhow/rust-anyhow_1.0.95.orig.tar.gz",
+      "size": 52155,
+      "sha256": "34ac096ce696dc2fcabef30516bb13c0a68a11d30131d3df6f04711467681b04"
+    },
+    {
+      "path": "debian/pool/main/r/rust-argon2/rust-argon2_0.5.3-1.debian.tar.xz",
+      "size": 3076,
+      "sha256": "019624a55c9ce16e276ebc8d5238787df1b16cebd5c426468073bce8d5ec67d2"
+    },
+    {
+      "path": "debian/pool/main/r/rust-argon2/rust-argon2_0.5.3-1.dsc",
+      "size": 1939,
+      "sha256": "3cd87bca09ac99c9f5a38528bd3ffa4d6f994cfa84353689af2af0daa746af1d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-argon2/rust-argon2_0.5.3.orig.tar.gz",
+      "size": 28795,
+      "sha256": "3c3610892ee6e0cbce8ae2700349fcf8f98adb0dbfbee85aec3c9179d29cc072"
+    },
+    {
+      "path": "debian/pool/main/r/rust-base64/rust-base64_0.22.1-1.debian.tar.xz",
+      "size": 3120,
+      "sha256": "f7470347d420134780ee6c6f4361ec7987e9d8b7b07b3830d7b63f585e98250b"
+    },
+    {
+      "path": "debian/pool/main/r/rust-base64/rust-base64_0.22.1-1.dsc",
+      "size": 2111,
+      "sha256": "217563b495bf02bfc2c89b94c14d6e7e7f59d7f685d292e0f32a3b75f0cd3b23"
+    },
+    {
+      "path": "debian/pool/main/r/rust-base64/rust-base64_0.22.1.orig.tar.gz",
+      "size": 81597,
+      "sha256": "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6"
+    },
+    {
+      "path": "debian/pool/main/r/rust-base64ct/rust-base64ct_1.6.0-1.debian.tar.xz",
+      "size": 3060,
+      "sha256": "5ab1a5f8a40de29dfd287e1ef044d372cbd961460ffec0f5b162e6d66e266f55"
+    },
+    {
+      "path": "debian/pool/main/r/rust-base64ct/rust-base64ct_1.6.0-1.dsc",
+      "size": 1645,
+      "sha256": "bfb531d6a73c41ce44eb7e948c46a212bb0391d37d8ba68a890b4f1097290c81"
+    },
+    {
+      "path": "debian/pool/main/r/rust-base64ct/rust-base64ct_1.6.0.orig.tar.gz",
+      "size": 28372,
+      "sha256": "52fcc144b1509866fe6645354b9ad3ea3b84fabe665fdf83c572b1cf2c339566"
+    },
+    {
+      "path": "debian/pool/main/r/rust-bitflags/rust-bitflags_2.8.0-1.debian.tar.xz",
+      "size": 4052,
+      "sha256": "7cd6a849647ee9f18570a029238bdc4ad33a277bebddfbe7624bce5726fa8fc5"
+    },
+    {
+      "path": "debian/pool/main/r/rust-bitflags/rust-bitflags_2.8.0-1.dsc",
+      "size": 2513,
+      "sha256": "dcc92c6939080c94ccc321e3942fc7671554568fc08c25108e9b5b2305c7ba9d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-bitflags/rust-bitflags_2.8.0.orig.tar.gz",
+      "size": 47482,
+      "sha256": "8f68f53c83ab957f72c32642f3868eec03eb974d1fb82e453128456482613d36"
+    },
+    {
+      "path": "debian/pool/main/r/rust-blake2/rust-blake2_0.10.6-3.debian.tar.xz",
+      "size": 3272,
+      "sha256": "aced6452699de96342234b97674bf97e1dcd598094149bacdecbba5d75eb6e9e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-blake2/rust-blake2_0.10.6-3.dsc",
+      "size": 2397,
+      "sha256": "c579de741512bd9d93336c64198379b8b8e8af2de29082543683c63da20db32e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-blake2/rust-blake2_0.10.6.orig.tar.gz",
+      "size": 47234,
+      "sha256": "46502ad458c9a52b69d4d4d32775c788b7a1b85e8bc9d482d92250fc0e3f8efe"
+    },
+    {
+      "path": "debian/pool/main/r/rust-block-buffer/rust-block-buffer_0.10.4-1.debian.tar.xz",
+      "size": 3012,
+      "sha256": "5977232a486753e7570377614ebb98cffb079d2a8c9993282c0d8e73091f48aa"
+    },
+    {
+      "path": "debian/pool/main/r/rust-block-buffer/rust-block-buffer_0.10.4-1.dsc",
+      "size": 1676,
+      "sha256": "825e1ba1d84ac9c8e06eecfddf93c6e36c1eeba2741873a4790866afb5f36157"
+    },
+    {
+      "path": "debian/pool/main/r/rust-block-buffer/rust-block-buffer_0.10.4.orig.tar.gz",
+      "size": 10538,
+      "sha256": "3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71"
+    },
+    {
+      "path": "debian/pool/main/r/rust-buffered-reader/rust-buffered-reader_1.3.1-2.debian.tar.xz",
+      "size": 3152,
+      "sha256": "69920a1b197e791c524091dfdb612f7752bb2c9bc7e143b3de9eacef5bd52722"
+    },
+    {
+      "path": "debian/pool/main/r/rust-buffered-reader/rust-buffered-reader_1.3.1-2.dsc",
+      "size": 2569,
+      "sha256": "337fbf51f0fa38ee87b8c71c1e8117d946b300fc86b1b621447b76f08e21714c"
+    },
+    {
+      "path": "debian/pool/main/r/rust-buffered-reader/rust-buffered-reader_1.3.1.orig.tar.gz",
+      "size": 63723,
+      "sha256": "cd098763fdb64579407a8c83cf0d751e6d4a7e161d0114c89cc181a2ca760ec8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-cfg-if/rust-cfg-if_1.0.0-1.debian.tar.xz",
+      "size": 3640,
+      "sha256": "73fefcd4a14f1e57975c7a0a702b587130a264b7c36f8095983c2a259d6435cb"
+    },
+    {
+      "path": "debian/pool/main/r/rust-cfg-if/rust-cfg-if_1.0.0-1.dsc",
+      "size": 2259,
+      "sha256": "adbc0c23a3669be444992d4463faf18b1fda48644f16493bb52f2cf43b36a094"
+    },
+    {
+      "path": "debian/pool/main/r/rust-cfg-if/rust-cfg-if_1.0.0.orig.tar.gz",
+      "size": 7934,
+      "sha256": "baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
+    },
+    {
+      "path": "debian/pool/main/r/rust-chrono/rust-chrono_0.4.39-2.debian.tar.xz",
+      "size": 5900,
+      "sha256": "b09085f451662c56ebe1ababb9f32ebe5181dca8a3de045094470d9fa91dfac9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-chrono/rust-chrono_0.4.39-2.dsc",
+      "size": 1958,
+      "sha256": "986562fb01eb1fed86f1e29a30ad785da5a83bdf23545ad76ee9be5974fc65b2"
+    },
+    {
+      "path": "debian/pool/main/r/rust-chrono/rust-chrono_0.4.39.orig.tar.gz",
+      "size": 222248,
+      "sha256": "7e36cc9d416881d2e24f9a963be5fb1cd90966419ac844274161d10488b3e825"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap-builder/rust-clap-builder_4.5.23-1.debian.tar.xz",
+      "size": 4024,
+      "sha256": "140f2ebec407866e050ef28c33b106275b8be6d4d991a5f4148928d50c27101d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap-builder/rust-clap-builder_4.5.23-1.dsc",
+      "size": 2682,
+      "sha256": "baac3eec4bab01a72f875a7e46b44dd0a767157a6774e85943cb7523f461986f"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap-builder/rust-clap-builder_4.5.23.orig.tar.gz",
+      "size": 164180,
+      "sha256": "30582fc632330df2bd26877bde0c1f4470d57c582bbc070376afcd04d8cb4838"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap-lex/rust-clap-lex_0.7.4-1.debian.tar.xz",
+      "size": 2816,
+      "sha256": "cd65a4da9b6f2d7c184341bdf043877ce81663b1e34a9b0b56f90ac3673b28d3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap-lex/rust-clap-lex_0.7.4-1.dsc",
+      "size": 2244,
+      "sha256": "de53d2ba1aed0f5eb646184767c3bb64140d035e2fc96cb3743b0092df1b1158"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap-lex/rust-clap-lex_0.7.4.orig.tar.gz",
+      "size": 12858,
+      "sha256": "f46ad14479a25103f283c0f10005961cf086d8dc42205bb44c46ac563475dca6"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap/rust-clap_4.5.23-1.debian.tar.xz",
+      "size": 8764,
+      "sha256": "939705bdea4d10cb2963e451a2fe42eddf21ee34bb5e290c11b8e6c6bf8590c9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap/rust-clap_4.5.23-1.dsc",
+      "size": 2990,
+      "sha256": "0e6ae09bdb82b280d058bfabdac5d4c163aa42c83322d4b3846bf7250a44293d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-clap/rust-clap_4.5.23.orig.tar.gz",
+      "size": 56460,
+      "sha256": "3135e7ec2ef7b10c6ed8950f0f792ed96ee093fa088608f1c76e569722700c84"
+    },
+    {
+      "path": "debian/pool/main/r/rust-colorchoice/rust-colorchoice_1.0.0-1.debian.tar.xz",
+      "size": 2524,
+      "sha256": "ebd800843cb117e8baceaef09eeab36b7724c579d4372377cb51c576246abcb6"
+    },
+    {
+      "path": "debian/pool/main/r/rust-colorchoice/rust-colorchoice_1.0.0-1.dsc",
+      "size": 2164,
+      "sha256": "6f44847d13b52965603de503e5122ee9cd56c19774c53acffeb372c5ec9b4712"
+    },
+    {
+      "path": "debian/pool/main/r/rust-colorchoice/rust-colorchoice_1.0.0.orig.tar.gz",
+      "size": 6857,
+      "sha256": "acbf1af155f9b9ef647e42cdc158db4b64a1b61f743629225fde6f3e0be2a7c7"
+    },
+    {
+      "path": "debian/pool/main/r/rust-cpufeatures/rust-cpufeatures_0.2.16-1.debian.tar.xz",
+      "size": 3120,
+      "sha256": "91d5113e826409b678d1a46c8f11bfe729229162860897637f3ef8b6fee87822"
+    },
+    {
+      "path": "debian/pool/main/r/rust-cpufeatures/rust-cpufeatures_0.2.16-1.dsc",
+      "size": 2290,
+      "sha256": "a2aff46fb0027535406cd97cf9a7eb9146a918efa353a803a9ca08e949547011"
+    },
+    {
+      "path": "debian/pool/main/r/rust-cpufeatures/rust-cpufeatures_0.2.16.orig.tar.gz",
+      "size": 13405,
+      "sha256": "16b80225097f2e5ae4e7179dd2266824648f3e2f49d9134d584b76389d31c4c3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-crypto-common/rust-crypto-common_0.1.6-1.debian.tar.xz",
+      "size": 2816,
+      "sha256": "75996106ff2365e1db921d0d9b97dbb8ecc464faee0a57490f6e7e7efce74dac"
+    },
+    {
+      "path": "debian/pool/main/r/rust-crypto-common/rust-crypto-common_0.1.6-1.dsc",
+      "size": 2408,
+      "sha256": "b4cbff7eb8be065f6fd0764a64cdfad06a74f6cc4899c46f19fa4488263f7401"
+    },
+    {
+      "path": "debian/pool/main/r/rust-crypto-common/rust-crypto-common_0.1.6.orig.tar.gz",
+      "size": 8760,
+      "sha256": "1bfb12502f3fc46cca1bb51ac28df9d618d813cdc3d2f25b9fe775a34af26bb3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-digest/rust-digest_0.10.7-2.debian.tar.xz",
+      "size": 3272,
+      "sha256": "9586e225fec87efaf95ad11879e41a572e12592f583dbc71f31add9e91ec1548"
+    },
+    {
+      "path": "debian/pool/main/r/rust-digest/rust-digest_0.10.7-2.dsc",
+      "size": 2215,
+      "sha256": "de6606d536131881a035dbab6e7343d9fc930b638bc9dd3a00a94388a69ec54c"
+    },
+    {
+      "path": "debian/pool/main/r/rust-digest/rust-digest_0.10.7.orig.tar.gz",
+      "size": 19557,
+      "sha256": "9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292"
+    },
+    {
+      "path": "debian/pool/main/r/rust-dyn-clone/rust-dyn-clone_1.0.16-1.debian.tar.xz",
+      "size": 2592,
+      "sha256": "422661ef2b46eaeabab85d594725219e3359d50221846d25dfef14243de42372"
+    },
+    {
+      "path": "debian/pool/main/r/rust-dyn-clone/rust-dyn-clone_1.0.16-1.dsc",
+      "size": 2276,
+      "sha256": "bc8bfbb3e33b18cb3ea6d71d52f5aa17e882f885a873208e12d35d10dbac075d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-dyn-clone/rust-dyn-clone_1.0.16.orig.tar.gz",
+      "size": 11766,
+      "sha256": "545b22097d44f8a9581187cdf93de7a71e4722bf51200cfaba810865b49a495d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-generic-array/rust-generic-array_0.14.7-1.debian.tar.xz",
+      "size": 2892,
+      "sha256": "2f2ef1c598c0895b02a21ec108496788cef4e56a3a3d45aaee4aab358934221f"
+    },
+    {
+      "path": "debian/pool/main/r/rust-generic-array/rust-generic-array_0.14.7-1.dsc",
+      "size": 2006,
+      "sha256": "f8d14ed8d7101327da9e1623a7b8868ea587e5000f52aeaf211fdd57d9840178"
+    },
+    {
+      "path": "debian/pool/main/r/rust-generic-array/rust-generic-array_0.14.7.orig.tar.gz",
+      "size": 15950,
+      "sha256": "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a"
+    },
+    {
+      "path": "debian/pool/main/r/rust-getrandom/rust-getrandom_0.2.15-1.debian.tar.xz",
+      "size": 4368,
+      "sha256": "fa89dfd27641747cce731997e2614fec6f2b62f0fd01211e38db467871c196e0"
+    },
+    {
+      "path": "debian/pool/main/r/rust-getrandom/rust-getrandom_0.2.15-1.dsc",
+      "size": 2588,
+      "sha256": "ca16c8fbb30859dd0b0f3889b1718faaf6c23e48e4b3dbdf54fef12c2d3ae10e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-getrandom/rust-getrandom_0.2.15.orig.tar.gz",
+      "size": 37163,
+      "sha256": "c4567c8db10ae91089c99af84c68c38da3ec2f087c3f82960bcdbf3656b6f4d7"
+    },
+    {
+      "path": "debian/pool/main/r/rust-iana-time-zone/rust-iana-time-zone_0.1.63-1.debian.tar.xz",
+      "size": 3160,
+      "sha256": "6a3f0547969707e5080a83672cacc1bcf5d3f227d498b193163c757250542fad"
+    },
+    {
+      "path": "debian/pool/main/r/rust-iana-time-zone/rust-iana-time-zone_0.1.63-1.dsc",
+      "size": 1747,
+      "sha256": "b7efa3441d289c93cba6bdfab3adcb6244840ef1532432c718ba528cee7d85f8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-iana-time-zone/rust-iana-time-zone_0.1.63.orig.tar.gz",
+      "size": 32919,
+      "sha256": "b0c919e5debc312ad217002b8048a17b7d83f80703865bbfcfebb0458b0b27d8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna-adapter/rust-idna-adapter_1.1.0-1.debian.tar.xz",
+      "size": 2624,
+      "sha256": "fb0d6d8bdcc7e244680d2dc6d498ca3da0920421f7bb9bb23045d8997572fc80"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna-adapter/rust-idna-adapter_1.1.0-1.dsc",
+      "size": 2466,
+      "sha256": "aec8cf95547acc61635adcb0beca747560734c17db1e6283c6ec7e93b6f463be"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna-adapter/rust-idna-adapter_1.1.0.orig.tar.gz",
+      "size": 7941,
+      "sha256": "279259b0ac81c89d11c290495fdcfa96ea3643b7df311c138b6fe8ca5237f0f8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna-mapping/rust-idna-mapping_1.0.0-1.debian.tar.xz",
+      "size": 3564,
+      "sha256": "e32c3e214ecfafd8fe7b731f9c69adc3f152a02e8fbc0d4b375099c5b844f57d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna-mapping/rust-idna-mapping_1.0.0-1.dsc",
+      "size": 2375,
+      "sha256": "ad704c0404c4cf88531ff2ea572f8dbe3ded8b8630b47dcc5870177b350a0ab7"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna-mapping/rust-idna-mapping_1.0.0.orig.tar.gz",
+      "size": 158783,
+      "sha256": "d5422cc5bc64289a77dbb45e970b86b5e9a04cb500abc7240505aedc1bf40f38"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna/rust-idna_1.0.3-2.debian.tar.xz",
+      "size": 3692,
+      "sha256": "204ea1ec73b198504c5bd2b49bb489225e31101c9aa12ea9f8129916a6c3e4d0"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna/rust-idna_1.0.3-2.dsc",
+      "size": 2577,
+      "sha256": "a4d7dd9f34208b36377c9e914d20097d8ff2bd46e78c92464dbb6bdbaa0bd3ce"
+    },
+    {
+      "path": "debian/pool/main/r/rust-idna/rust-idna_1.0.3.orig.tar.gz",
+      "size": 142515,
+      "sha256": "686f825264d630750a544639377bae737628043f20d38bbc029e8f29ea968a7e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-lalrpop-util/rust-lalrpop-util_0.20.0-1.debian.tar.xz",
+      "size": 3028,
+      "sha256": "4a6e7138f1eb222270f4a12db71bc7a91f511ab6ae8010cf99a3da9a1b804835"
+    },
+    {
+      "path": "debian/pool/main/r/rust-lalrpop-util/rust-lalrpop-util_0.20.0-1.dsc",
+      "size": 2203,
+      "sha256": "886f05884f9752676b34a72edb162f2f9bdc745eb0c8dc6a59c7d55cd2da7a95"
+    },
+    {
+      "path": "debian/pool/main/r/rust-lalrpop-util/rust-lalrpop-util_0.20.0.orig.tar.gz",
+      "size": 10403,
+      "sha256": "3f35c735096c0293d313e8f2a641627472b83d01b937177fe76e5e2708d31e0d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-lazy-static/rust-lazy-static_1.5.0-1.debian.tar.xz",
+      "size": 3360,
+      "sha256": "2ff633c181d5ee373ee7e46cb089b5d6564e26558d91ffd26459f3b0a8bbc06b"
+    },
+    {
+      "path": "debian/pool/main/r/rust-lazy-static/rust-lazy-static_1.5.0-1.dsc",
+      "size": 2305,
+      "sha256": "119afd10ec5eb4cb9d82890f4e9a26a24cde1ec4d8b21f5abd44ced79f74ce65"
+    },
+    {
+      "path": "debian/pool/main/r/rust-lazy-static/rust-lazy-static_1.5.0.orig.tar.gz",
+      "size": 14025,
+      "sha256": "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe"
+    },
+    {
+      "path": "debian/pool/main/r/rust-libc/rust-libc_0.2.169-1.debian.tar.xz",
+      "size": 15564,
+      "sha256": "adc6f54c3a72cc78de01a0e5dd9f881f45aad3f00d300dcbe0b9136356657968"
+    },
+    {
+      "path": "debian/pool/main/r/rust-libc/rust-libc_0.2.169-1.dsc",
+      "size": 2264,
+      "sha256": "1f564d0213b8455557f241f8d2530b76e43f1654085adaa6118b958e7db29333"
+    },
+    {
+      "path": "debian/pool/main/r/rust-libc/rust-libc_0.2.169.orig.tar.gz",
+      "size": 757901,
+      "sha256": "b5aba8db14291edd000dfcc4d620c7ebfb122c613afb886ca8803fa4e128a20a"
+    },
+    {
+      "path": "debian/pool/main/r/rust-linux-raw-sys/rust-linux-raw-sys_0.4.14-1.debian.tar.xz",
+      "size": 4348,
+      "sha256": "95eec6ef60bd322a6066eb9f7232381b126dfc37009bda9d443fdf09a6948b94"
+    },
+    {
+      "path": "debian/pool/main/r/rust-linux-raw-sys/rust-linux-raw-sys_0.4.14-1.dsc",
+      "size": 1674,
+      "sha256": "710291227e832380a4b786b469fdfee1f252aff8ed9cb62e4a44446ee80344d8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-linux-raw-sys/rust-linux-raw-sys_0.4.14.orig.tar.gz",
+      "size": 1826665,
+      "sha256": "78b3ae25bc7c8c38cec158d1f2757ee79e9b3740fbc7ccf0e59e4b08d793fa89"
+    },
+    {
+      "path": "debian/pool/main/r/rust-memchr/rust-memchr_2.7.4-1.debian.tar.xz",
+      "size": 3740,
+      "sha256": "d0d8d6b046793cbe90e82318ff5d506cba427fa44ab4132d46ad1217d0086211"
+    },
+    {
+      "path": "debian/pool/main/r/rust-memchr/rust-memchr_2.7.4-1.dsc",
+      "size": 2130,
+      "sha256": "2db87d79e45dbbc7838e26b866979b10f743c11d937de16f8e123cea0ec31d5e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-memchr/rust-memchr_2.7.4.orig.tar.gz",
+      "size": 96670,
+      "sha256": "78ca9ab1a0babb1e7d5695e3530886289c18cf2f87ec19a575a0abdce112e3a3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-memsec/rust-memsec_0.7.0-1.debian.tar.xz",
+      "size": 3380,
+      "sha256": "ad6bc3bbb4eb4947a1aca008bbe9d9dd46c6eaa6342ab56003d0eaf9d110efb1"
+    },
+    {
+      "path": "debian/pool/main/r/rust-memsec/rust-memsec_0.7.0-1.dsc",
+      "size": 2284,
+      "sha256": "f670ef3ef019a52622b9bef9b8ffeb7bc7b2c863830881c0a7b0f31da66f5b75"
+    },
+    {
+      "path": "debian/pool/main/r/rust-memsec/rust-memsec_0.7.0.orig.tar.gz",
+      "size": 6532,
+      "sha256": "c797b9d6bb23aab2fc369c65f871be49214f5c759af65bde26ffaaa2b646b492"
+    },
+    {
+      "path": "debian/pool/main/r/rust-nettle-sys/rust-nettle-sys_2.3.1-1.debian.tar.xz",
+      "size": 3956,
+      "sha256": "cc9e694f1d34c121fc0c7a2ebbb65418c95addeebb45ca4bc2225e6fd09530bf"
+    },
+    {
+      "path": "debian/pool/main/r/rust-nettle-sys/rust-nettle-sys_2.3.1-1.dsc",
+      "size": 2528,
+      "sha256": "c18bdfa50fb184563e1bc0fc5a90d8bd5129d4067bbf2ec8de3b93ba7cc18b09"
+    },
+    {
+      "path": "debian/pool/main/r/rust-nettle-sys/rust-nettle-sys_2.3.1.orig.tar.gz",
+      "size": 81980,
+      "sha256": "61a3f5406064d310d59b1a219d3c5c9a49caf4047b6496032e3f930876488c34"
+    },
+    {
+      "path": "debian/pool/main/r/rust-nettle/rust-nettle_7.3.0-1.debian.tar.xz",
+      "size": 2564,
+      "sha256": "a8327eb1cef117b9276f3ad644a82567dd2d93445da24a2a0ffb9b4c6b69f2a9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-nettle/rust-nettle_7.3.0-1.dsc",
+      "size": 2378,
+      "sha256": "a737b98e97a2572c11fd4e8d5abcd7b8a0272084cb88dbee596aed6e079bc866"
+    },
+    {
+      "path": "debian/pool/main/r/rust-nettle/rust-nettle_7.3.0.orig.tar.gz",
+      "size": 580277,
+      "sha256": "b9fdccf3eae7b161910d2daa2f0155ca35041322e8fe5c5f1f2c9d0b12356336"
+    },
+    {
+      "path": "debian/pool/main/r/rust-num-traits/rust-num-traits_0.2.19-2.debian.tar.xz",
+      "size": 3740,
+      "sha256": "33f3384db5d75038495909f6e6b447c8e3f7d38736032bcdb36acc75615d644d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-num-traits/rust-num-traits_0.2.19-2.dsc",
+      "size": 1711,
+      "sha256": "e4d9c64eba88cf3d0040627724bc487f5475a1afc412a69f66faeee939c701d2"
+    },
+    {
+      "path": "debian/pool/main/r/rust-num-traits/rust-num-traits_0.2.19.orig.tar.gz",
+      "size": 51631,
+      "sha256": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
+    },
+    {
+      "path": "debian/pool/main/r/rust-password-hash/rust-password-hash_0.5.0-1.debian.tar.xz",
+      "size": 3024,
+      "sha256": "b67e774d376acc22856a039c1389fbef8f9cad7e547d328a88b583f36b7e347b"
+    },
+    {
+      "path": "debian/pool/main/r/rust-password-hash/rust-password-hash_0.5.0-1.dsc",
+      "size": 2316,
+      "sha256": "7b95378746170691fc5598430921e133ff4232e8ca816e68a529f8b2ccb3b691"
+    },
+    {
+      "path": "debian/pool/main/r/rust-password-hash/rust-password-hash_0.5.0.orig.tar.gz",
+      "size": 26884,
+      "sha256": "346f04948ba92c43e8469c1ee6736c7563d71012b17d40745260fe106aac2166"
+    },
+    {
+      "path": "debian/pool/main/r/rust-rand-core/rust-rand-core_0.6.4-2.debian.tar.xz",
+      "size": 3692,
+      "sha256": "837d4c4b51f94a2174475dbb0fc8cbfd2ed7beced4da5459dacb329fa2c868e1"
+    },
+    {
+      "path": "debian/pool/main/r/rust-rand-core/rust-rand-core_0.6.4-2.dsc",
+      "size": 2468,
+      "sha256": "1f6938a4015b700fc497dd3c114a56abbcc7fddd12dee47442a88767ac9bb8e2"
+    },
+    {
+      "path": "debian/pool/main/r/rust-rand-core/rust-rand-core_0.6.4.orig.tar.gz",
+      "size": 22666,
+      "sha256": "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex-automata/rust-regex-automata_0.4.9-2.debian.tar.xz",
+      "size": 9464,
+      "sha256": "11b98d19a71d0f8782d887135371c43c64f370e3d4751b8ca01f3b74c0bd85be"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex-automata/rust-regex-automata_0.4.9-2.dsc",
+      "size": 2765,
+      "sha256": "fe6100d84deb445d6b774fb236a89eb2ad3f5c050d310ff2bf4e89aadb29b8c3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex-automata/rust-regex-automata_0.4.9.orig.tar.gz",
+      "size": 618525,
+      "sha256": "809e8dc61f6de73b46c85f4c96486310fe304c434cfa43669d7b40f711150908"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex-syntax/rust-regex-syntax_0.8.5-1.debian.tar.xz",
+      "size": 4656,
+      "sha256": "e91be4261db59d435539bbfc47911f69ddb6391a1700c78506a3b3bef266f7ef"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex-syntax/rust-regex-syntax_0.8.5-1.dsc",
+      "size": 2274,
+      "sha256": "8eb84d33a84041bb0b21b3de8afb24ba1310a8bebab2d8452afe43dba4269155"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex-syntax/rust-regex-syntax_0.8.5.orig.tar.gz",
+      "size": 357304,
+      "sha256": "a2f15dee26d2376c65b5d90ba8289ac685df876df4b4ab0968f4d9287861d2f6"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex/rust-regex_1.11.1-2.debian.tar.xz",
+      "size": 6512,
+      "sha256": "26f774f2a703482181b21b5aff7d2b9126e8cae8269a93f848cbba8991d2279c"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex/rust-regex_1.11.1-2.dsc",
+      "size": 4070,
+      "sha256": "091cc8f5f2cff589a949d39f38b5c55c350e3eee5aa8d870d94058a37db34df7"
+    },
+    {
+      "path": "debian/pool/main/r/rust-regex/rust-regex_1.11.1.orig.tar.gz",
+      "size": 254170,
+      "sha256": "b544ef1b4eac5dc2db33ea63606ae9ffcfac26c1416a2806ae0bf5f56b201191"
+    },
+    {
+      "path": "debian/pool/main/r/rust-rustix/rust-rustix_0.38.37-4.debian.tar.xz",
+      "size": 12216,
+      "sha256": "416f7a02bb0d23e39a2ff410939e08454baf019c6737cf7667d1df1bef5f1b43"
+    },
+    {
+      "path": "debian/pool/main/r/rust-rustix/rust-rustix_0.38.37-4.dsc",
+      "size": 3163,
+      "sha256": "8c94643d56893892f7c081f13e67211c3515f76024f0db2e9c2821f2ff903c33"
+    },
+    {
+      "path": "debian/pool/main/r/rust-rustix/rust-rustix_0.38.37.orig.tar.gz",
+      "size": 371243,
+      "sha256": "8acb788b847c24f28525660c4d7758620a7210875711f79e7f663cc152726811"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-openpgp/rust-sequoia-openpgp_2.0.0-2+deb13u1.debian.tar.xz",
+      "size": 9908,
+      "sha256": "817b79e4f22a69844a0a4e44e4154ba8d4f85ccd488f563dd67d08a8d350eb74"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-openpgp/rust-sequoia-openpgp_2.0.0-2+deb13u1.dsc",
+      "size": 3712,
+      "sha256": "b3ff010f9ae8faeb8e459f89b6fa6de66647556de239c8d46e3a410f047bc1fc"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-openpgp/rust-sequoia-openpgp_2.0.0.orig.tar.gz",
+      "size": 3049067,
+      "sha256": "015e5fc3d023418b9db98ca9a7f3e90b305872eeafe5ca45c5c32b5eb335c1e8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-policy-config/rust-sequoia-policy-config_0.8.0-1.debian.tar.xz",
+      "size": 2936,
+      "sha256": "9a00e0db1ee576be1ec7832be469e45c7afc537c73041299e7381c64c3c4bbeb"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-policy-config/rust-sequoia-policy-config_0.8.0-1.dsc",
+      "size": 2880,
+      "sha256": "b2b5d077d8245969c0872bc30e015f8f72b4569d1bc6090efe1ffa5c7719da87"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-policy-config/rust-sequoia-policy-config_0.8.0.orig.tar.gz",
+      "size": 102267,
+      "sha256": "8e016b708d64857b6a97e1a331d9471b73e30ed450d247628e1a0ce236b1e597"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0-3.debian.tar.xz",
+      "size": 3876,
+      "sha256": "be04e0365bc1206617a3e55d507bfce2e972819fb737e23a1112a717cc89b9bc"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0-3.dsc",
+      "size": 2704,
+      "sha256": "98ad852ed30d42d3b0d6ce40d2f56a96fb443cc6fa2caeaa12516fe5bbe544af"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0.orig.tar.gz",
+      "size": 140759,
+      "sha256": "8924571d26720b245292ad3c450e4061fcb24890461874790549747bffa35e60"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sequoia-sqv/sqv_1.3.0-3+b2_amd64.deb",
+      "size": 661428,
+      "sha256": "97760aa17acceee0cace13d9edbed781d891b43e0dec0d6ddc4bd5e4c3ac65aa"
+    },
+    {
+      "path": "debian/pool/main/r/rust-serde/rust-serde_1.0.217-1.debian.tar.xz",
+      "size": 4136,
+      "sha256": "d020bcfdef35bb2a94a28b85f84e3dc8610aeaa9e910c688af16e10dafed7dd7"
+    },
+    {
+      "path": "debian/pool/main/r/rust-serde/rust-serde_1.0.217-1.dsc",
+      "size": 1772,
+      "sha256": "84c33735002681681a10bc804d324a20d9ea7d77f69b303882719a9cefce724e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-serde/rust-serde_1.0.217.orig.tar.gz",
+      "size": 79019,
+      "sha256": "02fc4265df13d6fa1d00ecff087228cc0a2b5f3c0e87e258d8b94a156e984c70"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sha1collisiondetection/rust-sha1collisiondetection_0.3.2-1.debian.tar.xz",
+      "size": 4948,
+      "sha256": "0a148b3bba99111ba0032d8c7ff37eb1a9277d96cc01e300bb34e2cc723582da"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sha1collisiondetection/rust-sha1collisiondetection_0.3.2-1.dsc",
+      "size": 2584,
+      "sha256": "96b9eef3ac0e24234f3c9918101d2e5b5b725cee459d6d982a3aa7d487015634"
+    },
+    {
+      "path": "debian/pool/main/r/rust-sha1collisiondetection/rust-sha1collisiondetection_0.3.2.orig.tar.gz",
+      "size": 801440,
+      "sha256": "31c0b86a052106b16741199985c9ec2bf501f619f70c48fa479b44b093ad9a68"
+    },
+    {
+      "path": "debian/pool/main/r/rust-smallvec/rust-smallvec_1.13.2-1.debian.tar.xz",
+      "size": 4012,
+      "sha256": "e63475ae919a64a0937c60283c57c340afc262a921ee08a5fdb4811922a7d5e3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-smallvec/rust-smallvec_1.13.2-1.dsc",
+      "size": 2183,
+      "sha256": "31aee6988d6dc28f17b2956d0ad71e320857f3f2cbf4f00865d8b050da720dff"
+    },
+    {
+      "path": "debian/pool/main/r/rust-smallvec/rust-smallvec_1.13.2.orig.tar.gz",
+      "size": 35216,
+      "sha256": "3c5e1a9a646d36c3599cd173a41282daf47c44583ad367b8e6837255952e5c67"
+    },
+    {
+      "path": "debian/pool/main/r/rust-strsim-0.10/rust-strsim-0.10_0.10.0-4.debian.tar.xz",
+      "size": 3132,
+      "sha256": "b4618954cdee560f90529fafa7215a3f9ce8cb371ecfa8894507d204da61ac62"
+    },
+    {
+      "path": "debian/pool/main/r/rust-strsim-0.10/rust-strsim-0.10_0.10.0-4.dsc",
+      "size": 2266,
+      "sha256": "8fad57c67c078cb9e35633711521c2905760bc0d147703e48ee53fbcff8df5a0"
+    },
+    {
+      "path": "debian/pool/main/r/rust-strsim-0.10/rust-strsim-0.10_0.10.0.orig.tar.gz",
+      "size": 11355,
+      "sha256": "73473c0e59e6d5812c5dfe2a064a6444949f089e20eec9a2e5506596494e4623"
+    },
+    {
+      "path": "debian/pool/main/r/rust-subtle/rust-subtle_2.6.1-1.debian.tar.xz",
+      "size": 3348,
+      "sha256": "6dd54ce7fd46849ab90a238d078a61d5a4815ed1f7c702d771b42a05a4aa85e9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-subtle/rust-subtle_2.6.1-1.dsc",
+      "size": 2348,
+      "sha256": "efd8cbe5c09f1cc4122c8c7a2ff39ba5d8857ef63b2d9158b55e1154ee87714d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-subtle/rust-subtle_2.6.1.orig.tar.gz",
+      "size": 14562,
+      "sha256": "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292"
+    },
+    {
+      "path": "debian/pool/main/r/rust-terminal-size/rust-terminal-size_0.4.1-2.debian.tar.xz",
+      "size": 4628,
+      "sha256": "1f80ef16f34513ac12ca498b9b2e90a467a038645cf96ddb6528ca9efdb6e61b"
+    },
+    {
+      "path": "debian/pool/main/r/rust-terminal-size/rust-terminal-size_0.4.1-2.dsc",
+      "size": 2388,
+      "sha256": "df8f90d8f3ed1eacca51a6194a99771a1db54d927b722a9c96f9f4014e8e826e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-terminal-size/rust-terminal-size_0.4.1.orig.tar.gz",
+      "size": 10037,
+      "sha256": "5352447f921fda68cf61b4101566c0bdb5104eff6804d0678e5227580ab6a4e9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-thiserror-1/rust-thiserror-1_1.0.69-1.debian.tar.xz",
+      "size": 3140,
+      "sha256": "aca5d823d6f0a205849eac54e74bc23cbc5b9810d0cb5ccdbb1c8b7e6a839fb6"
+    },
+    {
+      "path": "debian/pool/main/r/rust-thiserror-1/rust-thiserror-1_1.0.69-1.dsc",
+      "size": 1985,
+      "sha256": "44914a7eec4ebd7017bdfccd5c7bdc70f9649c41dce1c6df936111ea30ba2bfa"
+    },
+    {
+      "path": "debian/pool/main/r/rust-thiserror-1/rust-thiserror-1_1.0.69.orig.tar.gz",
+      "size": 22198,
+      "sha256": "b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52"
+    },
+    {
+      "path": "debian/pool/main/r/rust-thiserror/rust-thiserror_2.0.11-1.debian.tar.xz",
+      "size": 3072,
+      "sha256": "8d9d8a7574de1b4bd2081552cd5badfbd840e0b904fee57cf62473352a5b4efb"
+    },
+    {
+      "path": "debian/pool/main/r/rust-thiserror/rust-thiserror_2.0.11-1.dsc",
+      "size": 2499,
+      "sha256": "93136745124b5bca68133f5cbf99fc13661c2fdc1fccb85ee2dc7ecef61bb65a"
+    },
+    {
+      "path": "debian/pool/main/r/rust-thiserror/rust-thiserror_2.0.11.orig.tar.gz",
+      "size": 28648,
+      "sha256": "d452f284b73e6d76dd36758a0c8684b1d5be31f92b89d07fd5822175732206fc"
+    },
+    {
+      "path": "debian/pool/main/r/rust-tinyvec-macros/rust-tinyvec-macros_0.1.0-1.debian.tar.xz",
+      "size": 2884,
+      "sha256": "b65ff96734b066508731ae64ccf12cff7ccc9756641d7d827b623472d0e77ad8"
+    },
+    {
+      "path": "debian/pool/main/r/rust-tinyvec-macros/rust-tinyvec-macros_0.1.0-1.dsc",
+      "size": 2210,
+      "sha256": "b05d835aaf76a4f3f8a6aabf71c00c51b7524ddaa1e9f2e6e4c515e81884c0d3"
+    },
+    {
+      "path": "debian/pool/main/r/rust-tinyvec-macros/rust-tinyvec-macros_0.1.0.orig.tar.gz",
+      "size": 1817,
+      "sha256": "cda74da7e1a664f795bb1f8a87ec406fb89a02522cf6e50620d016add6dbbf5c"
+    },
+    {
+      "path": "debian/pool/main/r/rust-tinyvec/rust-tinyvec_1.6.0-2.debian.tar.xz",
+      "size": 3976,
+      "sha256": "eb5e3ef79c7a7bd5d5ce86f1acfd6f28c88de9f94b9ab1da35e3553b4a3c8a30"
+    },
+    {
+      "path": "debian/pool/main/r/rust-tinyvec/rust-tinyvec_1.6.0-2.dsc",
+      "size": 2506,
+      "sha256": "4a636c770b3f47c212ae34975d4de0a15a1beabbb7d8d8c8f71da0106d7652fa"
+    },
+    {
+      "path": "debian/pool/main/r/rust-tinyvec/rust-tinyvec_1.6.0.orig.tar.gz",
+      "size": 45991,
+      "sha256": "87cc5ceb3875bb20c2890005a4e226a4651264a5c75edb2421b52861a0a0cb50"
+    },
+    {
+      "path": "debian/pool/main/r/rust-toml-0.5/rust-toml-0.5_0.5.11-4.debian.tar.xz",
+      "size": 3512,
+      "sha256": "1e722d8ac2c6ca7754f495217a26a976d1f163c412daeb35ef07d8984cde133d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-toml-0.5/rust-toml-0.5_0.5.11-4.dsc",
+      "size": 2349,
+      "sha256": "dc17bdb46d0173b59d8e8eba9940ee0557108d5bcae25daf0b659dc9157a9815"
+    },
+    {
+      "path": "debian/pool/main/r/rust-toml-0.5/rust-toml-0.5_0.5.11.orig.tar.gz",
+      "size": 54910,
+      "sha256": "f4f7f0dd8d50a853a531c426359045b1998f04219d88799810762cd4ad314234"
+    },
+    {
+      "path": "debian/pool/main/r/rust-typenum/rust-typenum_1.17.0-3.debian.tar.xz",
+      "size": 4560,
+      "sha256": "cc9a536f27325e5a3989ad7af509d495d1e737b8cb680d39b9fbc42f13f0e185"
+    },
+    {
+      "path": "debian/pool/main/r/rust-typenum/rust-typenum_1.17.0-3.dsc",
+      "size": 2314,
+      "sha256": "7abe75ba67e55e987ea58e2e65024176f5bc16cbb4f1e0ff1507c1021bac07b2"
+    },
+    {
+      "path": "debian/pool/main/r/rust-typenum/rust-typenum_1.17.0.orig.tar.gz",
+      "size": 42849,
+      "sha256": "42ff0bf0c66b8238c6f3b578df37d0b7848e55df8577b3f74f92a69acceeb825"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-bidi/rust-unicode-bidi_0.3.17-1.debian.tar.xz",
+      "size": 3568,
+      "sha256": "a7f688bb9eb70eef08afe64142fec7aacb8a6b0bda852debb5255b95693e26f1"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-bidi/rust-unicode-bidi_0.3.17-1.dsc",
+      "size": 2346,
+      "sha256": "1d8db1deafc8185d69389b943985eb34c7e5d251ecf0878ff6bb119e2abbc631"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-bidi/rust-unicode-bidi_0.3.17.orig.tar.gz",
+      "size": 58120,
+      "sha256": "5ab17db44d7388991a428b2ee655ce0c212e862eff1768a455c58f9aad6e7893"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-joining-type/rust-unicode-joining-type_1.0.0-1.debian.tar.xz",
+      "size": 1936,
+      "sha256": "57e87b39ab011debcf2cc4f44bc04abd606ecef74f29839d51090062549f980e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-joining-type/rust-unicode-joining-type_1.0.0-1.dsc",
+      "size": 2364,
+      "sha256": "49a7477979aeaf9ae6e6616e96efb388814e1b1b49a46adab21a35920597ba8a"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-joining-type/rust-unicode-joining-type_1.0.0.orig.tar.gz",
+      "size": 18167,
+      "sha256": "d8d00a78170970967fdb83f9d49b92f959ab2bb829186b113e4f4604ad98e180"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-normalization/rust-unicode-normalization_0.1.24-1.debian.tar.xz",
+      "size": 3728,
+      "sha256": "f40802d74715eb7e2d93d018187d386b5cd04b60fa8e40b55f99253d62333d5c"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-normalization/rust-unicode-normalization_0.1.24-1.dsc",
+      "size": 1893,
+      "sha256": "a609654c7be16c4203500e7a3d3e4bc8deb2a79007d928b50f4b301eb7ea79a9"
+    },
+    {
+      "path": "debian/pool/main/r/rust-unicode-normalization/rust-unicode-normalization_0.1.24.orig.tar.gz",
+      "size": 126536,
+      "sha256": "5033c97c4262335cded6d6fc3e5c18ab755e1a3dc96376350f3d8e9f009ad956"
+    },
+    {
+      "path": "debian/pool/main/r/rust-utf8-iter/rust-utf8-iter_1.0.4-1.debian.tar.xz",
+      "size": 2920,
+      "sha256": "4c436c892ea4a13d0386fcfa2600b93ba2950118c773507e0f63f146a225d86d"
+    },
+    {
+      "path": "debian/pool/main/r/rust-utf8-iter/rust-utf8-iter_1.0.4-1.dsc",
+      "size": 2212,
+      "sha256": "df5bc076eb6e02863f91e8edad54eae8e23884ad0ae96fcaa40501aab8cdc050"
+    },
+    {
+      "path": "debian/pool/main/r/rust-utf8-iter/rust-utf8-iter_1.0.4.orig.tar.gz",
+      "size": 10437,
+      "sha256": "b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be"
+    },
+    {
+      "path": "debian/pool/main/r/rust-utf8parse/rust-utf8parse_0.2.1-1.debian.tar.xz",
+      "size": 2752,
+      "sha256": "08e7fc92ad8d7c8517c1102201c005e23875f1f9d5729f0eb6aa5645b78c2a4e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-utf8parse/rust-utf8parse_0.2.1-1.dsc",
+      "size": 2110,
+      "sha256": "f73564c9054fec31a2a487f166c8806f508451bd005b2f15bd21032a401b4ddb"
+    },
+    {
+      "path": "debian/pool/main/r/rust-utf8parse/rust-utf8parse_0.2.1.orig.tar.gz",
+      "size": 13435,
+      "sha256": "711b9620af191e0cdc7468a8d14e709c3dcdb115b36f838e601583af800a370a"
+    },
+    {
+      "path": "debian/pool/main/r/rust-xxhash-rust/rust-xxhash-rust_0.8.15-1.debian.tar.xz",
+      "size": 55832,
+      "sha256": "d45170003eea56725ff54165ef6462aef47c7501faf062a1ea6ffa8903bf5a5e"
+    },
+    {
+      "path": "debian/pool/main/r/rust-xxhash-rust/rust-xxhash-rust_0.8.15-1.dsc",
+      "size": 2304,
+      "sha256": "60d6d9cab099291556d89468b9e1f080a2ded90d052ee5a89952426be0f53d2f"
+    },
+    {
+      "path": "debian/pool/main/r/rust-xxhash-rust/rust-xxhash-rust_0.8.15.orig.tar.gz",
+      "size": 21515,
+      "sha256": "fdd20c5420375476fbd4394763288da7eb0cc0b8c11deed431a91562af7335d3"
+    },
+    {
+      "path": "debian/pool/main/r/rustc/rustc_1.85.0+dfsg3-1.debian.tar.xz",
+      "size": 146724,
+      "sha256": "aa398a4a046d266eb2fd22df96b43c01ce190e1e09175929e44881faedd73aa4"
+    },
+    {
+      "path": "debian/pool/main/r/rustc/rustc_1.85.0+dfsg3-1.dsc",
+      "size": 4366,
+      "sha256": "d8221d3e2f3526b5911cb763a9afb2f2b3e6fc598b8279ca164c7db52022e56a"
+    },
+    {
+      "path": "debian/pool/main/r/rustc/rustc_1.85.0+dfsg3.orig-extra.tar.xz",
+      "size": 230724,
+      "sha256": "664df803dead620ebe459dc37fae7a5bc4aabe09d9bae0dd81762ea18225a36d"
+    },
+    {
+      "path": "debian/pool/main/r/rustc/rustc_1.85.0+dfsg3.orig.tar.xz",
+      "size": 83014324,
+      "sha256": "8cfaf52ab168a12c3082b5956bcc16c8969d8791b2fe54ed5192672b25518af2"
+    },
+    {
+      "path": "debian/pool/main/s/sed/sed_4.9-2+deb13u1.debian.tar.xz",
+      "size": 63644,
+      "sha256": "9c9aacda91e02802f33fb6a1a6e86f80be1bc67b92a4dae009e78f77e26e130a"
+    },
+    {
+      "path": "debian/pool/main/s/sed/sed_4.9-2+deb13u1.dsc",
+      "size": 2047,
+      "sha256": "9fcc5dffe5e712b4631757c057228ae57919aec1cca1c91a80e76719167f443b"
+    },
+    {
+      "path": "debian/pool/main/s/sed/sed_4.9-2+deb13u1_amd64.deb",
+      "size": 330696,
+      "sha256": "7071270ed4f6adda55bc4f926347fb847bacaffbdee3dff917bc6006ed7e3775"
+    },
+    {
+      "path": "debian/pool/main/s/sed/sed_4.9.orig.tar.xz",
+      "size": 1397092,
+      "sha256": "6e226b732e1cd739464ad6862bd1a1aba42d7982922da7a53519631d24975181"
+    },
+    {
+      "path": "debian/pool/main/s/sqlite3/libsqlite3-0_3.46.1-7+deb13u2_amd64.deb",
+      "size": 914584,
+      "sha256": "0a459adaffd901109f7811ab65f58e7a957b4907d05539cf3d1184efdcde0468"
+    },
+    {
+      "path": "debian/pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.debian.tar.xz",
+      "size": 37084,
+      "sha256": "59d33bc436258603702bb051d645743ab03612b82f79e7c7d638c65127c21261"
+    },
+    {
+      "path": "debian/pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.dsc",
+      "size": 2673,
+      "sha256": "46e1eec171e11108fc436e45309b635b601029726b6ffd3bf435bb474e511638"
+    },
+    {
+      "path": "debian/pool/main/s/sqlite3/sqlite3_3.46.1.orig-www.tar.xz",
+      "size": 5861820,
+      "sha256": "648df41a8e532882b1905df45919aae4bafaf74c455f66bc86f1f52f45c8b8f0"
+    },
+    {
+      "path": "debian/pool/main/s/sqlite3/sqlite3_3.46.1.orig.tar.xz",
+      "size": 8456776,
+      "sha256": "d0cdd2ece271b29e7ce18095745d892517ee26d0f270065b3a25c2e9eb11639c"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/libpam-systemd_257.13-1~deb13u1_amd64.deb",
+      "size": 297256,
+      "sha256": "fcf4ee7d09e14ac9e52d8a9adb8f609ba06cc6a3ecbccc205e2c9a1ba1c39d16"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/libsystemd-shared_257.13-1~deb13u1_amd64.deb",
+      "size": 2154616,
+      "sha256": "2d349824e57f88507e2a33360610d8afc143a4ad5e80ee4bf8f37b826d6f37f9"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/libsystemd0_257.13-1~deb13u1_amd64.deb",
+      "size": 454648,
+      "sha256": "ab0d4127b5e46e6f8c015a1db15a62ba9ae274cdefa150083adf90ada0600ea1"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/libudev1_257.13-1~deb13u1_amd64.deb",
+      "size": 152300,
+      "sha256": "5d41c284f5a93b05bc7d648b61a02dd2bb9ff05b2261ad1a8b7d96044a0cfa88"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/systemd-sysv_257.13-1~deb13u1_amd64.deb",
+      "size": 64876,
+      "sha256": "3bed48042b6e40f8a3c439e79b4a4ed6a12102eb3ab66123dc43aa18f0416729"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/systemd_257.13-1~deb13u1.debian.tar.xz",
+      "size": 183128,
+      "sha256": "9c6e435d613b996efcdb3b7dd9a4cebaa745333a3f64dc722f3fad646f1fdc1a"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/systemd_257.13-1~deb13u1.dsc",
+      "size": 8696,
+      "sha256": "1b3405d671a82d1e20c9d99f52d4336aafe8543b28d04e91b7f1f586d3a667c7"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/systemd_257.13-1~deb13u1_amd64.deb",
+      "size": 3093632,
+      "sha256": "ee81302a1d5b7434762b6e784a572854d4b6cf6235e33e2d104ad4e1cae71ab4"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/systemd_257.13.orig.tar.gz",
+      "size": 16543653,
+      "sha256": "1eb7d5f9ff8a426ff880a3cded9ce819613ba8003ac5ddde9eca162f14ddabe7"
+    },
+    {
+      "path": "debian/pool/main/s/systemd/udev_257.13-1~deb13u1_amd64.deb",
+      "size": 1418624,
+      "sha256": "a9d751b4d73a489120ef68a21caedf0b58fba80598fb22a17f85060f308bfe7e"
+    },
+    {
+      "path": "debian/pool/main/s/sysvinit/sysvinit-utils_3.14-4_amd64.deb",
+      "size": 34060,
+      "sha256": "c7e957360dff89675b491e501b00047cf750695178cabab167c92fc260d358ec"
+    },
+    {
+      "path": "debian/pool/main/s/sysvinit/sysvinit_3.14-4.debian.tar.xz",
+      "size": 122156,
+      "sha256": "2ba0aa763232112696bce50ee5acc707a515fcbd5b2c194193bfa7a0a525bff6"
+    },
+    {
+      "path": "debian/pool/main/s/sysvinit/sysvinit_3.14-4.dsc",
+      "size": 2375,
+      "sha256": "1cfe65682218077e6f76011f0c5caacc9f2ab214d55893307d4a54c93312ac92"
+    },
+    {
+      "path": "debian/pool/main/s/sysvinit/sysvinit_3.14.orig.tar.gz",
+      "size": 516357,
+      "sha256": "4e90a148707cf64113fc97343c053f9c0c9589551936b053999dcc69731f295f"
+    },
+    {
+      "path": "debian/pool/main/t/tar/tar_1.35+dfsg-3.1.debian.tar.xz",
+      "size": 21540,
+      "sha256": "0d0278034b82ed84dce04a461879b6e1871e4cb416a0ff04d3d35ff05fc30a53"
+    },
+    {
+      "path": "debian/pool/main/t/tar/tar_1.35+dfsg-3.1.dsc",
+      "size": 2017,
+      "sha256": "5bb58d4966d94c99a9f1b182676089ecc05058d62fdb927f5c07539d9cda4077"
+    },
+    {
+      "path": "debian/pool/main/t/tar/tar_1.35+dfsg-3.1_amd64.deb",
+      "size": 814968,
+      "sha256": "214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de"
+    },
+    {
+      "path": "debian/pool/main/t/tar/tar_1.35+dfsg.orig.tar.xz",
+      "size": 2111608,
+      "sha256": "9ae57e981c1e73c0eebc2b26c9b0c4497fe310ef1d516ea430efb5470b71f7a8"
+    },
+    {
+      "path": "debian/pool/main/t/tzdata/tzdata_2026f-0+deb13u1.debian.tar.xz",
+      "size": 128876,
+      "sha256": "1e591c778ef71dc461cdc3d16841edb48872c536cd04a27bf2ad86187126388c"
+    },
+    {
+      "path": "debian/pool/main/t/tzdata/tzdata_2026f-0+deb13u1.dsc",
+      "size": 2466,
+      "sha256": "5b054ca653d94f5c26e8485f002915cff2e542bd5be473b224708ae301c2f9df"
+    },
+    {
+      "path": "debian/pool/main/t/tzdata/tzdata_2026f-0+deb13u1_all.deb",
+      "size": 267528,
+      "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11"
+    },
+    {
+      "path": "debian/pool/main/t/tzdata/tzdata_2026f.orig.tar.gz",
+      "size": 483310,
+      "sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d"
+    },
+    {
+      "path": "debian/pool/main/t/tzdata/tzdata_2026f.orig.tar.gz.asc",
+      "size": 833,
+      "sha256": "21d673c017910cf47e392e2e8e23a855ed22456da16a9a26ae714bd1e723255d"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/bsdutils_2.41.5-0+deb13u1_amd64.deb",
+      "size": 110208,
+      "sha256": "d935a5102752a1108bdf1e815c89a84ac88d1949bf049a784178f946a09b14da"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/libblkid1_2.41.5-0+deb13u1_amd64.deb",
+      "size": 171612,
+      "sha256": "81535f3c2c0efc732965907c8749103a0a26377c761622c9ce39b4c92dcde52f"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/liblastlog2-2_2.41.5-0+deb13u1_amd64.deb",
+      "size": 28772,
+      "sha256": "abb76aecbf51479e6e193873dfddaa1b88667dc0b1db82a11286a67550ba1557"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/libmount1_2.41.5-0+deb13u1_amd64.deb",
+      "size": 210408,
+      "sha256": "6d00f45f2e80e078e906e3eedecd3ba6913e39fef49bff361ee583f17f00ec05"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/libsmartcols1_2.41.5-0+deb13u1_amd64.deb",
+      "size": 143216,
+      "sha256": "d96bac9c8805685f2734885098a214b82950da6ebb182c27a6b7a124a0323392"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_amd64.deb",
+      "size": 37848,
+      "sha256": "c1bf4c4c3ff48c57fabf93307dfb56996b60cfa33927afc4158b5db36fb2721e"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/login_4.16.0-2+really2.41.5-0+deb13u1_amd64.deb",
+      "size": 114952,
+      "sha256": "8fc5869532a73d577c4abb5ed917e048bbd72148702ea1dcadd3817064f3e887"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/mount_2.41.5-0+deb13u1_amd64.deb",
+      "size": 163208,
+      "sha256": "eb70a615114ac40123768beb20e302554d5cb7edb33290be7e418ebe1075c878"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.debian.tar.xz",
+      "size": 107604,
+      "sha256": "5b327ccd22f0f4ed28a389870aa51d04ecedb8693e52a1d122850f2b3188cbf6"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.dsc",
+      "size": 4988,
+      "sha256": "43e9b2cbebd10fdc598c4ad10217c8202c28de53af6eafc892c8e9b5cbf3a3a5"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1_amd64.deb",
+      "size": 1242392,
+      "sha256": "7d5b1176cc3d8cc6b290b3ec17af458f362d9200845f30da22057a8198744430"
+    },
+    {
+      "path": "debian/pool/main/u/util-linux/util-linux_2.41.5.orig.tar.xz",
+      "size": 9474992,
+      "sha256": "f586e35d320ff537aab3ffeca37e9ecd482ccbe013590db4429a414d8aa6a728"
+    },
+    {
+      "path": "debian/pool/main/x/xxhash/libxxhash0_0.8.3-2_amd64.deb",
+      "size": 27096,
+      "sha256": "81da7064d56fc044f5db4bb3c1e80ff50a4986dcbbf80d958eeca565b44c157f"
+    },
+    {
+      "path": "debian/pool/main/x/xxhash/xxhash_0.8.3-2.debian.tar.xz",
+      "size": 5144,
+      "sha256": "13824bfb2b2367225dfe3090d0ae050614f1c470a47db7232a2e9d4b2b14ad31"
+    },
+    {
+      "path": "debian/pool/main/x/xxhash/xxhash_0.8.3-2.dsc",
+      "size": 1969,
+      "sha256": "9d1f7aaace7871fbdb8775d756c6eaca84e6ad5d8e9c6ac465b7e0adc06ff90c"
+    },
+    {
+      "path": "debian/pool/main/x/xxhash/xxhash_0.8.3.orig.tar.gz",
+      "size": 1147630,
+      "sha256": "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80"
+    },
+    {
+      "path": "debian/pool/main/x/xz-utils/liblzma5_5.8.1-1+deb13u2_amd64.deb",
+      "size": 309696,
+      "sha256": "b38acab30f295bf1066a6632e31cbd0a1980f2924b38040cda131d5dea5384ec"
+    },
+    {
+      "path": "debian/pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.debian.tar.xz",
+      "size": 28044,
+      "sha256": "7dfcff43a8035561c4860a4893f7cf9de5e977e79a90aee4d101053e21912cb0"
+    },
+    {
+      "path": "debian/pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.dsc",
+      "size": 2562,
+      "sha256": "f02574465dcb7da3d5b7bdfc20ea350248c3371b0df36bb005152af80d61cdfc"
+    },
+    {
+      "path": "debian/pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2_amd64.deb",
+      "size": 659760,
+      "sha256": "66b060ef2f09722c947ba019da5e9a63f6bac9d7bf90b32339a72c0390acc53f"
+    },
+    {
+      "path": "debian/pool/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz",
+      "size": 1461872,
+      "sha256": "0b54f79df85912504de0b14aec7971e3f964491af1812d83447005807513cd9e"
+    },
+    {
+      "path": "debian/pool/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz.asc",
+      "size": 833,
+      "sha256": "4138f4ceca1aa7fd2085fb15a23f6d495d27bca6d3c49c429a8520ea622c27ae"
+    },
+    {
+      "path": "debian/pool/main/z/zlib/zlib1g_1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb",
+      "size": 88720,
+      "sha256": "8c27c342230503b73dfde629642c3b352e87b554e06d60cf58772f236a305ceb"
+    },
+    {
+      "path": "debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.debian.tar.xz",
+      "size": 17836,
+      "sha256": "4e99de80447700cf16ecf8ed3e77fabb39f085a5fffc66713466ccf07397cc04"
+    },
+    {
+      "path": "debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc",
+      "size": 3271,
+      "sha256": "7954224611bd043d62c094abf81cefcf9d97276479fc495767fcbc92cc6552f2"
+    },
+    {
+      "path": "debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1.orig.tar.gz",
+      "size": 1325737,
+      "sha256": "60dd315c07f616887caa029408308a018ace66e3d142726a97db164b3b8f69fb"
+    }
+  ]
+}

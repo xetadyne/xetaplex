@@ -1,0 +1,82 @@
+# SPDX-License-Identifier: MIT
+name: Rebuild from the kernel source set
+
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: Reviewed guest image workflow run on main
+        required: true
+        type: string
+      digest:
+        description: Independently verified SHA-256 of sources-kernel.tar.zst
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  rebuild:
+    if: github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - cpu: amd64
+            runner: ubuntu-24.04
+            emulator: qemu-system-x86
+          - cpu: arm64
+            runner: ubuntu-24.04-arm
+            emulator: qemu-system-arm
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 100
+    env:
+      CPU: ${{ matrix.cpu }}
+      EMULATOR: ${{ matrix.emulator }}
+      LC_ALL: C
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Retrieve the reviewed source set
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.run }}
+          DIGEST: ${{ inputs.digest }}
+        shell: bash
+        run: |
+          [[ $RUN =~ ^[1-9][0-9]*$ && $DIGEST =~ ^[0-9a-f]{64}$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN" |
+            jq -e '.path == ".github/workflows/images.yml" and
+              .event == "workflow_dispatch" and .head_branch == "main" and
+              .conclusion == "success"'
+          mkdir "$RUNNER_TEMP/sets"
+          gh run download "$RUN" --name source-sets --dir "$RUNNER_TEMP/sets"
+          cd "$RUNNER_TEMP/sets"
+          echo "$DIGEST  sources-kernel.tar.zst" | sha256sum --check
+      - name: Install the native build and test tools
+        run: |
+          test "$(dpkg --print-architecture)" = "$CPU"
+          ubuntu=/etc/apt/sources.list.d/ubuntu.sources
+          test -s "$ubuntu"
+          sources=(-o "Dir::Etc::sourcelist=$ubuntu" -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${sources[@]}" update
+          sudo apt-get "${sources[@]}" install --no-install-recommends -y \
+            build-essential bc bison flex libelf-dev libssl-dev dwarves cpio \
+            zstd xz-utils gpgv iproute2 gcc-13-plugin-dev busybox-static "$EMULATOR"
+          rustup toolchain install 1.100.1 --profile minimal \
+            --target "$(uname -m)-unknown-linux-musl" --no-self-update
+          gcc --version
+          pahole --version
+      - name: Rebuild and boot without network access
+        run: |
+          mkdir "$RUNNER_TEMP/recipient"
+          script="$PWD/kernel/rebuild.sh"
+          cd "$RUNNER_TEMP/recipient"
+          # The guest transport tests connect to a loopback listener.
+          sudo -n unshare --net -- sh -c 'ip link set lo up && exec "$@"' sh \
+            sudo -n -u "$(id -un)" \
+            env PATH="$HOME/.cargo/bin:/usr/bin:/bin" \
+            bash "$script" "$CPU" ../sets/sources-kernel.tar.zst

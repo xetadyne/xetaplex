@@ -1,0 +1,28 @@
+#!/bin/sh
+# SPDX-License-Identifier: MIT
+# Git starts this hook at the worktree root. Keep the original on failure.
+set -eu
+# Git accepts two names for the same setting. The last value wins.
+prefix='#'
+if settings=$(git config --get-regexp '^core\.comment(char|string)$'); then
+    setting=$(printf '%s\n' "$settings" | tail -n 1)
+    prefix=${setting#* }
+elif [ "$?" -ne 1 ]; then
+    echo 'Could not read the Git comment prefix.' >&2
+    exit 1
+fi
+
+# Git chooses the automatic prefix per message and does not pass it on.
+case "$prefix" in
+    [Aa][Uu][Tt][Oo])
+        echo 'Automatic Git comment prefix in use. Skipping reflow.' >&2
+        exit 0
+        ;;
+esac
+
+tmp=$(mktemp "$1.reflow.XXXXXXXX")
+trap 'rm -f "$tmp"' EXIT
+trap 'exit 1' HUP INT TERM
+go run ./tools/format_commit_message/format_commit_message.go \
+    --comment-prefix="$prefix" < "$1" > "$tmp"
+mv "$tmp" "$1"

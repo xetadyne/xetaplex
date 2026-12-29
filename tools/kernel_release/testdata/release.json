@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "repository": "xetadyne/xetaplex",
+  "tag": "kernel-7.3.11-xetaplex.1",
+  "sourceCommit": "0123456789abcdef0123456789abcdef01234567",
+  "kernelVersion": "7.3.11",
+  "revision": 1,
+  "createdAt": "2026-12-28T12:00:00Z",
+  "guestAbi": 1,
+  "images": [
+    {
+      "kind": "utility",
+      "cpu": "amd64",
+      "name": "xetaplex-utility-amd64.img.zst",
+      "size": 21000000,
+      "sha256": "a00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 25165824,
+      "rawSha256": "b00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "alpine",
+      "distroVersion": "3.24.1",
+      "kernel": {
+        "offset": 1048576,
+        "size": 13000000,
+        "sha256": "d00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 14680064,
+        "size": 9000000,
+        "sha256": "c00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "sourceSets": [
+        "kernel",
+        "alpine"
+      ]
+    },
+    {
+      "kind": "utility",
+      "cpu": "arm64",
+      "name": "xetaplex-utility-arm64.img.zst",
+      "size": 22000000,
+      "sha256": "a10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 52428800,
+      "rawSha256": "b10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "alpine",
+      "distroVersion": "3.24.1",
+      "kernel": {
+        "offset": 1048576,
+        "size": 40000000,
+        "sha256": "d10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 41943040,
+        "size": 9000000,
+        "sha256": "c10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "sourceSets": [
+        "kernel",
+        "alpine"
+      ]
+    },
+    {
+      "kind": "container",
+      "cpu": "amd64",
+      "name": "xetaplex-container-amd64.img.zst",
+      "size": 120000000,
+      "sha256": "a20123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 562036736,
+      "rawSha256": "b20123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "alpine",
+      "distroVersion": "3.24.1",
+      "runtimeVersion": "2.3.4",
+      "kernel": {
+        "offset": 1048576,
+        "size": 13000000,
+        "sha256": "d00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 14680064,
+        "size": 9000000,
+        "sha256": "c20123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "rootPartition": 3,
+      "sourceSets": [
+        "kernel",
+        "alpine"
+      ]
+    },
+    {
+      "kind": "container",
+      "cpu": "arm64",
+      "name": "xetaplex-container-arm64.img.zst",
+      "size": 121000000,
+      "sha256": "a30123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 589299712,
+      "rawSha256": "b30123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "alpine",
+      "distroVersion": "3.24.1",
+      "runtimeVersion": "2.3.4",
+      "kernel": {
+        "offset": 1048576,
+        "size": 40000000,
+        "sha256": "d10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 41943040,
+        "size": 9000000,
+        "sha256": "c30123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "rootPartition": 3,
+      "sourceSets": [
+        "kernel",
+        "alpine"
+      ]
+    },
+    {
+      "kind": "kubernetes",
+      "cpu": "amd64",
+      "name": "xetaplex-kubernetes-amd64.img.zst",
+      "size": 320000000,
+      "sha256": "a40123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 562036736,
+      "rawSha256": "b40123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "alpine",
+      "distroVersion": "3.24.1",
+      "runtimeVersion": "v1.35.11+k3s1",
+      "kernel": {
+        "offset": 1048576,
+        "size": 13000000,
+        "sha256": "d00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 14680064,
+        "size": 9000000,
+        "sha256": "c40123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "rootPartition": 3,
+      "sourceSets": [
+        "kernel",
+        "alpine",
+        "kubernetes"
+      ]
+    },
+    {
+      "kind": "kubernetes",
+      "cpu": "arm64",
+      "name": "xetaplex-kubernetes-arm64.img.zst",
+      "size": 321000000,
+      "sha256": "a50123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 589299712,
+      "rawSha256": "b50123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "alpine",
+      "distroVersion": "3.24.1",
+      "runtimeVersion": "v1.35.11+k3s1",
+      "kernel": {
+        "offset": 1048576,
+        "size": 40000000,
+        "sha256": "d10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 41943040,
+        "size": 9000000,
+        "sha256": "c50123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "rootPartition": 3,
+      "sourceSets": [
+        "kernel",
+        "alpine",
+        "kubernetes"
+      ]
+    },
+    {
+      "kind": "debian",
+      "cpu": "amd64",
+      "name": "xetaplex-debian-amd64.img.zst",
+      "size": 150000000,
+      "sha256": "a60123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 562036736,
+      "rawSha256": "b60123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "debian",
+      "distroVersion": "13.3",
+      "kernel": {
+        "offset": 1048576,
+        "size": 13000000,
+        "sha256": "d00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 14680064,
+        "size": 9000000,
+        "sha256": "c60123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "rootPartition": 3,
+      "sourceSets": [
+        "kernel",
+        "alpine",
+        "debian"
+      ]
+    },
+    {
+      "kind": "debian",
+      "cpu": "arm64",
+      "name": "xetaplex-debian-arm64.img.zst",
+      "size": 151000000,
+      "sha256": "a70123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "rawSize": 589299712,
+      "rawSha256": "b70123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "kernelRelease": "7.3.11-xetaplex.1",
+      "distro": "debian",
+      "distroVersion": "13.3",
+      "kernel": {
+        "offset": 1048576,
+        "size": 40000000,
+        "sha256": "d10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "initramfs": {
+        "offset": 41943040,
+        "size": 9000000,
+        "sha256": "c70123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+      },
+      "rootPartition": 3,
+      "sourceSets": [
+        "kernel",
+        "alpine",
+        "debian"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kernel",
+      "size": 160000000,
+      "sha256": "e00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "parts": [
+        {
+          "name": "sources-kernel.tar.zst",
+          "size": 160000000,
+          "sha256": "e00123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+        }
+      ]
+    },
+    {
+      "id": "alpine",
+      "size": 400000000,
+      "sha256": "e10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "parts": [
+        {
+          "name": "sources-alpine.tar.zst",
+          "size": 400000000,
+          "sha256": "e10123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+        }
+      ]
+    },
+    {
+      "id": "debian",
+      "size": 700000000,
+      "sha256": "e20123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "parts": [
+        {
+          "name": "sources-debian.tar.zst",
+          "size": 700000000,
+          "sha256": "e20123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "size": 2597152000,
+      "sha256": "e30123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd",
+      "parts": [
+        {
+          "name": "sources-kubernetes.tar.zst.part001",
+          "size": 2097152000,
+          "sha256": "e40123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+        },
+        {
+          "name": "sources-kubernetes.tar.zst.part002",
+          "size": 500000000,
+          "sha256": "e50123456789abcdef0123456789abcdef0123456789abcdef0123456789abcd"
+        }
+      ]
+    }
+  ],
+  "withdrawnTags": [
+    "kernel-7.3.10-xetaplex.1",
+    "kernel-7.3.10-xetaplex.2"
+  ]
+}

@@ -1,0 +1,3472 @@
+{
+  "files": {
+    "debian/base-files_12.4+deb12u15/base-files_12.4+deb12u15.dsc": {
+      "sha1": "a2dfca2be471e1e28f49da7b6ce756e9e32c888c",
+      "sha256": "e531274d0c3916dacfe55bbd27148d775b004e1836bc2fbb01549f142d524e8c",
+      "sha512": "0179f1faca9fa4eea9231e1969c8db5b9fb2793f36ed7a82b0697f51a3ddf287834e5bb000fcb89bc2d4fa6ba89c18605924794998be044bdfe5a8bceb3c798d",
+      "size": 1137
+    },
+    "debian/base-files_12.4+deb12u15/base-files_12.4+deb12u15.tar.xz": {
+      "sha1": "487829abce4c6694e40b97bfbabe57d8ebed2aeb",
+      "sha256": "9fb369194365fe9da74621da247ea70884fc3d1d9c063db310764ef0e43c02c5",
+      "sha512": "604d880a9abadec288a05eee16b95ed8fa6efd0e8770ca1174bf47b2b61f0d1890853e153aa800330ef2f7720afbbf75cb2a68f8ebd8840a5662b7c8305cac9c",
+      "size": 66280
+    },
+    "debian/base-files_13.8+deb13u7/base-files_13.8+deb13u7.dsc": {
+      "sha1": "09c6e9bef6e1c0234e4cd91d2a7ac5d52f6dc8b3",
+      "sha256": "6240b5a02fc32bd6d925bb7776e00c467e80d930f8cf3c4a20c299ce692dc7e4",
+      "sha512": "3fa00f1af27fd1320aa00c4e037381b652ab9d999a75246e43287bafc96c802d0b354c7f92efd4067c8524587c13d54ae7a82e043c33e29f60023360515c8f26",
+      "size": 1247
+    },
+    "debian/base-files_13.8+deb13u7/base-files_13.8+deb13u7.tar.xz": {
+      "sha1": "967e7c01534a5ffee64590239c8c22371619c1aa",
+      "sha256": "be32803b9408ac9aa46b96f68c83ee45e88d04d89854a87999986efc4cb34c69",
+      "sha512": "86fe603ce016b67097e3dc86943cadd595b4dcb2ec4cf14f1941d2da04defa6b6623b5a708db97d9dce96b62c364395f7541e43b903f5d2405865ea2128ffff5",
+      "size": 83444
+    },
+    "debian/ca-certificates_20250419+deb13u1/ca-certificates_20250419+deb13u1.dsc": {
+      "sha1": "44effdeab045b9b4749c3e21df2308a2ef7587ee",
+      "sha256": "347487e99c0b9f09150c8d78ad03e3552545c3904d5e0d7f731ef2ef79d484d4",
+      "sha512": "5164412d7045000850c56da19c80fe23e51ce132d46943160324efa18a9aca8be5a8d0df3f68dbb81b28eab258bda9b3ee934e0bf456f4e5ff9514ab9b77be5a",
+      "size": 1924
+    },
+    "debian/ca-certificates_20250419+deb13u1/ca-certificates_20250419+deb13u1.tar.xz": {
+      "sha1": "9cb42f4ec253537eabfaafcd81dfdb7264810b0f",
+      "sha256": "1b2e3d0b90cfc62ac8033d64e18ea4649fbb2a01c937c9ac9d36e762da6b9446",
+      "sha512": "63ea65a36f2732e93b2375fc3b6ecdeb6dbddc49b490f3fb791aa5f7ef918a5a78a4e63f68c3bdc82ab37e8e9a6b9ff4a41eb5f9e5717f66bccee843e44431bb",
+      "size": 277284
+    },
+    "debian/ca-certificates_20250419~deb12u1/ca-certificates_20250419~deb12u1.dsc": {
+      "sha1": "6c83f0c83f6589e5137f5000e2108c9a0f7912b3",
+      "sha256": "72339e810ef8237a4c346540b52baf49607172cc849c2680328a608ce0f6a34b",
+      "sha512": "b6862790451d85f23cc6038f0311db2891d388e2b8162f015c31b1c61bf56e131d480c195a5949a825f6c9e4a42eb7812a277493bcdd1346930f234c0d13898b",
+      "size": 1769
+    },
+    "debian/ca-certificates_20250419~deb12u1/ca-certificates_20250419~deb12u1.tar.xz": {
+      "sha1": "ab7ed787f56c6ca86d0022213279936ddd2af735",
+      "sha256": "b2a431cbab9a0ece921cffacbe238dc27a3e382ad4a1806dc8968c5eff30471d",
+      "sha512": "91c4f4b8217da40f2d1404463c4f2fe3cb50a0be71fde52fb2bf93143e000d2612c52ac8fe89ff273d25c3742724911ad36b7fcb37f30651483ab069ce624848",
+      "size": 277244
+    },
+    "debian/media-types_10.0.0/media-types_10.0.0.dsc": {
+      "sha1": "f55601ca3571e0bfdba994f69a5c651ce0818e2c",
+      "sha256": "d2e34e90508ac2c21c3cc6c01e2cf186093a8d2edcdc279e7d280a0a4ffe132d",
+      "sha512": "c7de78d6604f2ea1cd1abeed0f7396f9972af4ea9332fb5f281c1c4b5f4af9df9f6f67a6ab36679095e7f64451e2d36fe82f45690babce13fc61066d55e541ca",
+      "size": 1624
+    },
+    "debian/media-types_10.0.0/media-types_10.0.0.tar.xz": {
+      "sha1": "54b22ef1ab7117a7881b2e4cbdda0de27a3d2c0b",
+      "sha256": "fe0f5adcb153e642c5e3295b811cddf6ba12bf3df5e7c6c012f3b98dfae1d245",
+      "sha512": "c8c74ea620b71c6608d2d56f1cd9bc07baa7a2646d81ce4032572613d6e44119747adedc15243dfe2444b1b0fc0caa1b03499252a9c36c2514def4783e3de8d5",
+      "size": 57912
+    },
+    "debian/media-types_13.0.0/media-types_13.0.0.dsc": {
+      "sha1": "fc114491f55ef1f7dbfc35f82d6369a105bb9e4a",
+      "sha256": "a664c287e8d358da16bae998374c546cf0eaf3e0416f7059a56818eefe018546",
+      "sha512": "09ef23639d7e42320e574b424e4327410cc1a163b4a69e6593471f1b6081934e64d358ef429158a2c7eaea41e59f652c4e8b7097087366043ee728d427920deb",
+      "size": 1647
+    },
+    "debian/media-types_13.0.0/media-types_13.0.0.tar.xz": {
+      "sha1": "2439f40ce263e8e1259911dd02bbca0787d4f83e",
+      "sha256": "bcd40584a3e092fd33e45f324e10652a400fea3b0e206d286d1c2d6414d763e7",
+      "sha512": "93231661b4bafa3ec3150ef4e440cfa20fdd7c1764b497efcbcb63079cb8501ebaed13075cbe7773996d66cda76c0ca59f2eae615663615b0444bb38670f78b9",
+      "size": 62960
+    },
+    "debian/netbase_6.4/netbase_6.4.dsc": {
+      "sha1": "66c74bb2deb9285d044701e86fa37123d4e03c1d",
+      "sha256": "dc26cfcaa49fd874cc27c65216b2f8b6d3ad62845b78da4bdf0aea55592af756",
+      "sha512": "243ea79c8566581ff6137d0525195c0c9ceea2234cf74eb28aef5f6791ba35003e91bc063ce508c7be3038c05cf081db1d8f717d193f78554b7aa4a215d7c9ef",
+      "size": 898
+    },
+    "debian/netbase_6.4/netbase_6.4.tar.xz": {
+      "sha1": "b0eab45df5c3f31b1e454957f21beba3d3d93d61",
+      "sha256": "fa6621826ff1150e581bd90bc3c8a4ecafe5df90404f207db6dcdf2c75f26ad7",
+      "sha512": "cbc588e5fbef5e3e2c8a2dc49214237e8340bf3fae66973237d1714f67c039d4b8d6886581d92b45a004fa23ff016ad8c82cb15b6f752d1ffa23e3284fe0b80a",
+      "size": 32712
+    },
+    "debian/netbase_6.5/netbase_6.5.dsc": {
+      "sha1": "9fbe719ac17e35471b0080d3e062caaf7c9eec7a",
+      "sha256": "e8691899f57c06fcc383b0f2214b662137df539227d9d7811dc8223f32ebe4c7",
+      "sha512": "1092aa10f8b59cbd88bd382fcd3042fdc1b1344af98de75b7cf2cfdaa005e164fcea2ea604652936dfdaeb0d79430b083782794a0f79d1cab5dec615e7acda26",
+      "size": 899
+    },
+    "debian/netbase_6.5/netbase_6.5.tar.xz": {
+      "sha1": "612d7dca9318a34aaaa70aaa140775d61aec9f82",
+      "sha256": "9116047aebbaa1698934052d01c6e09b4c3aed643e93df63d2ddcbec243c26d1",
+      "sha512": "d64a5dc98bfa3ecef65cb061888fb8a948e853692fd56b523409304df9b5426369ec3c9b61731cacaadab5876ec24bb63631fece935641b533a8763792311fb3",
+      "size": 32544
+    },
+    "debian/tzdata_2026b-0+deb12u1/tzdata_2026b-0+deb12u1.debian.tar.xz": {
+      "sha1": "eef7ddd93cd589469dfc44a4632eb2113734e828",
+      "sha256": "a5b70ea0b5ffe7905e0e8bb5ac45196131ce235d3a0cf5665b4b3ac96caa2c35",
+      "sha512": "8658758217c4f467b5843352eecac3a4404944c86cd823869d7da342ad6d449dfb64da5c93144711dd588e7aab6b574611b966e9ec22f420ebb4535210b1ba4a",
+      "size": 122084
+    },
+    "debian/tzdata_2026b-0+deb12u1/tzdata_2026b-0+deb12u1.dsc": {
+      "sha1": "942d8453813f3d9d869802794c97cea1582c067c",
+      "sha256": "1a6e7b80823607130b79a12e5dff0d03ed81feb14faf5fffad94841e54cfe988",
+      "sha512": "82d4f8b32fcae2c5121a0a5c086dd68b2eff9c7d2f0e42f833d751289ad25a3a400584edb8efc290f7ace457fc4f16fcebbe15fe73a852b9289d53a4dba546b2",
+      "size": 2396
+    },
+    "debian/tzdata_2026b-0+deb12u1/tzdata_2026b.orig.tar.gz": {
+      "sha1": "35296933a6e1eb3e1fc2e53bdca217e9876dc578",
+      "sha256": "114543d9f19a6bfeb5bca43686aea173d38755a3db1f2eec112647ae92c6f544",
+      "sha512": "a44882258c0a7fbe587e8b73d6bb3cd5be7d4788976ea742adbbf176eb3b33e5bd7d1714b2fffe2972b1a42e7335eac39ed0bd63e819bb421550f8cae1df4f2f",
+      "size": 473703
+    },
+    "debian/tzdata_2026b-0+deb12u1/tzdata_2026b.orig.tar.gz.asc": {
+      "sha1": "79760359e3ac03c15a70dc394f6f01ac08ca782e",
+      "sha256": "b69ac9d9c926cb5ef80ab0b4bbc2a462eb9b4b36167e4aac649d87b744f7ca8b",
+      "sha512": "fed8a34ff508ff1109574a118561104e4806063c1d1816ee989e7a496a018675bb0e0658a7f479e9e5c92e8a76c933c920275141269c7973f7f84172145f991b",
+      "size": 833
+    },
+    "debian/tzdata_2026e-0+deb13u1/tzdata_2026e-0+deb13u1.debian.tar.xz": {
+      "sha1": "a2c0b1ac45b63360b576b49ec8313ad1d7161283",
+      "sha256": "5d14cd956e43a40b887413c6fe2de79036179648ef7f35aa7498b3bb1008e4bb",
+      "sha512": "6f3d05a4ff776c67ba54477c6d8d08bcbd42061e160944a72c3a9f219202bcccca329f994e0fd67adec399528e46f0dd92b37f57009e04bbf2d3de54a3d8122c",
+      "size": 128776
+    },
+    "debian/tzdata_2026e-0+deb13u1/tzdata_2026e-0+deb13u1.dsc": {
+      "sha1": "5ba8e7facbcf78ad0800c77b4231bd51dd033f66",
+      "sha256": "d30d2263399c388a0903ee15114a80ee4583464faaa8fc08f753739ca5841cd6",
+      "sha512": "02919cd2f96831c593ffd0aad08a0abe119d3632d7d6977e116340eca45296b3f5a277c20d04888b63af4a056a1a38aaf1eedac2f6d363a1090764b003033872",
+      "size": 2466
+    },
+    "debian/tzdata_2026e-0+deb13u1/tzdata_2026e.orig.tar.gz": {
+      "sha1": "119a62cdde6126115c42c733be1db12d0ee8d11e",
+      "sha256": "b26882805f26aac59d5b222978e6580484b834ccdc98be89df2f05a6dc53a652",
+      "sha512": "5be2f875f73b75e5783c474bf7a6c768e433cc90283f8fc6a75e3d05bd92aec97936e8a55ccca5e880b5dacc18ba65932bab0e783e1ed5d2af4a3a4df95512be",
+      "size": 481989
+    },
+    "debian/tzdata_2026e-0+deb13u1/tzdata_2026e.orig.tar.gz.asc": {
+      "sha1": "77d5204f862de12e83acf3a891274f8ebfa185cf",
+      "sha256": "91b37052145786c4a238115bc69f5edb947d9cdd19164910c40c249be27a7eda",
+      "sha512": "e6f75a7aabd228c8aeadd51aef100e4b5d2fbc238db319a4de28f8b8c7e2f6d3305d2c3cd3d875590164a082e46d7b63960f1387af8a186e6b693c4633061ed8",
+      "size": 833
+    },
+    "distfiles/v3.24/apk-tools-v3.0.9.tar.gz": {
+      "sha256": "0063029a3eb228fd494b6804613ac53c30372a1a79ac83e23cefa78368767726",
+      "sha512": "933f9a3645e225a8e433951e57fce979d68a933b5cc066591f5da35c561c07ea476c0ada184fa81ab8eea1431f9b475735ad68c598072e26c0a74debf65a680f",
+      "size": 392363
+    },
+    "distfiles/v3.24/bash-5.3-1.tar.gz": {
+      "sha256": "0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba",
+      "sha512": "426702c8b0fb9e0c9956259973ce5b657890fd47f4f807a64febf20077bb48d0b91474ed6e843d2ef277186b46c5fffa79b808da9b48d4ec027d5e2de1b28ed8",
+      "size": 11355854
+    },
+    "distfiles/v3.24/bash53-001": {
+      "sha256": "1f608434364af86b9b45c8b0ea3fb3b165fb830d27697e6cdfc7ac17dee3287f",
+      "sha512": "66d0987f1a8951974c3a707a1980ef391a1f2a2938f0fa46adb77fcdcef6a3ca49e67182b9640ece3e59bb289e5b4a17eb870aa2a525a03e829a7be158d020a6",
+      "size": 1531
+    },
+    "distfiles/v3.24/bash53-002": {
+      "sha256": "e385548a00130765ec7938a56fbdca52447ab41fabc95a25f19ade527e282001",
+      "sha512": "05caea1c1f5a3d27f2aa351c24f324f9d544ded89db4183ae2872e0283dde62dd6166ca4e780304398935b4aa3fb4db77ecf57acd0f0e295d279ffe40b772158",
+      "size": 2635
+    },
+    "distfiles/v3.24/bash53-003": {
+      "sha256": "f245d9c7dc3f5a20d84b53d249334747940936f09dc97e1dcb89fc3ab37d60ed",
+      "sha512": "3d4004653cb3f2cba984e67b8e7ae54c19351e176b62bb415f88fdd482ae04be063dacf6303c8343ab6c8bf4f2388026c1742ac603a5cd5c330db22a4b76f4cb",
+      "size": 2683
+    },
+    "distfiles/v3.24/bash53-004": {
+      "sha256": "9591d245045529f32f0812f94180b9d9ce9023f5a765c039b852e5dfc99747d0",
+      "sha512": "d3c7c83ae0742f2a4e1bc96e8fdb3f05c8c0a7e631d3473922ac245f83194925ae443e761269fa6a519298b1123ee4008bcbcdaf9180dff0a0df7fbe5e029bbb",
+      "size": 1266
+    },
+    "distfiles/v3.24/bash53-005": {
+      "sha256": "cca1ef52dbbf433bc98e33269b64b2c814028efe2538be1e2c9a377da90bc99d",
+      "sha512": "e81b43b084c1e9d59acd174d0792a93053780bdef61e7f4072d90b425d99a3fb7d35ef4c0ab79c4fb24bb6b38a8d9e99aad2fceac6efddf723a2cd123b32f0ea",
+      "size": 1072
+    },
+    "distfiles/v3.24/bash53-006": {
+      "sha256": "29119addefed8eff91ae37fd51822c31780ee30d4a28376e96002706c995ff10",
+      "sha512": "f7e303405571635e20c26507c46f9ae0a61ea1328fa0492f2eba2095d398f799e62c1dbf0c07b440c290244f2c54186691ef4aaa2d65f2de101f9888386e2391",
+      "size": 1346
+    },
+    "distfiles/v3.24/bash53-007": {
+      "sha256": "c0976bbfffa1453c7cfdd62058f206a318568ff2d690f5d4fa048793fa3eb299",
+      "sha512": "5f9419b34c759b92a29f25d97e5da3f02603b3138afc11523c7bd304139db0cd02ff82a093cf78a338a7f9d88cb50a880fa6a105be83f8ca85ea8ff7d5c5d80b",
+      "size": 1437
+    },
+    "distfiles/v3.24/bash53-008": {
+      "sha256": "097cd723cbfb8907674ac32214063a3fd85282657ec5b4e544d2c0f719653fb4",
+      "sha512": "094b7dc2abe6fc41c62494c6b69640fbd8c6bd93e7cde0618504bb8589fc51fec2fb1686b2729c37e430d336d93ec174233d78f23c82026aca49a240a00477c1",
+      "size": 5717
+    },
+    "distfiles/v3.24/bash53-009": {
+      "sha256": "eee30fe78a4b0cb2fe20e010e00308899cfc613e0774ebb3c8557a1552f24f8c",
+      "sha512": "07f37cee118e510ae58ea408f9d97b942017e1378532d4e3cd5a4d7405994ddadaba5d3ddb4bbda6b375760967faa51add7f46914ba919a27c14e7036f64f3be",
+      "size": 2468
+    },
+    "distfiles/v3.24/busybox-1.37.0.tar.bz2": {
+      "sha256": "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4",
+      "sha512": "ad8fd06f082699774f990a53d7a73b189ed404fe0a2166aff13eae4d9d8ee5c9239493befe949c98801fe7897520dbff3ed0224faa7205854ce4fa975e18467e",
+      "size": 2565764
+    },
+    "distfiles/v3.24/ca-certificates-20261020.tar.bz2": {
+      "sha256": "1048bc7f50fa42a6621bc2f8816173f89a0c0098f26dff072bc8fe40af714400",
+      "sha512": "d28eb01751b1a914ffb5d8cb99e662f0a35a95148c21dcf98de1ab3108b54db9714a99472d07715023867f4f76a21f2a79a2bc1c7e9876ce5167fdd865ad2dd7",
+      "size": 230531
+    },
+    "distfiles/v3.24/gmp-6.3.0.tar.xz": {
+      "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898",
+      "sha512": "e85a0dab5195889948a3462189f0e0598d331d3457612e2d3350799dba2e244316d256f8161df5219538eb003e4b5343f989aaa00f96321559063ed8c8f29fd2",
+      "size": 2094196
+    },
+    "distfiles/v3.24/iptables-1.8.13.tar.xz": {
+      "sha256": "1afcd33da9e8f913ace6a2126788162e207e26f5d5e29c6573c0e581ffc58b99",
+      "sha512": "3aefd76ca60d00f46ba4d6f39cbcfdc60517d03b6714da25dcd67542f6f4eea8d82c4855bdd9124efe18b769f41951772b8340a6eda75b85f8dd52b2289b145b",
+      "size": 652632
+    },
+    "distfiles/v3.24/jansson-2.15.0.tar.gz": {
+      "sha256": "070a629590723228dc3b744ae90e965a569efb9c535b3309b52e80e75d8eb3be",
+      "sha512": "6c3d74acdf33f0c7940173e1a058c838af87f9de69f70896d246e54bbcf7e2734218b1b53bf4ddbf6b5d4b324184788f20853cc953b8397fa2c43e563ea57b1e",
+      "size": 620331
+    },
+    "distfiles/v3.24/jq-1.8.2.tar.gz": {
+      "sha256": "71b8d6e8f5fe81f6c6d0d110e3892251f6ce76ed095abd315e26e6e1193af3af",
+      "sha512": "d4058940cff1cd9946d7f2a9057316bf05915679385386685d140b7a82d870d43ae5b5b4d0a5560c864cf0ef2cc59d7b6ed3afb46b3aea0f4d35329678b2c328",
+      "size": 1959950
+    },
+    "distfiles/v3.24/libmnl-1.0.5.tar.bz2": {
+      "sha256": "274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525",
+      "sha512": "16fa48e74c9da7724a85c655dfb0abd8369392627934639d65de951543e1447ac3e048d231248f1ce8861443c2ef62654a85a81feeedbbffaf2e5744f6cf4c9f",
+      "size": 314791
+    },
+    "distfiles/v3.24/libnftnl-1.3.1.tar.xz": {
+      "sha256": "607da28dba66fbdeccf8ef1395dded9077e8d19f2995f9a4d45a9c2f0bcffba8",
+      "sha512": "a4e689b003cc2ae2ecf203335265f337d6de7a50af5410d649a567535c109d08ee9dbae9e8572b1af8c67f09ea27877ca059e04ed3b1c12183ef7b4185bdd10f",
+      "size": 349096
+    },
+    "distfiles/v3.24/musl-1.2.6.tar.gz": {
+      "sha256": "d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a",
+      "sha512": "1adad96eddb3a2eb0cacb3e363b0046568925fcdd75cf8b0503f2139df1f693d64730779ca0ce8131b7624ab2d37f4247bb1d3393c523de6e30d2b1d7732555c",
+      "size": 1082499
+    },
+    "distfiles/v3.24/ncurses-6.6-20260516.tgz": {
+      "sha256": "933438009f594f54656c53c7bc347a7e0ff21881700fc3db811086f7a3fd3b60",
+      "sha512": "20ffc27f3266b078b410f712422db00d77f5fd497e398b7be252fd207ab70ebd72a2bdf8fd6c94e2a9e41bd2b64d1c6502240c0b8423c99add073bd1226f5859",
+      "size": 3803559
+    },
+    "distfiles/v3.24/nftables-1.1.6.tar.xz": {
+      "sha256": "372931bda8556b310636a2f9020adc710f9bab66f47efe0ce90bff800ac2530c",
+      "sha512": "8d0a833d0ae2b6ac82e0da8bb74ffb69679e49a938b86a75d4ee3d81343400a95fe064cf95d60d22df30370779e524b31497a9c89a516d9bff645f3f83bb6bb1",
+      "size": 1025092
+    },
+    "distfiles/v3.24/oniguruma-6.9.10.tar.gz": {
+      "sha256": "ad92309d0d13eebc27f6592e875f3efbfa3dda2bf6da5952e00f0a2120c921a8",
+      "sha512": "60975b876662dec8701cca5d8d4027c0a36b8effe7dd32679395ed473e26b3d6b72d7f6eb63bd4dc96c3774b594e56808ce14f993f127a5d04363232586160e4",
+      "size": 657092
+    },
+    "distfiles/v3.24/openssl-3.5.9.tar.gz": {
+      "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a",
+      "sha512": "c4c8136fd2c98d13bb85a57bfb0def25c906f47f1fe97675cd114594944eab957b5b81a3e0f48826e1a0f093afff5e83766b539d49768f6db68310fd678d7de6",
+      "size": 53279637
+    },
+    "distfiles/v3.24/pax-utils-1.3.9.tar.xz": {
+      "sha256": "7409f246b3c59b3e2d459d2232a6f7374469637ae6cf616c115b8d5830cab840",
+      "sha512": "96caf7f2087bedc7949db828d966835f7d691e29ef8177dee00605c10d433d4c5b5770a3d7f2e25e3c0218f5b9a6c6967669a3dea18cf138d6f0111d2bb5288b",
+      "size": 123560
+    },
+    "distfiles/v3.24/posixtz-0.5.tar.xz": {
+      "sha256": "e0a79e0922be2da686a1888d79cd253baaf81c2f30b4378fbbcf9ff9d632aab5",
+      "sha512": "68dbaab9f4aef166ac2f2d40b49366527b840bebe17a47599fe38345835e4adb8a767910745ece9c384b57af815a871243c3e261a29f41d71f8054df3061b3fd",
+      "size": 3976
+    },
+    "distfiles/v3.24/protocols-6.4": {
+      "sha256": "4959498abbadaa1e50894a266f8d0d94500101cfe5b5f09dcad82e9d5bdfab46",
+      "sha512": "3a00083bcdf5a9e884c9d07877d52311e3d99e79cbee656e236ba06e08ba0dddb7ba76494fdc9dd1a826c48e197a790a69e6bb458e9df64832d6b5e904e9fd15",
+      "size": 3144
+    },
+    "distfiles/v3.24/readline-8.3.tar.gz": {
+      "sha256": "fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f627976f9061cc",
+      "sha512": "513002753dcf5db9213dbbb61d51217245f6a40d33b1dd45238e8062dfa8eef0c890b87a5548e11db959e842724fb572c4d3d7fb433773762a63c30efe808344",
+      "size": 3419642
+    },
+    "distfiles/v3.24/readline83-001.patch": {
+      "sha256": "21f0a03106dbe697337cd25c70eb0edbaa2bdb6d595b45f83285cdd35bac84de",
+      "sha512": "ced50af353ed527f6ec0eac5f65261f2ed208825ec72fe2acf5f0217f34f84f33dcbf01b895325f6b33664b5a426bac99506193e2ddb6eea8c79ccad37364b89",
+      "size": 1846
+    },
+    "distfiles/v3.24/readline83-002.patch": {
+      "sha256": "e27364396ba9f6debf7cbaaf1a669e2b2854241ae07f7eca74ca8a8ba0c97472",
+      "sha512": "e45ad6443bd4e271ec8e8ab883de561b6420aec362b0b7f0256086cb5a023d946df55994ed99c76ceb191e8a25e8059ae9b553ef1d546626d671b80af292f04d",
+      "size": 1613
+    },
+    "distfiles/v3.24/readline83-003.patch": {
+      "sha256": "72dee13601ce38f6746eb15239999a7c56f8e1ff5eb1ec8153a1f213e4acdb29",
+      "sha512": "6b3ebffe994d0cd4d3466b15e3aee9a73613109283a4442f3bf10e28edcd1204df824c71356d66d01ac21014a806023a101fedf94526a19f6f590d9ffdc864cd",
+      "size": 2284
+    },
+    "distfiles/v3.24/services-6.4": {
+      "sha256": "f6183055fd949f9c53d49ee620f85d0150123ea691d25ed1bba0c641b4ee2f48",
+      "sha512": "47b0f3ee73af2d259bd206a026204be0ea25531a895a0b035a904b38fe5407bc3dd2beab7f8fcb3d760587e6159702ebdb9cbc4f508942befdf7f10c10c87888",
+      "size": 12813
+    },
+    "distfiles/v3.24/tzcode2026f.tar.gz": {
+      "sha256": "5a18da01393679ef2559214dc687563f7f3d05691f6f58b7fbc0166f3e796cd6",
+      "sha512": "eefcea60c37857214e1eba768d1bbd096de2a8f5afc9a776555552922cc174b32892d7442097b699b77efcba4d85649ed7d13e752ffdbcaad1050749c6c7b5aa",
+      "size": 329832
+    },
+    "distfiles/v3.24/tzdata2026f.tar.gz": {
+      "sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d",
+      "sha512": "26189803c8b3e903dcc467404e2feefb7d190cb1870249a23577ce31e9dcbf187e4704e0b45c8d1366d1c501bb5b53a2e80f8e2828b2163be15e532f6acab52d",
+      "size": 483310
+    },
+    "distfiles/v3.24/zlib-1.3.2.tar.gz": {
+      "sha256": "bb329a0a2cd0274d05519d61c667c062e06990d72e125ee2dfa8de64f0119d16",
+      "sha512": "70963771ea5d763614278a69b474f09b7d237ef8f53b675a10fe31d9923aeef601504b35d7ebd1b1e7f347e9ebb048e6b3b47fffdf137e7bdc7e8d5eb4ec4692",
+      "size": 1502830
+    },
+    "recipes/main/alpine-base-105b835acd9971b9770fb61f5a1ddcc133c180dc.tar.gz": {
+      "sha256": "8ce64378a95b2add24835dbd8a3a1cef65a505c6e61827c0be65a0e2e5c3877b",
+      "sha512": "e61270d4eb5152f5a898db6ffbe7c340ad68a4c240c16ecdf02fd3f378e257479b21263d14622545072f121ec8b2d03835292f6501457a2f6b32461f186799fc",
+      "size": 1060
+    },
+    "recipes/main/alpine-baselayout-60a7585bbab2fa0f762504eb617dbca90216e31f.tar.gz": {
+      "sha256": "921f062496522ead94bc1a007ba0caf1aa6b6ae9fa62bd605f667acf5868850c",
+      "sha512": "3d0af55cc1069b3a455f81cd64e1ee8311f5250c209d28b0e1f36295daa6b7a14fa2377520e34033664f25b11665921ac1bc1886a37db98b42e0fd4fee6af494",
+      "size": 10866
+    },
+    "recipes/main/alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz": {
+      "sha256": "e26cb8d1a189f06aebdfec13969dec73c730deb22057c9b3b9e6c8cdf862b7f0",
+      "sha512": "501476c3e4da75e8725882cdc555307bf61643a9e4bba13b82ecf9a277d4f7feefe382e086acfafae59cdf00c40692b4a2c8d0b6b696e4e2ed057b5fdd43af5b",
+      "size": 10527
+    },
+    "recipes/main/apk-tools-13685e8f2cf1c103cbba2fb9efcfcf19f4918df0.tar.gz": {
+      "sha256": "40c6191813d6ad4e8cafa958850d4a740bf91d022f57146e1e9e6b27f2f7f539",
+      "sha512": "039515ccdb5e1c14a039a6cfd84886f26304bedded967b771d9d0ef3229f0870b15105f816df851e676dd26f28632d4d5a1e0ff9f1a642b7eee3cae1d56bbe63",
+      "size": 2786
+    },
+    "recipes/main/bash-1522c3193610902d8493f9790a2755c11f21f26d.tar.gz": {
+      "sha256": "8513bc220daff9c06a8a8cab0a472d17d67a0bc929116492dfbc6055d79df1c9",
+      "sha512": "e0a4744b7ca2e652e35e4a68f9df0cb1f7868a8b45a61e552ffedd881c08d5260ab945db24a48f492e18301c1e9a4c08fd9b9bacd35bfb3ad8c883471989b820",
+      "size": 3559
+    },
+    "recipes/main/busybox-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz": {
+      "sha256": "0598ff6f34d8067a4e6663548961df3f2088f83f9a45810030b9d210ae53ef97",
+      "sha512": "08c7e202226bda2285244ed607c1f390ae0a623781d9019d5f87e91113b514b3a236dc9a6ac0a31b31e03649420e265ad221867518d479e6689ab43830a4f09a",
+      "size": 75751
+    },
+    "recipes/main/ca-certificates-e78f5987166c6ffbe23f6472e2e8f040298fe2da.tar.gz": {
+      "sha256": "7b2b25722e1bb64fe6de0dd7acec926bcf3269bca5a26e14005daa1569cf1407",
+      "sha512": "fffcd47cbda7feac31661ab4c2024629f8f2c96efd70e65dc5d2914df68503bfea1c09291d98aa7f6d02c95aefefa25dd291daf5c15523d9abd8ab0d11700678",
+      "size": 1632
+    },
+    "recipes/main/gmp-206e7b39f7884d62a174aba4d33a42454518c1c2.tar.gz": {
+      "sha256": "f7e0f909a72c68f859f28c69e1dc2f893ec72f012fa186b393a3bc7c85963f03",
+      "sha512": "a05c66874dbec9ab7ea3c0d25c01b2ff56e43f436c2ff474b7f4abb702d419b3c1e7bd5b5567a82e535b49200c63aafbda8a972b566116d30b64c2f73e69dd54",
+      "size": 1615
+    },
+    "recipes/main/iptables-8848fb97f5ec1aa887b836cf412d88eaabe312b6.tar.gz": {
+      "sha256": "8d30fa5cf66ca4d5109197a38ec557b3bc759b1d36ed5c11140418ce85bd709c",
+      "sha512": "e9729e11fe3528aeab37bdcafc86ec27ea65780fa43ac5f68f28f1e342c26f5b5ece22c55d3813a80eb8c6623f1240979729652fa53e8a7947476bec0b506dc6",
+      "size": 5116
+    },
+    "recipes/main/jansson-88919740865a31680e7f1c4cb568dfd7a87e9f08.tar.gz": {
+      "sha256": "e36207716abbf493023aedc9136c943bc66483bd21aba6277316bee3a5cf45b6",
+      "sha512": "fc9ab74e70c84653c2ffcb4ecd693e22651d693dcc0a8585222823ed77859f5227ea888a8a9028565ba8b72178ee4f0563571ec7a81560c6843fbb0860126876",
+      "size": 895
+    },
+    "recipes/main/jq-2437351bfa2aecb328f0b859f4a4987476ae31c9.tar.gz": {
+      "sha256": "2e6a40ace1dc6ee55e944571f132dbccbb3bf1bf197f501d8614e47cad75748b",
+      "sha512": "1cede3660d34f0843b9d789e4e6115a1978b314034dfa43ce9d6da4d84fab682c85393c80014fa9c902584fd8a3dbf6ff983200477f709ef1afb2fa282af4b0c",
+      "size": 1026
+    },
+    "recipes/main/libmnl-fc95c59998285564fbcb0bfb2443898c62e10171.tar.gz": {
+      "sha256": "a42e84ed174fb7c7dd22cb79eb05fdc4ab73429ccd1af1439fd87933c0d6f60c",
+      "sha512": "a019ae2781cca5bd518c57e838613f4a6a4b1777eb7fa7bdd9d7d8b3fbc13f3f2d284634df6838ee6f2c2b008ac15bb9bf483e543fb6423144eee727c6f373c7",
+      "size": 1167
+    },
+    "recipes/main/libnftnl-80fae26950fd406b1645cfa15aa6eba0b850ecef.tar.gz": {
+      "sha256": "0d1f051bbb839cb94f02b2f6a48528b9991473923067e9345106661db0dc571a",
+      "sha512": "13a769eca8c7d396d8a279ed7d3a617958a06dccd4c4c9524ee0d87d4cbc9b412869dda90db7f4ea1f3d6e8ebdbb462b75b42ece629cf47edb4df3fc23037bbd",
+      "size": 1033
+    },
+    "recipes/main/musl-8f79d39391b46d6dbf1800fb68b8212a21d5ee2e.tar.gz": {
+      "sha256": "fc468d8aaebb8af55bad0ddc4b95b1d4ce10ce2dba003c13eaf1ab4a30a13077",
+      "sha512": "a0df32045663b04ba377ba11b418b1ca07197635b5777b18f22ad3d958e789efe9659a581e66181150c6202d73d628f19b6ec1007ef6751e7d3756b4154554e8",
+      "size": 18996
+    },
+    "recipes/main/ncurses-2cee8a7328d061418336ad327b512d96bcd7bc5e.tar.gz": {
+      "sha256": "d48cd1136d1ad932a2e2366418808c269bc3a4a9919ed5ae470b7cf6c50f2343",
+      "sha512": "b13a58a6e3ad1546ff8a8f1eadeef949d2fd0e71ee0123bdcc08a01d379f708a8c6684cf436614977bdfd0dbdf5023aa2dda60f0c79aedcc27231c54121d22b0",
+      "size": 2693
+    },
+    "recipes/main/nftables-e0326a8ae770e02742daadffe8a8e64d8290ce06.tar.gz": {
+      "sha256": "f481a7c344cf3888b3f7d6ea11f89ac0a2f4388764f18105eba74f5dccc1cac0",
+      "sha512": "6e70e2fe41a1e662f69424a0cad67ae1904beaf365c6783ebe9a7f93a09bd65499591bc699cd2050b12d4b3452cfb20f9050111d1e7b7b4c0606ea9a8f50be0a",
+      "size": 5662
+    },
+    "recipes/main/oniguruma-31082e89063dfb6b02af0b38c46af803a118137a.tar.gz": {
+      "sha256": "3d7e29e10527972b6a2a37d22f3f4cc898cf8bfcd042e9a8eca2e0b70f12a414",
+      "sha512": "144f5049d7adf029d4192e971eeaef43af2a830a462f95490f3c07ae2662871dbef9157f88e1f842c992e597c4f40fb9361c390f22d0b95e20368d8d6769f4a9",
+      "size": 966
+    },
+    "recipes/main/openssl-29b9ec24b1b5b39aeef51fa2a044210e2ec5258e.tar.gz": {
+      "sha256": "a34852335d459dddab99fe5c8e7f99dd5cc8f6180b1b074d02624d3ba6ffffd4",
+      "sha512": "125094e6e79a6165187eecfc4f411c3402928072f639814b286e95f8d8fe2befc564484b645ad074563c6605eca65f5d50533df31e2fb01ed805d144b4be008c",
+      "size": 3848
+    },
+    "recipes/main/pax-utils-c61801eeacb3ffcd9c2025b09e402153bb93fb39.tar.gz": {
+      "sha256": "b2a748e27924d73beffb93de74210e577196381d34aaee6ec3c5216bc0789ff2",
+      "sha512": "9bf4ffa973c56531b804cd29c837211543c88d266186924f6a165f262fd1332bf8d8d6bc7c10083f02d92ea253616791e0bbf7e09400019cfc0923c6fe7696d4",
+      "size": 1241
+    },
+    "recipes/main/readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz": {
+      "sha256": "73f6e2a8a6ffb9cc13a8ff2a02e4be8916b908486e149045c17e086327990008",
+      "sha512": "a84b4d1e7548ae8bd43772b926a9c8ed9a6255d9623da5484819b4ed4a0a00a5cce495fbbf10afe3ea2f502c2da146e896f4de74b5505cfb798ae842cf6f76a3",
+      "size": 2661
+    },
+    "recipes/main/tzdata-63faba7f731ad47f4cd60d3ff34ff1aadd49c091.tar.gz": {
+      "sha256": "99482b009dbb85c62d7da6eecb6f8d0e3da51b96831f09049dd820d98c5cb016",
+      "sha512": "3a724be86f3784cc0cfe5358ff506f574d9aecf891190fd019b45ebfe9a36435e0fe47f8883100f5df1f486c0d7be0529a93aec6350f78449773e6bd8246dbed",
+      "size": 2569
+    },
+    "recipes/main/zlib-0afa2da0e8c8051c6f8f64a7a388e5a259904245.tar.gz": {
+      "sha256": "eceb91cbe924db51401f9c5ccf6f3ae11d95bbc85d7a6ef7cf31987ac513d6e2",
+      "sha512": "135ffbc85377a25d0ede7a3e499e372969189f92b19f0a5842ef757e58f8e0e6118051313a50dc6815e2ee132ec9f1aa8896f311e4a9c5d6104987f45fb36954",
+      "size": 1387
+    }
+  },
+  "layers": {
+    "amd64/sha256:069ee399b89f97d7d94bbf5ba3beb2432b6f23ea356a18aeb15a873736559222": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 4
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:0783a66ae7492bb16937c7723c534e431404aa3ebbdcaaed65d264a95a266b9e": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 8
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:0f8b424aa0b96c1c388a5fd4d90735604459256336853082afb61733438872b5": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 4
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:0f8b64095b386760070fd1824493351169e25d40d4b988d20da5a94304311989": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 12
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 5
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:2cc7ee286bf3a9e6af5f71756d7fc8e22e23ce65fec9047d774511ffcef79fa8": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 0
+        }
+      ],
+      "packages": [
+        {
+          "arch": "amd64",
+          "manager": "dpkg",
+          "package": "base-files",
+          "source_record": "debian/base-files/13.8+deb13u7",
+          "version": "13.8+deb13u7"
+        }
+      ]
+    },
+    "amd64/sha256:2e4cf50eeb92ac3a7afe75e15d96a26dee99449f86b46c75b5d95f4418a5bca0": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "netbase",
+          "source_record": "debian/netbase/6.4",
+          "version": "6.4"
+        }
+      ]
+    },
+    "amd64/sha256:30cf81fa565f56d6dc39988ecb051cd31bb914295c0e81d57b7d6c3492a1e7fb": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 3
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 7
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:37bb94b0940bd40749eced2b83080d1b9912f281ac499a7247e4ce7c385792cc": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-busybox:1.38.0",
+          "position": 0
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 2
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 8
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:617b009a71d625ef77982b400cb9939dd5ed9809ebf50681a0520b7c08c0ca89": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 2
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "tzdata",
+          "source_record": "debian/tzdata/2026e-0+deb13u1",
+          "version": "2026e-0+deb13u1"
+        }
+      ]
+    },
+    "amd64/sha256:6519fd551ef18260c21ee11922e0bc1034fb14dc82ef6ebc40c6af5c014613e6": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 13
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:65a2b74ce313455a4df74c85a43caa23002a0d394485d9e6c5f5fe6b47f7d284": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/local-path-provisioner:v0.0.37",
+          "position": 0
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:68e4cd60e60fed4486d5b4b40b079e57781e828d93d80a7411e8760dcccfbbf7": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 7
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:6b72b81ed96620b324f40ade069bbd3fcee69d62182bb03681c3976b6909eec4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 10
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:6e6cfc6a1a74434af372e65794ce8d2437bb0b9d3f5b1ebcece7fb73e46928a4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 11
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "ca-certificates",
+          "source_record": "debian/ca-certificates/20250419~deb12u1",
+          "version": "20250419~deb12u1"
+        }
+      ]
+    },
+    "amd64/sha256:6fb7d243c6066adaec6243699fa562db1c4b433c31c345080d9633c2c7903159": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-lb:v0.4.18",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "206e7b39f7884d62a174aba4d33a42454518c1c2",
+          "license": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "gmp",
+          "source": "gmp",
+          "source_record": "alpine/main/gmp/206e7b39f7884d62a174aba4d33a42454518c1c2",
+          "version": "6.3.0-r4"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "iptables",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "iptables-legacy",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "88919740865a31680e7f1c4cb568dfd7a87e9f08",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "jansson",
+          "source": "jansson",
+          "source_record": "alpine/main/jansson/88919740865a31680e7f1c4cb568dfd7a87e9f08",
+          "version": "2.15.0-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libip4tc",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libip6tc",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "fc95c59998285564fbcb0bfb2443898c62e10171",
+          "license": "LGPL-2.1-or-later",
+          "manager": "apk",
+          "package": "libmnl",
+          "source": "libmnl",
+          "source_record": "alpine/main/libmnl/fc95c59998285564fbcb0bfb2443898c62e10171",
+          "version": "1.0.5-r2"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "libncursesw",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "80fae26950fd406b1645cfa15aa6eba0b850ecef",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libnftnl",
+          "source": "libnftnl",
+          "source_record": "alpine/main/libnftnl/80fae26950fd406b1645cfa15aa6eba0b850ecef",
+          "version": "1.3.1-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libxtables",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "ncurses-terminfo-base",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "e0326a8ae770e02742daadffe8a8e64d8290ce06",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "nftables",
+          "source": "nftables",
+          "source_record": "alpine/main/nftables/e0326a8ae770e02742daadffe8a8e64d8290ce06",
+          "version": "1.1.6-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "a854c03acdac188901fb012f7acbee70a36e8041",
+          "license": "GPL-3.0-or-later",
+          "manager": "apk",
+          "package": "readline",
+          "source": "readline",
+          "source_record": "alpine/main/readline/a854c03acdac188901fb012f7acbee70a36e8041",
+          "version": "8.3.3-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        }
+      ]
+    },
+    "amd64/sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 6
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:81ede36234b06d9a16771d804ef81ea888e29f8c425a5269e3d55d34a1b128a8": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-pause:3.10.2",
+          "position": 0
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 0
+        },
+        {
+          "image": "docker.io/rancher/klipper-lb:v0.4.18",
+          "position": 0
+        },
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 0
+        }
+      ],
+      "packages": [
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "apk-tools",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates-bundle",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "libapk",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libcrypto3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libssl3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "ssl_client",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "license": "Zlib",
+          "manager": "apk",
+          "package": "zlib",
+          "source": "zlib",
+          "source_record": "alpine/main/zlib/0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "version": "1.3.2-r1"
+        }
+      ]
+    },
+    "amd64/sha256:a50cdb47fcd9301227c00a4b8bd5a7b83db135aa113b0286cbd797e486125738": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "apk-tools",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates-bundle",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "libapk",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libcrypto3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libssl3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "ssl_client",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "63faba7f731ad47f4cd60d3ff34ff1aadd49c091",
+          "license": "Public-Domain",
+          "manager": "apk",
+          "package": "tzdata",
+          "source": "tzdata",
+          "source_record": "alpine/main/tzdata/63faba7f731ad47f4cd60d3ff34ff1aadd49c091",
+          "version": "2026f-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "license": "Zlib",
+          "manager": "apk",
+          "package": "zlib",
+          "source": "zlib",
+          "source_record": "alpine/main/zlib/0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "version": "1.3.2-r1"
+        }
+      ]
+    },
+    "amd64/sha256:a99dd1dd5eaf3e2099256f1a75c8e4c02a1d3a81b8e2bfd1735b1dd166b68a12": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 3
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "tzdata-legacy",
+          "source": "tzdata",
+          "source_record": "debian/tzdata/2026e-0+deb13u1",
+          "version": "2026e-0+deb13u1"
+        }
+      ]
+    },
+    "amd64/sha256:ad7fcb30079d111d23da3e519d0dbb3105d283cd42f1da33cf2e2030c14e9b57": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 0
+        }
+      ],
+      "packages": [
+        {
+          "arch": "amd64",
+          "manager": "dpkg",
+          "package": "base-files",
+          "source_record": "debian/base-files/12.4+deb12u15",
+          "version": "12.4+deb12u15"
+        }
+      ]
+    },
+    "amd64/sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 10
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:b8bd79d3f6d43403428b772ee8a77595a25d453ffc6d9a84d940bdd9e408ee15": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-lb:v0.4.18",
+          "position": 2
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:b8ce66d47e52182f3c1d931e69573a9ffeab0104aae588a4d7ad9db1ad95a253": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "1522c3193610902d8493f9790a2755c11f21f26d",
+          "license": "GPL-3.0-or-later",
+          "manager": "apk",
+          "package": "bash",
+          "source": "bash",
+          "source_record": "alpine/main/bash/1522c3193610902d8493f9790a2755c11f21f26d",
+          "version": "5.3.9-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates-bundle",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "2437351bfa2aecb328f0b859f4a4987476ae31c9",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "jq",
+          "source": "jq",
+          "source_record": "alpine/main/jq/2437351bfa2aecb328f0b859f4a4987476ae31c9",
+          "version": "1.8.2-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "libncursesw",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "ncurses-terminfo-base",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "31082e89063dfb6b02af0b38c46af803a118137a",
+          "license": "BSD-2-Clause",
+          "manager": "apk",
+          "package": "oniguruma",
+          "source": "oniguruma",
+          "source_record": "alpine/main/oniguruma/31082e89063dfb6b02af0b38c46af803a118137a",
+          "version": "6.9.10-r0"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "a854c03acdac188901fb012f7acbee70a36e8041",
+          "license": "GPL-3.0-or-later",
+          "manager": "apk",
+          "package": "readline",
+          "source": "readline",
+          "source_record": "alpine/main/readline/a854c03acdac188901fb012f7acbee70a36e8041",
+          "version": "8.3.3-r1"
+        },
+        {
+          "arch": "x86_64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        }
+      ]
+    },
+    "amd64/sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "netbase",
+          "source_record": "debian/netbase/6.5",
+          "version": "6.5"
+        }
+      ]
+    },
+    "amd64/sha256:c36c4b61cfbac73652d6a28923cd773657fa593c6ba5634672941f33bd8b3656": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 2
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "tzdata",
+          "source_record": "debian/tzdata/2026b-0+deb12u1",
+          "version": "2026b-0+deb12u1"
+        }
+      ]
+    },
+    "amd64/sha256:c64afc05d6aa504221f2b3a42d3e06bd429728549eabbc7e24554150567d23ff": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/local-path-provisioner:v0.0.37",
+          "position": 1
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:ce54642ab56988d622c903ca9ca69735988afe2b901af6accf016fe0f8e32786": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 2
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:d557676654e572af3e3173c90e7874644207fda32cd87e9d3d66b5d7b98a7b21": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 5
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 4
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "media-types",
+          "source_record": "debian/media-types/13.0.0",
+          "version": "13.0.0"
+        }
+      ]
+    },
+    "amd64/sha256:d82bc7a76a838c9a4a6025192429c2fed58f73742ef1fb9c8bb7b995fc3b7213": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 6
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 9
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:e1089d61b200106053b1717881bf0c1c47551478f01569d9224d33cccf3e4692": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 3
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "media-types",
+          "source_record": "debian/media-types/10.0.0",
+          "version": "10.0.0"
+        }
+      ]
+    },
+    "amd64/sha256:ebddc55facdc6b1f7e0f30816a5fc7cc62f38abdf76c0a8b0a0ce52085754795": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 11
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 12
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "ca-certificates",
+          "source_record": "debian/ca-certificates/20250419+deb13u1",
+          "version": "20250419+deb13u1"
+        }
+      ]
+    },
+    "amd64/sha256:eee051d2b85e07d3ab27d3460ec1a017c5823ada4784a93b8706b345713ff3e5": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 3
+        }
+      ],
+      "packages": []
+    },
+    "amd64/sha256:efae86a3fb38e05e6e2584bc2f48534a0d82f8d9e9a4163d04885d5c65423105": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 9
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:06a5adc037cb29eb848ef05075fbe1c3b87bdf5af4df274d85d488c492683ec4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "apk-tools",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates-bundle",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "libapk",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libcrypto3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libssl3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "ssl_client",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "63faba7f731ad47f4cd60d3ff34ff1aadd49c091",
+          "license": "Public-Domain",
+          "manager": "apk",
+          "package": "tzdata",
+          "source": "tzdata",
+          "source_record": "alpine/main/tzdata/63faba7f731ad47f4cd60d3ff34ff1aadd49c091",
+          "version": "2026f-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "license": "Zlib",
+          "manager": "apk",
+          "package": "zlib",
+          "source": "zlib",
+          "source_record": "alpine/main/zlib/0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "version": "1.3.2-r1"
+        }
+      ]
+    },
+    "arm64/sha256:0783a66ae7492bb16937c7723c534e431404aa3ebbdcaaed65d264a95a266b9e": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 8
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:0f8b424aa0b96c1c388a5fd4d90735604459256336853082afb61733438872b5": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 4
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:1b41c436ebe62b29f6a86ea6dd950cb0a90aa65c8b18aeb2459dff15108a2a77": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-lb:v0.4.18",
+          "position": 2
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 5
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:2e4cf50eeb92ac3a7afe75e15d96a26dee99449f86b46c75b5d95f4418a5bca0": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "netbase",
+          "source_record": "debian/netbase/6.4",
+          "version": "6.4"
+        }
+      ]
+    },
+    "arm64/sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 7
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:3bac23fd90a78b873289fd768c51b3c9c3630055c9537b47fc45b731aec00b10": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 0
+        }
+      ],
+      "packages": [
+        {
+          "arch": "arm64",
+          "manager": "dpkg",
+          "package": "base-files",
+          "source_record": "debian/base-files/12.4+deb12u15",
+          "version": "12.4+deb12u15"
+        }
+      ]
+    },
+    "arm64/sha256:401d177fd1e8a1e0d7a48139788d026e9a2e919ccb122bedd110ac7cf351f53e": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 0
+        }
+      ],
+      "packages": [
+        {
+          "arch": "arm64",
+          "manager": "dpkg",
+          "package": "base-files",
+          "source_record": "debian/base-files/13.8+deb13u7",
+          "version": "13.8+deb13u7"
+        }
+      ]
+    },
+    "arm64/sha256:4d98d366db386d2301469ec1482b8df2a5b686f437a238049119ed05b187ea1b": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/local-path-provisioner:v0.0.37",
+          "position": 1
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 2
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 8
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:55d2dadd4bbc7132e31b89f47d8f7cc517cac013563328b707c933d42c4a2c07": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-busybox:1.38.0",
+          "position": 0
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:617b009a71d625ef77982b400cb9939dd5ed9809ebf50681a0520b7c08c0ca89": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 2
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "tzdata",
+          "source_record": "debian/tzdata/2026e-0+deb13u1",
+          "version": "2026e-0+deb13u1"
+        }
+      ]
+    },
+    "arm64/sha256:65a2b74ce313455a4df74c85a43caa23002a0d394485d9e6c5f5fe6b47f7d284": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/local-path-provisioner:v0.0.37",
+          "position": 0
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:68e4cd60e60fed4486d5b4b40b079e57781e828d93d80a7411e8760dcccfbbf7": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 7
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:6b72b81ed96620b324f40ade069bbd3fcee69d62182bb03681c3976b6909eec4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 10
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:6e6cfc6a1a74434af372e65794ce8d2437bb0b9d3f5b1ebcece7fb73e46928a4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 11
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "ca-certificates",
+          "source_record": "debian/ca-certificates/20250419~deb12u1",
+          "version": "20250419~deb12u1"
+        }
+      ]
+    },
+    "arm64/sha256:72b8d5ac5fdc5ca74bb19b179acbc198169b17296a683b9946c8e28455cd01cd": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-lb:v0.4.18",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "206e7b39f7884d62a174aba4d33a42454518c1c2",
+          "license": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "gmp",
+          "source": "gmp",
+          "source_record": "alpine/main/gmp/206e7b39f7884d62a174aba4d33a42454518c1c2",
+          "version": "6.3.0-r4"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "iptables",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "iptables-legacy",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "88919740865a31680e7f1c4cb568dfd7a87e9f08",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "jansson",
+          "source": "jansson",
+          "source_record": "alpine/main/jansson/88919740865a31680e7f1c4cb568dfd7a87e9f08",
+          "version": "2.15.0-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libip4tc",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libip6tc",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "fc95c59998285564fbcb0bfb2443898c62e10171",
+          "license": "LGPL-2.1-or-later",
+          "manager": "apk",
+          "package": "libmnl",
+          "source": "libmnl",
+          "source_record": "alpine/main/libmnl/fc95c59998285564fbcb0bfb2443898c62e10171",
+          "version": "1.0.5-r2"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "libncursesw",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "80fae26950fd406b1645cfa15aa6eba0b850ecef",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libnftnl",
+          "source": "libnftnl",
+          "source_record": "alpine/main/libnftnl/80fae26950fd406b1645cfa15aa6eba0b850ecef",
+          "version": "1.3.1-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "libxtables",
+          "source": "iptables",
+          "source_record": "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6",
+          "version": "1.8.13-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "ncurses-terminfo-base",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "e0326a8ae770e02742daadffe8a8e64d8290ce06",
+          "license": "GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "nftables",
+          "source": "nftables",
+          "source_record": "alpine/main/nftables/e0326a8ae770e02742daadffe8a8e64d8290ce06",
+          "version": "1.1.6-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "a854c03acdac188901fb012f7acbee70a36e8041",
+          "license": "GPL-3.0-or-later",
+          "manager": "apk",
+          "package": "readline",
+          "source": "readline",
+          "source_record": "alpine/main/readline/a854c03acdac188901fb012f7acbee70a36e8041",
+          "version": "8.3.3-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        }
+      ]
+    },
+    "arm64/sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 6
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:a99dd1dd5eaf3e2099256f1a75c8e4c02a1d3a81b8e2bfd1735b1dd166b68a12": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 3
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "tzdata-legacy",
+          "source": "tzdata",
+          "source_record": "debian/tzdata/2026e-0+deb13u1",
+          "version": "2026e-0+deb13u1"
+        }
+      ]
+    },
+    "arm64/sha256:adeef91cd99b6fb44996360bb92e057583557e7251eb5cc44f27d53754003276": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 13
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 10
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 0
+        },
+        {
+          "image": "docker.io/rancher/klipper-lb:v0.4.18",
+          "position": 0
+        },
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 0
+        }
+      ],
+      "packages": [
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "apk-tools",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates-bundle",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "libapk",
+          "source": "apk-tools",
+          "source_record": "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+          "version": "3.0.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libcrypto3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "license": "Apache-2.0",
+          "manager": "apk",
+          "package": "libssl3",
+          "source": "openssl",
+          "source_record": "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+          "version": "3.5.9-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "ssl_client",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "license": "Zlib",
+          "manager": "apk",
+          "package": "zlib",
+          "source": "zlib",
+          "source_record": "alpine/main/zlib/0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+          "version": "1.3.2-r1"
+        }
+      ]
+    },
+    "arm64/sha256:bd906aefe98de6341c9263a9d17f879bc95d31b4e97d9aa3c8d0e31d4dd7a8e3": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 2
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "netbase",
+          "source_record": "debian/netbase/6.5",
+          "version": "6.5"
+        }
+      ]
+    },
+    "arm64/sha256:c1ab580dd3cf0f67477b43eb1f63be8bb246bf31fe47f936012bb566f4e985a5": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 3
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:c36c4b61cfbac73652d6a28923cd773657fa593c6ba5634672941f33bd8b3656": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 2
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "tzdata",
+          "source_record": "debian/tzdata/2026b-0+deb12u1",
+          "version": "2026b-0+deb12u1"
+        }
+      ]
+    },
+    "arm64/sha256:ce589b43395636bbf4d7c2bb7c24e87f696b8190068da724bb4acf987e065372": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 12
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:d557676654e572af3e3173c90e7874644207fda32cd87e9d3d66b5d7b98a7b21": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 5
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 4
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "media-types",
+          "source_record": "debian/media-types/13.0.0",
+          "version": "13.0.0"
+        }
+      ]
+    },
+    "arm64/sha256:d82bc7a76a838c9a4a6025192429c2fed58f73742ef1fb9c8bb7b995fc3b7213": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 6
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:dad2ff6d5d422df7302165fdc1407a1cd4335b66b95c49e72b46b0f97d5c87bc": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 4
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 9
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:e1089d61b200106053b1717881bf0c1c47551478f01569d9224d33cccf3e4692": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 3
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "media-types",
+          "source_record": "debian/media-types/10.0.0",
+          "version": "10.0.0"
+        }
+      ]
+    },
+    "arm64/sha256:e1a671903e04622a721d3ff3c22662e175e9fa25aaaa0fadd6ad60f0cddf9ede": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-pause:3.10.2",
+          "position": 0
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:e54373a42d083352cc2aa8cfc6d8fe3145a134b001b69e10e772c5b564a49d39": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/klipper-helm:v0.14.0-build20261106",
+          "position": 1
+        }
+      ],
+      "packages": [
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "alpine-baselayout-data",
+          "source": "alpine-baselayout",
+          "source_record": "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f",
+          "version": "3.7.2-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-keys",
+          "source": "alpine-keys",
+          "source_record": "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+          "version": "2.6-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "alpine-release",
+          "source": "alpine-base",
+          "source_record": "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc",
+          "version": "3.24.4-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "1522c3193610902d8493f9790a2755c11f21f26d",
+          "license": "GPL-3.0-or-later",
+          "manager": "apk",
+          "package": "bash",
+          "source": "bash",
+          "source_record": "alpine/main/bash/1522c3193610902d8493f9790a2755c11f21f26d",
+          "version": "5.3.9-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "busybox-binsh",
+          "source": "busybox",
+          "source_record": "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+          "version": "1.37.0-r31"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "license": "MPL-2.0 AND MIT",
+          "manager": "apk",
+          "package": "ca-certificates-bundle",
+          "source": "ca-certificates",
+          "source_record": "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+          "version": "20261020-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "2437351bfa2aecb328f0b859f4a4987476ae31c9",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "jq",
+          "source": "jq",
+          "source_record": "alpine/main/jq/2437351bfa2aecb328f0b859f4a4987476ae31c9",
+          "version": "1.8.2-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "libncursesw",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT",
+          "manager": "apk",
+          "package": "musl",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "manager": "apk",
+          "package": "musl-utils",
+          "source": "musl",
+          "source_record": "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+          "version": "1.2.6-r3"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "license": "X11",
+          "manager": "apk",
+          "package": "ncurses-terminfo-base",
+          "source": "ncurses",
+          "source_record": "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e",
+          "version": "6.6_p20260516-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "31082e89063dfb6b02af0b38c46af803a118137a",
+          "license": "BSD-2-Clause",
+          "manager": "apk",
+          "package": "oniguruma",
+          "source": "oniguruma",
+          "source_record": "alpine/main/oniguruma/31082e89063dfb6b02af0b38c46af803a118137a",
+          "version": "6.9.10-r0"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "a854c03acdac188901fb012f7acbee70a36e8041",
+          "license": "GPL-3.0-or-later",
+          "manager": "apk",
+          "package": "readline",
+          "source": "readline",
+          "source_record": "alpine/main/readline/a854c03acdac188901fb012f7acbee70a36e8041",
+          "version": "8.3.3-r1"
+        },
+        {
+          "arch": "aarch64",
+          "commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "license": "GPL-2.0-only",
+          "manager": "apk",
+          "package": "scanelf",
+          "source": "pax-utils",
+          "source_record": "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+          "version": "1.3.9-r1"
+        }
+      ]
+    },
+    "arm64/sha256:ebddc55facdc6b1f7e0f30816a5fc7cc62f38abdf76c0a8b0a0ce52085754795": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 11
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-metrics-server:v0.9.1",
+          "position": 12
+        }
+      ],
+      "packages": [
+        {
+          "arch": "all",
+          "manager": "dpkg",
+          "package": "ca-certificates",
+          "source_record": "debian/ca-certificates/20250419+deb13u1",
+          "version": "20250419+deb13u1"
+        }
+      ]
+    },
+    "arm64/sha256:efae86a3fb38e05e6e2584bc2f48534a0d82f8d9e9a4163d04885d5c65423105": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-coredns-coredns:1.15.0",
+          "position": 9
+        }
+      ],
+      "packages": []
+    },
+    "arm64/sha256:f8bbf7bd513196008c6e6985833320b0fb441089ea313721bd762404a82478c4": {
+      "occurrences": [
+        {
+          "image": "docker.io/rancher/mirrored-library-traefik:3.7.19",
+          "position": 3
+        }
+      ],
+      "packages": []
+    }
+  },
+  "reports": {
+    "amd64": {
+      "archive_sha256": "a6b64d13f6fefd1d8580bf8e287771d46c96136031190982d13ba44aada0634d",
+      "image_list_sha256": "106263b6696161a5bbc53bf2bca6d3e8c211a8af3aa185544ca643111d6cd85f",
+      "release": "v1.35.11+k3s1",
+      "sha256": "3a14476f0a736bb8255ccecf965d52638c89feb3718fe309c000256e3ae84136"
+    },
+    "arm64": {
+      "archive_sha256": "c0ddd11f4fca0dfa9962597f5501abb6569c1ebb4bc779fb8abf3e109b4e4dac",
+      "image_list_sha256": "106263b6696161a5bbc53bf2bca6d3e8c211a8af3aa185544ca643111d6cd85f",
+      "release": "v1.35.11+k3s1",
+      "sha256": "69e0fc051494e873f59457d0a5aa8e71caa598ab515816bcb6fddd6c7dbff057"
+    }
+  },
+  "sources": {
+    "alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc": {
+      "archive": "recipes/main/alpine-base-105b835acd9971b9770fb61f5a1ddcc133c180dc.tar.gz",
+      "directory": "aports-105b835acd9971b9770fb61f5a1ddcc133c180dc-105b835acd9971b9770fb61f5a1ddcc133c180dc-main-alpine-base/main/alpine-base/",
+      "inputs": {},
+      "network_build": false,
+      "notices": {},
+      "recipe_version": "3.24.4-r0"
+    },
+    "alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f": {
+      "archive": "recipes/main/alpine-baselayout-60a7585bbab2fa0f762504eb617dbca90216e31f.tar.gz",
+      "directory": "aports-60a7585bbab2fa0f762504eb617dbca90216e31f-60a7585bbab2fa0f762504eb617dbca90216e31f-main-alpine-baselayout/main/alpine-baselayout/",
+      "inputs": {
+        "20locale.sh": "recipe",
+        "aliases.conf": "recipe",
+        "blacklist.conf": "recipe",
+        "color_prompt.sh.disabled": "recipe",
+        "crontab": "recipe",
+        "group": "recipe",
+        "hier.7": "recipe",
+        "i386.conf": "recipe",
+        "inittab": "recipe",
+        "passwd": "recipe",
+        "profile": "recipe",
+        "protocols-6.4": "distfiles/v3.24/protocols-6.4",
+        "services-6.4": "distfiles/v3.24/services-6.4",
+        "usr_merge_nag.sh": "recipe"
+      },
+      "network_build": false,
+      "notices": {
+        "protocols-6.4": null,
+        "services-6.4": null
+      },
+      "recipe_version": "3.7.2-r1"
+    },
+    "alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0": {
+      "archive": "recipes/main/alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "directory": "aports-b9f23becced4d7b3ccc0fa0f28530243ccd314a0-b9f23becced4d7b3ccc0fa0f28530243ccd314a0-main-alpine-keys/main/alpine-keys/",
+      "inputs": {
+        "alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub": "recipe",
+        "alpine-devel@lists.alpinelinux.org-66ba20fe.rsa.pub": "recipe"
+      },
+      "network_build": false,
+      "notices": {},
+      "recipe_version": "2.6-r0"
+    },
+    "alpine/main/apk-tools/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0": {
+      "archive": "recipes/main/apk-tools-13685e8f2cf1c103cbba2fb9efcfcf19f4918df0.tar.gz",
+      "directory": "aports-13685e8f2cf1c103cbba2fb9efcfcf19f4918df0-13685e8f2cf1c103cbba2fb9efcfcf19f4918df0-main-apk-tools/main/apk-tools/",
+      "inputs": {
+        "apk-tools-v3.0.9.tar.gz": "distfiles/v3.24/apk-tools-v3.0.9.tar.gz",
+        "repo-hash-sha1.patch": "recipe"
+      },
+      "network_build": false,
+      "notices": {
+        "apk-tools-v3.0.9.tar.gz": {
+          "apk-tools-v3.0.9/LICENSE": "b3c87315aae4c9f276c37168f2655dd8bd990544d7a0bbfb929664155c7ab257"
+        }
+      },
+      "recipe_version": "3.0.9-r0"
+    },
+    "alpine/main/bash/1522c3193610902d8493f9790a2755c11f21f26d": {
+      "archive": "recipes/main/bash-1522c3193610902d8493f9790a2755c11f21f26d.tar.gz",
+      "directory": "aports-1522c3193610902d8493f9790a2755c11f21f26d-1522c3193610902d8493f9790a2755c11f21f26d-main-bash/main/bash/",
+      "inputs": {
+        "bash-5.3-1.tar.gz": "distfiles/v3.24/bash-5.3-1.tar.gz",
+        "bash-noinfo.patch": "recipe",
+        "bash53-001": "distfiles/v3.24/bash53-001",
+        "bash53-002": "distfiles/v3.24/bash53-002",
+        "bash53-003": "distfiles/v3.24/bash53-003",
+        "bash53-004": "distfiles/v3.24/bash53-004",
+        "bash53-005": "distfiles/v3.24/bash53-005",
+        "bash53-006": "distfiles/v3.24/bash53-006",
+        "bash53-007": "distfiles/v3.24/bash53-007",
+        "bash53-008": "distfiles/v3.24/bash53-008",
+        "bash53-009": "distfiles/v3.24/bash53-009",
+        "bashrc": "recipe",
+        "profile-bashrc.sh": "recipe"
+      },
+      "network_build": false,
+      "notices": {
+        "bash-5.3-1.tar.gz": {
+          "bash-5.3/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "bash-5.3/examples/shellmath/LICENSE": "5908bd3b6f430bffa4f8a20290eebdd933b62e2213908b83da1230355f3e9c1a",
+          "bash-5.3/lib/readline/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "bash-5.3/tests/COPYRIGHT": "e649815d1b6becdc545dda87c91f1b65497ddf6461240b904b2d8511a63476fb"
+        },
+        "bash53-001": null,
+        "bash53-002": null,
+        "bash53-003": null,
+        "bash53-004": null,
+        "bash53-005": null,
+        "bash53-006": null,
+        "bash53-007": null,
+        "bash53-008": null,
+        "bash53-009": null
+      },
+      "recipe_version": "5.3.9-r1"
+    },
+    "alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19": {
+      "archive": "recipes/main/busybox-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz",
+      "directory": "aports-c3ef5d10e6ef6528852c51f0564963e2f8c1be19-c3ef5d10e6ef6528852c51f0564963e2f8c1be19-main-busybox/main/busybox/",
+      "inputs": {
+        "0001-awk-fix-handling-of-literal-backslashes-in-replaceme.patch": "recipe",
+        "0001-blkdiscard-ship-link-to-sbin-instead-of-usr-bin.patch": "recipe",
+        "0001-hexdump-fix-regression-with-n4-e-u.patch": "recipe",
+        "0001-init-add-support-for-separate-reboot-action.patch": "recipe",
+        "0001-mount-fix-parsing-proc-mounts-with-long-lines.patch": "recipe",
+        "0001-netstat-sanitize-process-names.patch": "recipe",
+        "0001-tar-fix-16018-masking-of-potentially-malicious-tar-cpio-content.patch": "recipe",
+        "0001-tar-fix-TOCTOU-symlink-race-condition.patch": "recipe",
+        "0001-tunctl-fix-segfault-on-ioctl-failure.patch": "recipe",
+        "0001-wget-add-header-Accept.patch": "recipe",
+        "0002-adduser-default-to-sbin-nologin-as-shell-for-system-.patch": "recipe",
+        "0003-ash-add-built-in-BB_ASH_VERSION-variable.patch": "recipe",
+        "0004-Avoid-redefined-warnings-when-buiding-with-utmps.patch": "recipe",
+        "0005-libbb-sockaddr2str-ensure-only-printable-characters-.patch": "recipe",
+        "0006-modinfo-add-k-option-for-kernel-version.patch": "recipe",
+        "0007-nologin-Install-applet-to-sbin-instead-of-usr-sbin.patch": "recipe",
+        "0008-pgrep-add-support-for-matching-against-UID-and-RUID.patch": "recipe",
+        "0009-properly-fix-wget-https-support.patch": "recipe",
+        "0010-fsck-resolve-LABEL-.-UUID-.-spec-to-device.patch": "recipe",
+        "0011-nslookup-sanitize-all-printed-strings-with-printable.patch": "recipe",
+        "0012-ash-exec-busybox.static.patch": "recipe",
+        "0013-app-location-for-cpio-vi-and-lspci.patch": "recipe",
+        "0014-udhcpc-set-default-discover-retries-to-5.patch": "recipe",
+        "0015-ping-make-ping-work-without-root-privileges.patch": "recipe",
+        "0016-fbsplash-support-console-switching.patch": "recipe",
+        "0017-fbsplash-support-image-and-bar-alignment-and-positio.patch": "recipe",
+        "0018-depmod-support-generating-kmod-binary-index-files.patch": "recipe",
+        "0019-Add-flag-for-not-following-symlinks-when-recursing.patch": "recipe",
+        "0020-udhcpc-Don-t-background-if-n-is-given.patch": "recipe",
+        "0021-tests-fix-tarball-creation.patch": "recipe",
+        "0022-tests-musl-doesn-t-seem-to-recognize-UTC0-as-a-timez.patch": "recipe",
+        "0023-Hackfix-to-disable-HW-acceleration-for-MD5-SHA1-on-x.patch": "recipe",
+        "0024-umount-Implement-O-option-to-unmount-by-mount-option.patch": "recipe",
+        "0025-find-fix-xdev-depth-and-delete.patch": "recipe",
+        "0026-awk.c-fix-CVE-2023-42366-bug-15874.patch": "recipe",
+        "0027-awk-Mark-test-for-handling-of-start-of-word-pattern-.patch": "recipe",
+        "0028-od-Skip-od-B-on-big-endian.patch": "recipe",
+        "0029-ash-reject-unknown-long-options.patch": "recipe",
+        "0030-hexdump-Skip-a-single-test-on-big-endian-systems.patch": "recipe",
+        "0031-syslogd-fix-wrong-OPT_locallog-flag-detection.patch": "recipe",
+        "0032-lineedit-fix-some-tab-completions-written-to-stdout.patch": "recipe",
+        "0033-lineedit-use-stdout-for-shell-history-builtin.patch": "recipe",
+        "0034-adduser-remove-preconfigured-GECOS-full-name-field.patch": "recipe",
+        "0035-cpio-map-F-to-file-long-option.patch": "recipe",
+        "acpid-poweroff.sh": "recipe",
+        "acpid.initd": "recipe",
+        "acpid.logrotate": "recipe",
+        "bbsuid.c": "recipe",
+        "busybox-1.37.0.tar.bz2": "distfiles/v3.24/busybox-1.37.0.tar.bz2",
+        "busyboxconfig": "recipe",
+        "busyboxconfig-extras": "recipe",
+        "crond.confd": "recipe",
+        "crond.initd": "recipe",
+        "dad.if-up": "recipe",
+        "default.script": "recipe",
+        "dnsd.initd": "recipe",
+        "httpd.initd": "recipe",
+        "inetd.initd": "recipe",
+        "klogd.confd": "recipe",
+        "klogd.initd": "recipe",
+        "loadkmap.confd": "recipe",
+        "loadkmap.initd": "recipe",
+        "mdev.initd": "recipe",
+        "ntpd.confd": "recipe",
+        "ntpd.initd": "recipe",
+        "rdate.confd": "recipe",
+        "rdate.initd": "recipe",
+        "securetty": "recipe",
+        "ssl_client.c": "recipe",
+        "syslog.confd": "recipe",
+        "syslog.initd": "recipe",
+        "udhcpc.conf": "recipe",
+        "udhcpd.initd": "recipe",
+        "watchdog.confd": "recipe",
+        "watchdog.initd": "recipe"
+      },
+      "network_build": true,
+      "notices": {
+        "busybox-1.37.0.tar.bz2": {
+          "busybox-1.37.0/LICENSE": "bbfc9843646d483c334664f651c208b9839626891d8f17604db2146962f43548",
+          "busybox-1.37.0/archival/libarchive/bz/LICENSE": "b5a136ed67798e51fe2e0ca0b2a21cb01b904ff0c9f7d563a6292e276607e58f"
+        }
+      },
+      "recipe_version": "1.37.0-r31"
+    },
+    "alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da": {
+      "archive": "recipes/main/ca-certificates-e78f5987166c6ffbe23f6472e2e8f040298fe2da.tar.gz",
+      "directory": "aports-e78f5987166c6ffbe23f6472e2e8f040298fe2da-e78f5987166c6ffbe23f6472e2e8f040298fe2da-main-ca-certificates/main/ca-certificates/",
+      "inputs": {
+        "ca-certificates-20261020.tar.bz2": "distfiles/v3.24/ca-certificates-20261020.tar.bz2"
+      },
+      "network_build": false,
+      "notices": {
+        "ca-certificates-20261020.tar.bz2": {}
+      },
+      "recipe_version": "20261020-r0"
+    },
+    "alpine/main/gmp/206e7b39f7884d62a174aba4d33a42454518c1c2": {
+      "archive": "recipes/main/gmp-206e7b39f7884d62a174aba4d33a42454518c1c2.tar.gz",
+      "directory": "aports-206e7b39f7884d62a174aba4d33a42454518c1c2-206e7b39f7884d62a174aba4d33a42454518c1c2-main-gmp/main/gmp/",
+      "inputs": {
+        "gcc15.patch": "recipe",
+        "gmp-6.3.0.tar.xz": "distfiles/v3.24/gmp-6.3.0.tar.xz"
+      },
+      "network_build": false,
+      "notices": {
+        "gmp-6.3.0.tar.xz": {
+          "gmp-6.3.0/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "gmp-6.3.0/COPYING.LESSERv3": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c"
+        }
+      },
+      "recipe_version": "6.3.0-r4"
+    },
+    "alpine/main/iptables/8848fb97f5ec1aa887b836cf412d88eaabe312b6": {
+      "archive": "recipes/main/iptables-8848fb97f5ec1aa887b836cf412d88eaabe312b6.tar.gz",
+      "directory": "aports-8848fb97f5ec1aa887b836cf412d88eaabe312b6-8848fb97f5ec1aa887b836cf412d88eaabe312b6-main-iptables/main/iptables/",
+      "inputs": {
+        "ebtables.confd": "recipe",
+        "ebtables.initd": "recipe",
+        "ip6tables.confd": "recipe",
+        "iptables-1.8.13.tar.xz": "distfiles/v3.24/iptables-1.8.13.tar.xz",
+        "iptables.confd": "recipe",
+        "iptables.initd": "recipe",
+        "use-sh-iptables-apply.patch": "recipe"
+      },
+      "network_build": false,
+      "notices": {
+        "iptables-1.8.13.tar.xz": {
+          "iptables-1.8.13/COPYING": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        }
+      },
+      "recipe_version": "1.8.13-r0"
+    },
+    "alpine/main/jansson/88919740865a31680e7f1c4cb568dfd7a87e9f08": {
+      "archive": "recipes/main/jansson-88919740865a31680e7f1c4cb568dfd7a87e9f08.tar.gz",
+      "directory": "aports-88919740865a31680e7f1c4cb568dfd7a87e9f08-88919740865a31680e7f1c4cb568dfd7a87e9f08-main-jansson/main/jansson/",
+      "inputs": {
+        "jansson-2.15.0.tar.gz": "distfiles/v3.24/jansson-2.15.0.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "jansson-2.15.0.tar.gz": {
+          "jansson-2.15.0/LICENSE": "150d90904cd8de73609bb177b42edd3867b07b4b7b786dbba319f30de39fcda2"
+        }
+      },
+      "recipe_version": "2.15.0-r0"
+    },
+    "alpine/main/jq/2437351bfa2aecb328f0b859f4a4987476ae31c9": {
+      "archive": "recipes/main/jq-2437351bfa2aecb328f0b859f4a4987476ae31c9.tar.gz",
+      "directory": "aports-2437351bfa2aecb328f0b859f4a4987476ae31c9-2437351bfa2aecb328f0b859f4a4987476ae31c9-main-jq/main/jq/",
+      "inputs": {
+        "jq-1.8.2.tar.gz": "distfiles/v3.24/jq-1.8.2.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "jq-1.8.2.tar.gz": {
+          "jq-1.8.2/COPYING": "ad2b4a266b2268939c1446979759706077421cf906a203aa188c6f396e8cfd74",
+          "jq-1.8.2/vendor/oniguruma/COPYING": "70ba5469ea0bab6e18a32d7009068f996503168d27be57747e08da34337ff26f"
+        }
+      },
+      "recipe_version": "1.8.2-r0"
+    },
+    "alpine/main/libmnl/fc95c59998285564fbcb0bfb2443898c62e10171": {
+      "archive": "recipes/main/libmnl-fc95c59998285564fbcb0bfb2443898c62e10171.tar.gz",
+      "directory": "aports-fc95c59998285564fbcb0bfb2443898c62e10171-fc95c59998285564fbcb0bfb2443898c62e10171-main-libmnl/main/libmnl/",
+      "inputs": {
+        "libmnl-1.0.5.tar.bz2": "distfiles/v3.24/libmnl-1.0.5.tar.bz2",
+        "musl-fix-headers.patch": "recipe"
+      },
+      "network_build": false,
+      "notices": {
+        "libmnl-1.0.5.tar.bz2": {
+          "libmnl-1.0.5/COPYING": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+        }
+      },
+      "recipe_version": "1.0.5-r2"
+    },
+    "alpine/main/libnftnl/80fae26950fd406b1645cfa15aa6eba0b850ecef": {
+      "archive": "recipes/main/libnftnl-80fae26950fd406b1645cfa15aa6eba0b850ecef.tar.gz",
+      "directory": "aports-80fae26950fd406b1645cfa15aa6eba0b850ecef-80fae26950fd406b1645cfa15aa6eba0b850ecef-main-libnftnl/main/libnftnl/",
+      "inputs": {
+        "libnftnl-1.3.1.tar.xz": "distfiles/v3.24/libnftnl-1.3.1.tar.xz"
+      },
+      "network_build": false,
+      "notices": {
+        "libnftnl-1.3.1.tar.xz": {
+          "libnftnl-1.3.1/COPYING": "98193898c663001eff2fdcfb676e210c13042bc1a05e8d570c363efa396f8e24"
+        }
+      },
+      "recipe_version": "1.3.1-r0"
+    },
+    "alpine/main/musl/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e": {
+      "archive": "recipes/main/musl-8f79d39391b46d6dbf1800fb68b8212a21d5ee2e.tar.gz",
+      "directory": "aports-8f79d39391b46d6dbf1800fb68b8212a21d5ee2e-8f79d39391b46d6dbf1800fb68b8212a21d5ee2e-main-musl/main/musl/",
+      "inputs": {
+        "0001-add-stub-for-pthread_mutexattr_setprioceiling.patch": "recipe",
+        "CVE-2026-107891.patch": "recipe",
+        "CVE-2026-40200.patch": "recipe",
+        "CVE-2026-6042.patch": "recipe",
+        "__stack_chk_fail_local.c": "recipe",
+        "fix-loongarch64-zero-len-extcontext.patch": "recipe",
+        "getconf.c": "recipe",
+        "getent.c": "recipe",
+        "handle-aux-at_base.patch": "recipe",
+        "iconv.c": "recipe",
+        "ldconfig": "recipe",
+        "musl-1.2.6.tar.gz": "distfiles/v3.24/musl-1.2.6.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "musl-1.2.6.tar.gz": {
+          "musl-1.2.6/COPYRIGHT": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b"
+        }
+      },
+      "recipe_version": "1.2.6-r3"
+    },
+    "alpine/main/ncurses/2cee8a7328d061418336ad327b512d96bcd7bc5e": {
+      "archive": "recipes/main/ncurses-2cee8a7328d061418336ad327b512d96bcd7bc5e.tar.gz",
+      "directory": "aports-2cee8a7328d061418336ad327b512d96bcd7bc5e-2cee8a7328d061418336ad327b512d96bcd7bc5e-main-ncurses/main/ncurses/",
+      "inputs": {
+        "cleanup-pkgconfig-ldflags.patch": "recipe",
+        "ncurses-6.6-20260516.tgz": "distfiles/v3.24/ncurses-6.6-20260516.tgz"
+      },
+      "network_build": false,
+      "notices": {
+        "ncurses-6.6-20260516.tgz": {
+          "ncurses-6.6-20260516/Ada95/package/debian/copyright": "84c16ad7e959cf47be61cbe541736a0d99f8c2b6f16cf0e301b75ce7059cbd4c",
+          "ncurses-6.6-20260516/COPYING": "a85ca5bef8ce71f013bc5f4306c681881b248450f3b63722589891f0b69ea52d",
+          "ncurses-6.6-20260516/package/debian-mingw/copyright": "06ec2240345d458b57ccac0a9a608f3decb0764f4e4eae63156a3b95ba73c813",
+          "ncurses-6.6-20260516/package/debian-mingw64/copyright": "06ec2240345d458b57ccac0a9a608f3decb0764f4e4eae63156a3b95ba73c813",
+          "ncurses-6.6-20260516/package/debian/copyright": "06ec2240345d458b57ccac0a9a608f3decb0764f4e4eae63156a3b95ba73c813",
+          "ncurses-6.6-20260516/test/package/debian-mingw/copyright": "b541099ff7201d84f42a7bce043b186080d3029c4161a4690d27b28ab61dabdb",
+          "ncurses-6.6-20260516/test/package/debian-mingw64/copyright": "b541099ff7201d84f42a7bce043b186080d3029c4161a4690d27b28ab61dabdb",
+          "ncurses-6.6-20260516/test/package/debian/copyright": "b541099ff7201d84f42a7bce043b186080d3029c4161a4690d27b28ab61dabdb"
+        }
+      },
+      "recipe_version": "6.6_p20260516-r0"
+    },
+    "alpine/main/nftables/e0326a8ae770e02742daadffe8a8e64d8290ce06": {
+      "archive": "recipes/main/nftables-e0326a8ae770e02742daadffe8a8e64d8290ce06.tar.gz",
+      "directory": "aports-e0326a8ae770e02742daadffe8a8e64d8290ce06-e0326a8ae770e02742daadffe8a8e64d8290ce06-main-nftables/main/nftables/",
+      "inputs": {
+        "nftables-1.1.6.tar.xz": "distfiles/v3.24/nftables-1.1.6.tar.xz",
+        "nftables.confd": "recipe",
+        "nftables.initd": "recipe",
+        "nftables.nft": "recipe",
+        "systemd-service-etc-nftables-nft.patch": "recipe"
+      },
+      "network_build": false,
+      "notices": {
+        "nftables-1.1.6.tar.xz": {
+          "nftables-1.1.6/COPYING": "4ee1e51baf5f3166712fa0c3e01338c7257e50ddef245d28bb14ad68f6070ba5"
+        }
+      },
+      "recipe_version": "1.1.6-r1"
+    },
+    "alpine/main/oniguruma/31082e89063dfb6b02af0b38c46af803a118137a": {
+      "archive": "recipes/main/oniguruma-31082e89063dfb6b02af0b38c46af803a118137a.tar.gz",
+      "directory": "aports-31082e89063dfb6b02af0b38c46af803a118137a-31082e89063dfb6b02af0b38c46af803a118137a-main-oniguruma/main/oniguruma/",
+      "inputs": {
+        "oniguruma-6.9.10.tar.gz": "distfiles/v3.24/oniguruma-6.9.10.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "oniguruma-6.9.10.tar.gz": {
+          "oniguruma-6.9.10/COPYING": "70ba5469ea0bab6e18a32d7009068f996503168d27be57747e08da34337ff26f"
+        }
+      },
+      "recipe_version": "6.9.10-r0"
+    },
+    "alpine/main/openssl/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e": {
+      "archive": "recipes/main/openssl-29b9ec24b1b5b39aeef51fa2a044210e2ec5258e.tar.gz",
+      "directory": "aports-29b9ec24b1b5b39aeef51fa2a044210e2ec5258e-29b9ec24b1b5b39aeef51fa2a044210e2ec5258e-main-openssl/main/openssl/",
+      "inputs": {
+        "auxv.patch": "recipe",
+        "openssl-3.5.9.tar.gz": "distfiles/v3.24/openssl-3.5.9.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "openssl-3.5.9.tar.gz": {
+          "openssl-3.5.9/LICENSE.txt": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+          "openssl-3.5.9/external/perl/Text-Template-1.56/LICENSE": "9837f05336ef3cbacb6a96e1672a0426d81ad01191f214b8d48e22ca62338181",
+          "openssl-3.5.9/util/perl/OpenSSL/copyright.pm": "04213b69dbebc8ba0dd8a6216af1d9422f9b63619c1cf2f1d8aa107b83bbb608"
+        }
+      },
+      "recipe_version": "3.5.9-r0"
+    },
+    "alpine/main/pax-utils/c61801eeacb3ffcd9c2025b09e402153bb93fb39": {
+      "archive": "recipes/main/pax-utils-c61801eeacb3ffcd9c2025b09e402153bb93fb39.tar.gz",
+      "directory": "aports-c61801eeacb3ffcd9c2025b09e402153bb93fb39-c61801eeacb3ffcd9c2025b09e402153bb93fb39-main-pax-utils/main/pax-utils/",
+      "inputs": {
+        "pax-utils-1.3.9.tar.xz": "distfiles/v3.24/pax-utils-1.3.9.tar.xz"
+      },
+      "network_build": false,
+      "notices": {
+        "pax-utils-1.3.9.tar.xz": {
+          "pax-utils-1.3.9/COPYING": "e6d6a009505e345fe949e1310334fcb0747f28dae2856759de102ab66b722cb4"
+        }
+      },
+      "recipe_version": "1.3.9-r1"
+    },
+    "alpine/main/readline/a854c03acdac188901fb012f7acbee70a36e8041": {
+      "archive": "recipes/main/readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "directory": "aports-a854c03acdac188901fb012f7acbee70a36e8041-a854c03acdac188901fb012f7acbee70a36e8041-main-readline/main/readline/",
+      "inputs": {
+        "fix-ncurses-underlinking.patch": "recipe",
+        "inputrc": "recipe",
+        "readline-8.3.tar.gz": "distfiles/v3.24/readline-8.3.tar.gz",
+        "readline83-001.patch": "distfiles/v3.24/readline83-001.patch",
+        "readline83-002.patch": "distfiles/v3.24/readline83-002.patch",
+        "readline83-003.patch": "distfiles/v3.24/readline83-003.patch"
+      },
+      "network_build": false,
+      "notices": {
+        "readline-8.3.tar.gz": {
+          "readline-8.3/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        "readline83-001.patch": null,
+        "readline83-002.patch": null,
+        "readline83-003.patch": null
+      },
+      "recipe_version": "8.3.3-r1"
+    },
+    "alpine/main/tzdata/63faba7f731ad47f4cd60d3ff34ff1aadd49c091": {
+      "archive": "recipes/main/tzdata-63faba7f731ad47f4cd60d3ff34ff1aadd49c091.tar.gz",
+      "directory": "aports-63faba7f731ad47f4cd60d3ff34ff1aadd49c091-63faba7f731ad47f4cd60d3ff34ff1aadd49c091-main-tzdata/main/tzdata/",
+      "inputs": {
+        "0001-posixtz-ensure-the-file-offset-we-pass-to-lseek-is-o.patch": "recipe",
+        "0002-fix-implicit-declaration-warnings-by-including-strin.patch": "recipe",
+        "posixtz-0.5.tar.xz": "distfiles/v3.24/posixtz-0.5.tar.xz",
+        "tzcode2026f.tar.gz": "distfiles/v3.24/tzcode2026f.tar.gz",
+        "tzdata2026f.tar.gz": "distfiles/v3.24/tzdata2026f.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "posixtz-0.5.tar.xz": {},
+        "tzcode2026f.tar.gz": {
+          "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf"
+        },
+        "tzdata2026f.tar.gz": {
+          "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf"
+        }
+      },
+      "recipe_version": "2026f-r0"
+    },
+    "alpine/main/zlib/0afa2da0e8c8051c6f8f64a7a388e5a259904245": {
+      "archive": "recipes/main/zlib-0afa2da0e8c8051c6f8f64a7a388e5a259904245.tar.gz",
+      "directory": "aports-0afa2da0e8c8051c6f8f64a7a388e5a259904245-0afa2da0e8c8051c6f8f64a7a388e5a259904245-main-zlib/main/zlib/",
+      "inputs": {
+        "CVE-2026-85091.patch": "recipe",
+        "zlib-1.3.2.tar.gz": "distfiles/v3.24/zlib-1.3.2.tar.gz"
+      },
+      "network_build": false,
+      "notices": {
+        "zlib-1.3.2.tar.gz": {
+          "zlib-1.3.2/LICENSE": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+          "zlib-1.3.2/contrib/dotzlib/LICENSE_1_0.txt": "36266a8fd073568394cb81cdb2b124f7fdae2c64c1a7ed09db34b4d22efa2951",
+          "zlib-1.3.2/contrib/minizip/LICENSE.Info-Zip": "fc686023047ce5ce3a18a9b8a777156f0e475929d3de06bac279f3c025d2b2ca"
+        }
+      },
+      "recipe_version": "1.3.2-r1"
+    },
+    "debian/base-files/12.4+deb12u15": {
+      "dsc": "debian/base-files_12.4+deb12u15/base-files_12.4+deb12u15.dsc",
+      "inputs": {
+        "base-files_12.4+deb12u15.tar.xz": "debian/base-files_12.4+deb12u15/base-files_12.4+deb12u15.tar.xz"
+      },
+      "notices": {
+        "base-files_12.4+deb12u15.tar.xz": {
+          "base-files-12.4+deb12u15/debian/copyright": "fd7e4aae7e7b05f217bcf2d02322825c360e66c52c4c2f1b28d784d6297a1c23",
+          "base-files-12.4+deb12u15/licenses/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "base-files-12.4+deb12u15/licenses/Artistic": "b7fd9b73ea99602016a326e0b62e6646060d18febdd065ceca8bb482208c3d88",
+          "base-files-12.4+deb12u15/licenses/BSD": "5d588eb3b157d52112afea935c88a7ff9efddc1e2d95a42c25d3b96ad9055008",
+          "base-files-12.4+deb12u15/licenses/CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "base-files-12.4+deb12u15/licenses/GFDL-1.2": "d8e94ae5fdb5433fcae2961aeb1a8cf17174d6f4a0465d24bf37dd8a038bd439",
+          "base-files-12.4+deb12u15/licenses/GFDL-1.3": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4",
+          "base-files-12.4+deb12u15/licenses/GPL-1": "d77d235e41d54594865151f4751e835c5a82322b0e87ace266567c3391a4b912",
+          "base-files-12.4+deb12u15/licenses/GPL-2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+          "base-files-12.4+deb12u15/licenses/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "base-files-12.4+deb12u15/licenses/LGPL-2": "681e386e44a19d7d0674b4320272c90e66b6610b741e7e6305f8219c42e85366",
+          "base-files-12.4+deb12u15/licenses/LGPL-2.1": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+          "base-files-12.4+deb12u15/licenses/LGPL-3": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+          "base-files-12.4+deb12u15/licenses/MPL-1.1": "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469",
+          "base-files-12.4+deb12u15/licenses/MPL-2.0": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+        }
+      }
+    },
+    "debian/base-files/13.8+deb13u7": {
+      "dsc": "debian/base-files_13.8+deb13u7/base-files_13.8+deb13u7.dsc",
+      "inputs": {
+        "base-files_13.8+deb13u7.tar.xz": "debian/base-files_13.8+deb13u7/base-files_13.8+deb13u7.tar.xz"
+      },
+      "notices": {
+        "base-files_13.8+deb13u7.tar.xz": {
+          "base-files/debian/copyright": "c84c664bce3a83eaa327bb9e354c0df588bc535b5e95474aab7ca3cce74937cd",
+          "base-files/licenses/AGPL-3.0": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+          "base-files/licenses/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "base-files/licenses/Artistic": "dd90d4f42e4dcadf5a7c09eea0189d93c7b37ae560c91f0f6d5233ed3b9292a2",
+          "base-files/licenses/Artistic-2.0": "5c29658b80a9cbb016dfe238ece8b86b5e63761355df8b872126d35bebce4303",
+          "base-files/licenses/BSD": "5d588eb3b157d52112afea935c88a7ff9efddc1e2d95a42c25d3b96ad9055008",
+          "base-files/licenses/BSL-1.0": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+          "base-files/licenses/CC-BY-3.0": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+          "base-files/licenses/CC-BY-4.0": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+          "base-files/licenses/CC-BY-SA-3.0": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+          "base-files/licenses/CC-BY-SA-4.0": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+          "base-files/licenses/CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "base-files/licenses/GFDL-1.1": "1040f0fffcf5a73398512aaa3f7cf89b7e4bb8feb13c661ad71184e015c7fcb6",
+          "base-files/licenses/GFDL-1.2": "2652c22ba086f92e55ae4a9f9c890ad4766ffd7814a73d318e22a597edf857a4",
+          "base-files/licenses/GFDL-1.3": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4",
+          "base-files/licenses/GPL-1": "49c007bafb5ad6dd9f9d4dae4d3ac0461975498150c05d684c551f0914ab486c",
+          "base-files/licenses/GPL-2": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+          "base-files/licenses/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "base-files/licenses/LGPL-2": "cc535c21133c895b56b374c8a1dc1eb948d99003ed2b47372069456b62f42b24",
+          "base-files/licenses/LGPL-2.1": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+          "base-files/licenses/LGPL-3": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+          "base-files/licenses/MPL-1.1": "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469",
+          "base-files/licenses/MPL-2.0": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+          "base-files/licenses/OFL-1.1": "1d361a8f8e8ce6e68457dcd93fb56e162e6baa3bbb7e7573a290d44399f6b57e"
+        }
+      }
+    },
+    "debian/ca-certificates/20250419+deb13u1": {
+      "dsc": "debian/ca-certificates_20250419+deb13u1/ca-certificates_20250419+deb13u1.dsc",
+      "inputs": {
+        "ca-certificates_20250419+deb13u1.tar.xz": "debian/ca-certificates_20250419+deb13u1/ca-certificates_20250419+deb13u1.tar.xz"
+      },
+      "notices": {
+        "ca-certificates_20250419+deb13u1.tar.xz": {
+          "ca-certificates/debian/copyright": "e85e1bcad3a915dc7e6f41412bc5bdeba275cadd817896ea0451f2140a93967c",
+          "ca-certificates/examples/ca-certificates-local/debian/copyright": "ccfe62f0f73541f1c76a6d33aed26290391685c43f914a5e24c6b1f72cddcdff"
+        }
+      }
+    },
+    "debian/ca-certificates/20250419~deb12u1": {
+      "dsc": "debian/ca-certificates_20250419~deb12u1/ca-certificates_20250419~deb12u1.dsc",
+      "inputs": {
+        "ca-certificates_20250419~deb12u1.tar.xz": "debian/ca-certificates_20250419~deb12u1/ca-certificates_20250419~deb12u1.tar.xz"
+      },
+      "notices": {
+        "ca-certificates_20250419~deb12u1.tar.xz": {
+          "ca-certificates/debian/copyright": "e85e1bcad3a915dc7e6f41412bc5bdeba275cadd817896ea0451f2140a93967c",
+          "ca-certificates/examples/ca-certificates-local/debian/copyright": "ccfe62f0f73541f1c76a6d33aed26290391685c43f914a5e24c6b1f72cddcdff"
+        }
+      }
+    },
+    "debian/media-types/10.0.0": {
+      "dsc": "debian/media-types_10.0.0/media-types_10.0.0.dsc",
+      "inputs": {
+        "media-types_10.0.0.tar.xz": "debian/media-types_10.0.0/media-types_10.0.0.tar.xz"
+      },
+      "notices": {
+        "media-types_10.0.0.tar.xz": {
+          "media-types/debian/copyright": "5ded7c53199b6a1d089b0b7e231d77e5c84081c7156b372b3f11ad9c1c2c5cc7"
+        }
+      }
+    },
+    "debian/media-types/13.0.0": {
+      "dsc": "debian/media-types_13.0.0/media-types_13.0.0.dsc",
+      "inputs": {
+        "media-types_13.0.0.tar.xz": "debian/media-types_13.0.0/media-types_13.0.0.tar.xz"
+      },
+      "notices": {
+        "media-types_13.0.0.tar.xz": {
+          "media-types/debian/copyright": "5ded7c53199b6a1d089b0b7e231d77e5c84081c7156b372b3f11ad9c1c2c5cc7"
+        }
+      }
+    },
+    "debian/netbase/6.4": {
+      "dsc": "debian/netbase_6.4/netbase_6.4.dsc",
+      "inputs": {
+        "netbase_6.4.tar.xz": "debian/netbase_6.4/netbase_6.4.tar.xz"
+      },
+      "notices": {
+        "netbase_6.4.tar.xz": {
+          "netbase/debian/copyright": "795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2"
+        }
+      }
+    },
+    "debian/netbase/6.5": {
+      "dsc": "debian/netbase_6.5/netbase_6.5.dsc",
+      "inputs": {
+        "netbase_6.5.tar.xz": "debian/netbase_6.5/netbase_6.5.tar.xz"
+      },
+      "notices": {
+        "netbase_6.5.tar.xz": {
+          "netbase/debian/copyright": "795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2"
+        }
+      }
+    },
+    "debian/tzdata/2026b-0+deb12u1": {
+      "dsc": "debian/tzdata_2026b-0+deb12u1/tzdata_2026b-0+deb12u1.dsc",
+      "inputs": {
+        "tzdata_2026b-0+deb12u1.debian.tar.xz": "debian/tzdata_2026b-0+deb12u1/tzdata_2026b-0+deb12u1.debian.tar.xz",
+        "tzdata_2026b.orig.tar.gz": "debian/tzdata_2026b-0+deb12u1/tzdata_2026b.orig.tar.gz",
+        "tzdata_2026b.orig.tar.gz.asc": "debian/tzdata_2026b-0+deb12u1/tzdata_2026b.orig.tar.gz.asc"
+      },
+      "notices": {
+        "tzdata_2026b-0+deb12u1.debian.tar.xz": {
+          "debian/copyright": "cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a"
+        },
+        "tzdata_2026b.orig.tar.gz": {
+          "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf"
+        },
+        "tzdata_2026b.orig.tar.gz.asc": null
+      }
+    },
+    "debian/tzdata/2026e-0+deb13u1": {
+      "dsc": "debian/tzdata_2026e-0+deb13u1/tzdata_2026e-0+deb13u1.dsc",
+      "inputs": {
+        "tzdata_2026e-0+deb13u1.debian.tar.xz": "debian/tzdata_2026e-0+deb13u1/tzdata_2026e-0+deb13u1.debian.tar.xz",
+        "tzdata_2026e.orig.tar.gz": "debian/tzdata_2026e-0+deb13u1/tzdata_2026e.orig.tar.gz",
+        "tzdata_2026e.orig.tar.gz.asc": "debian/tzdata_2026e-0+deb13u1/tzdata_2026e.orig.tar.gz.asc"
+      },
+      "notices": {
+        "tzdata_2026e-0+deb13u1.debian.tar.xz": {
+          "debian/copyright": "cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a"
+        },
+        "tzdata_2026e.orig.tar.gz": {
+          "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf"
+        },
+        "tzdata_2026e.orig.tar.gz.asc": null
+      }
+    }
+  }
+}

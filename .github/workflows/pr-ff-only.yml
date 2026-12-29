@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: MIT
+name: pr-ff-only
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-ff-only-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  pr-ff-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Validate the proposed history using the base revision's code.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+          sparse-checkout-cone-mode: false
+      - name: Check signatures and ancestry
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: bash .github/scripts/ff-validate.sh "$HEAD_SHA"

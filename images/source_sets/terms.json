@@ -1,0 +1,52 @@
+{
+  "Apache-2.0.txt": {
+    "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+    "size": 10280,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/Apache-2.0.txt"
+  },
+  "BSD-2-Clause.txt": {
+    "sha256": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df",
+    "size": 1267,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/BSD-2-Clause.txt"
+  },
+  "BSD-3-Clause.txt": {
+    "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d",
+    "size": 1460,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/BSD-3-Clause.txt"
+  },
+  "GPL-2.0-only.txt": {
+    "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+    "size": 17337,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/GPL-2.0-only.txt"
+  },
+  "ISC.txt": {
+    "sha256": "521c6f0ed8e64736684f89843d16a4df6b4b7449acbcfc6ca6630a3037ca8c53",
+    "size": 737,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/ISC.txt"
+  },
+  "MIT.txt": {
+    "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+    "size": 1078,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/MIT.txt"
+  },
+  "MPL-2.0.txt": {
+    "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+    "size": 16727,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/MPL-2.0.txt"
+  },
+  "Unicode-3.0.txt": {
+    "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1",
+    "size": 1995,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/Unicode-3.0.txt"
+  },
+  "Zlib.txt": {
+    "sha256": "bfb1112d49db5b1daecdfef24bd7e2f3ea0bafb33aa67aa0ab51e2bf8407c03d",
+    "size": 838,
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/67703f3a37fea2bb626dd88c4ac8adb7f8113209/text/Zlib.txt"
+  },
+  "curl.txt": {
+    "sha256": "82f2f4427d6545ee5aaac4f0b80428da6cc8ba41c2cf5da3a03680ec327b9681",
+    "size": 1088,
+    "url": "https://raw.githubusercontent.com/curl/curl/67a14cc752bf6084a694d5a006bf851b34eb8196/COPYING"
+  }
+}

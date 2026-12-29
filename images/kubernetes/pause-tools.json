@@ -1,0 +1,128 @@
+{
+  "binutils": {
+    "Filename": "pool/main/b/binutils/binutils_2.35.2-2_amd64.deb",
+    "SHA256": "0b5c5b871029601a85131285d58e2f872e699d164ab157d9de8d2e081c234321",
+    "Size": "61240",
+    "Version": "2.35.2-2",
+    "object": "86969679855773f13cf12f3bd0ccb69b1b445858"
+  },
+  "binutils-aarch64-linux-gnu": {
+    "Filename": "pool/main/b/binutils/binutils-aarch64-linux-gnu_2.35.2-2_amd64.deb",
+    "SHA256": "b5d852fa469ac600304a7737e4f05a1f32465eb79d362faedeb36856a5b69c45",
+    "Size": "2812572",
+    "Source": "binutils",
+    "Version": "2.35.2-2",
+    "object": "499eb61b467aef4ae525b20144d06d47693298b4"
+  },
+  "binutils-x86-64-linux-gnu": {
+    "Filename": "pool/main/b/binutils/binutils-x86-64-linux-gnu_2.35.2-2_amd64.deb",
+    "SHA256": "b71ad0ec4328fd5da01fbd060714dafb1471d68dbfd2f897ad890b2ecf50b204",
+    "Size": "1808556",
+    "Source": "binutils",
+    "Version": "2.35.2-2",
+    "object": "0d9b6dbf4f2ad77522266d808e7da478e6a6210e"
+  },
+  "cpp-10": {
+    "Filename": "pool/main/g/gcc-10/cpp-10_10.2.1-6_amd64.deb",
+    "SHA256": "ed2018b8c7ab7006826ccfcc6d306c3a5e1c6dc12595022e4e02913302fdc10e",
+    "Size": "8528068",
+    "Source": "gcc-10",
+    "Version": "10.2.1-6",
+    "object": "8423a236d01297f35ba02575a4cb80410dda4c12"
+  },
+  "cpp-10-aarch64-linux-gnu": {
+    "Filename": "pool/main/g/gcc-10-cross/cpp-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb",
+    "SHA256": "d6767f29be8d81fe832e6b8c6d224ed0a95f079bd1d015899db88f592f49b9ba",
+    "Size": "46561392",
+    "Source": "gcc-10-cross (15)",
+    "Version": "10.2.1-6cross1",
+    "object": "312437af7a08356a01eedaa2f2e6cf0027c85b61"
+  },
+  "gcc-10": {
+    "Filename": "pool/main/g/gcc-10/gcc-10_10.2.1-6_amd64.deb",
+    "SHA256": "07af57b8d276f330830cf67ef144e461817e0ad99ac12c1e9e7e6b6882a4b42a",
+    "Size": "16990272",
+    "Version": "10.2.1-6",
+    "object": "d7542096211933fdc7f7529af99f830df33dc31b"
+  },
+  "gcc-10-aarch64-linux-gnu": {
+    "Filename": "pool/main/g/gcc-10-cross/gcc-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb",
+    "SHA256": "05b3b40ef2f54e1852409cd9a59a98d962845ec3f2d1abc7ed40ccd949a7c1cd",
+    "Size": "53150064",
+    "Source": "gcc-10-cross (15)",
+    "Version": "10.2.1-6cross1",
+    "object": "d1ae9430c5a272f209cbfd874ce994a5a8b63686"
+  },
+  "libbinutils": {
+    "Filename": "pool/main/b/binutils/libbinutils_2.35.2-2_amd64.deb",
+    "SHA256": "3f7c5bdaeab9446c8e3e282a61e160a78c426b69c5203f2d8a19037c5bf3b4eb",
+    "Size": "569960",
+    "Source": "binutils",
+    "Version": "2.35.2-2",
+    "object": "45a0223fdddd51826f1772e7d6ade0b7b6375ffd"
+  },
+  "libc6-dev": {
+    "Filename": "pool/updates/main/g/glibc/libc6-dev_2.31-13+deb11u13_amd64.deb",
+    "SHA256": "c156953c41d1034e1b6ce186497542569509b0c5aeefa8b8681319d536474421",
+    "Size": "2361872",
+    "Source": "glibc",
+    "Version": "2.31-13+deb11u13",
+    "object": "247ecad434d96644fdbd160f9bf79b85af6f6ae4"
+  },
+  "libc6-dev-arm64-cross": {
+    "Filename": "pool/main/c/cross-toolchain-base/libc6-dev-arm64-cross_2.31-9cross4_all.deb",
+    "SHA256": "4b88456f6913474587be547a865c6b42756b2031ca11ddf6285ea6ff4275a48d",
+    "Size": "2029548",
+    "Source": "cross-toolchain-base (53)",
+    "Version": "2.31-9cross4",
+    "object": "02e7adc8e87ecb82bf23efaa9bf6083638725585"
+  },
+  "libctf-nobfd0": {
+    "Filename": "pool/main/b/binutils/libctf-nobfd0_2.35.2-2_amd64.deb",
+    "SHA256": "74bbaddb02d19e6ccb331819087aa02e94ded72e93294c51e3ba3c29dbcd9a2b",
+    "Size": "110224",
+    "Source": "binutils",
+    "Version": "2.35.2-2",
+    "object": "a04ab9907a8623ab812fb052c717fcee641ea412"
+  },
+  "libctf0": {
+    "Filename": "pool/main/b/binutils/libctf0_2.35.2-2_amd64.deb",
+    "SHA256": "192c1631903259e6770b2f09dcab982f55497b770fe76d6c4febadfbb0be1318",
+    "Size": "53204",
+    "Source": "binutils",
+    "Version": "2.35.2-2",
+    "object": "f00d871778fdd80dded153455e1e0694ac67ff8f"
+  },
+  "libgcc-10-dev": {
+    "Filename": "pool/main/g/gcc-10/libgcc-10-dev_10.2.1-6_amd64.deb",
+    "SHA256": "3b711374092b84e732c4e73cf33e02cff02e34a5f105eb6467de8d9038e4cd9d",
+    "Size": "2327620",
+    "Source": "gcc-10",
+    "Version": "10.2.1-6",
+    "object": "05e07b275ad1178684b09859821539acb980a083"
+  },
+  "libgcc-10-dev-arm64-cross": {
+    "Filename": "pool/main/g/gcc-10-cross/libgcc-10-dev-arm64-cross_10.2.1-6cross1_all.deb",
+    "SHA256": "eca208337cfdecc8d625cddb6dbc0bffa00b48cfec2d1cc347bfbac3abcea4f5",
+    "Size": "879520",
+    "Source": "gcc-10-cross (15)",
+    "Version": "10.2.1-6cross1",
+    "object": "e8ba8ad6fc673f3ae723bce0b14caa41f5169d37"
+  },
+  "linux-libc-dev": {
+    "Filename": "pool/updates/main/l/linux/linux-libc-dev_5.10.247-1_amd64.deb",
+    "SHA256": "88ed27de2e16ad6460a978b2443bdfb28d88788999ecf37135e1b0d59cfd64c5",
+    "Size": "1865012",
+    "Source": "linux",
+    "Version": "5.10.247-1",
+    "object": "f6ee0a8c8fcd337413e41e0fb85c64253a809991"
+  },
+  "linux-libc-dev-arm64-cross": {
+    "Filename": "pool/main/c/cross-toolchain-base/linux-libc-dev-arm64-cross_5.10.13-1cross4_all.deb",
+    "SHA256": "3a5c7920a299c88f69b7d64eb60fb6e65631cd57721a30ed60a2f6b7adf931d3",
+    "Size": "1375372",
+    "Source": "cross-toolchain-base (53)",
+    "Version": "5.10.13-1cross4",
+    "object": "6131e8a3c193823fecbb9a01650be56002410d80"
+  }
+}

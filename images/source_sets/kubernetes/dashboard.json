@@ -1,0 +1,605 @@
+{
+  "project": "ed67b81f62343eada7c7b5d0f27a3cb5c0153b1fe4d417ebc9506b8c6b197fed",
+  "lock": "0ca40f501432bea476caf569fb2ba816aa203788b3d583bf0f1d8618547709eb",
+  "assets": {
+    "index-BCptiKPo.js": "78813dbb2d5a2f61657a3388a0d3f2bc46166bc0110dafdcb811def520177442",
+    "scriptVerificationWorker-h7h14Ebs.js": "5764e257641257fca38916cccfb48918b5ae49b1186c975d6e4bea3dc754f00f",
+    "mockServiceWorker.js": "26171599d94d5445297303f3a1f1cedec26835ea3d0057dcfa92ec520cb35cca"
+  },
+  "terms": {
+    "stitches.txt": {
+      "url": "https://raw.githubusercontent.com/stitchesjs/stitches/c268db3938e2cf6bdbaa3d30f3ce7b67c0492a41/LICENSE.md",
+      "size": 1063,
+      "sha256": "ea48daa7b5303f761fa0219535ab95b5684e5a012c110cd0e1488950c6f848d0"
+    },
+    "react-remove-scroll-bar.txt": {
+      "url": "https://raw.githubusercontent.com/theKashey/react-remove-scroll-bar/7301c160fda44cb8cf2b9fdfde61efad35736196/LICENSE",
+      "size": 1093,
+      "sha256": "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84"
+    },
+    "icons.txt": {
+      "url": "https://raw.githubusercontent.com/twbs/icons/6cfbca3118744b2f112eec7620aaf6fd0ec11465/LICENSE",
+      "size": 1093,
+      "sha256": "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969"
+    },
+    "feather.txt": {
+      "url": "https://raw.githubusercontent.com/feathericons/feather/3dc050d97405062eba78aa57115c0a15c63abdaa/LICENSE",
+      "size": 1082,
+      "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+    },
+    "line-awesome.txt": {
+      "url": "https://raw.githubusercontent.com/icons8/line-awesome/e07cf1bd2631e14f7d0c56e75ebc4950351927e4/LICENSE.md",
+      "size": 1809,
+      "sha256": "55a4cc3d450a9dfa4d12c7de238442562899868299b800dbac6c70ca6d99c490"
+    },
+    "Font-Awesome.txt": {
+      "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/af620534bfc3c2d4cbefcfeec29603bbe7809e64/LICENSE.txt",
+      "size": 7427,
+      "sha256": "9b914eae88817d63b576eab5aafde7068c7a1abae125d7cdfb034f1da43a9afc"
+    }
+  },
+  "packages": [
+    {
+      "name": "@floating-ui/core",
+      "version": "1.8.0",
+      "license": "MIT",
+      "sha256": "c86371bdb19948a71591d36f23ec33d2b54e06503bd5c2e00a2dbbfa389622fd",
+      "size": 45136
+    },
+    {
+      "name": "@floating-ui/dom",
+      "version": "1.8.0",
+      "license": "MIT",
+      "sha256": "b9511cc8fd8898c7c67143ff8dd93a3d427108632c801a546ae72ab1df3cd6a5",
+      "size": 35146
+    },
+    {
+      "name": "@floating-ui/react-dom",
+      "version": "2.1.9",
+      "license": "MIT",
+      "sha256": "c60ae5915affc398222f7c24350069f2e4a3a18dd2ef641bc45ad6e0d4148739",
+      "size": 10725
+    },
+    {
+      "name": "@floating-ui/utils",
+      "version": "0.2.12",
+      "license": "MIT",
+      "sha256": "fe0800a3de3d9c819bf63e525bf26080ce692969dda400c715780141a187928f",
+      "size": 9863
+    },
+    {
+      "name": "@kurkle/color",
+      "version": "0.3.4",
+      "license": "MIT",
+      "sha256": "35076f10eb04bd3ddfa41aa3a5ea3d4107feaec333299aa722fbfbde85043e37",
+      "size": 20813
+    },
+    {
+      "name": "@noble/ed25519",
+      "version": "3.2.0",
+      "license": "MIT",
+      "sha256": "aaae5d6bc1aa92b798dc2017f2ff1f834f6d8a1e339fdc3e08915ec336006bd8",
+      "size": 35047
+    },
+    {
+      "name": "@noble/hashes",
+      "version": "2.4.0",
+      "license": "MIT",
+      "sha256": "e1946149b780017b2564fcc092cb01c04e1d7f20627d0296c17da8868f4436dc",
+      "size": 167626
+    },
+    {
+      "name": "@radix-ui/colors",
+      "version": "2.1.0",
+      "license": "MIT",
+      "sha256": "7ee0594a8188c7941710bbfa0ad753c43fed3088f7708527c90820499cc2c713",
+      "size": 196701
+    },
+    {
+      "name": "@radix-ui/primitive",
+      "version": "1.1.5",
+      "license": "MIT",
+      "sha256": "798c8f0d1ad4f58567f77144de03a74545c36802ecd5c7ac511a368eb6ae48dc",
+      "size": 3703
+    },
+    {
+      "name": "@radix-ui/react-accessible-icon",
+      "version": "1.1.11",
+      "license": "MIT",
+      "sha256": "5406d6bd5a77624b6dc93bb207211ece905fbc4b08af6f35d7523cb9204a521a",
+      "size": 3398
+    },
+    {
+      "name": "@radix-ui/react-arrow",
+      "version": "1.1.11",
+      "license": "MIT",
+      "sha256": "13cb6313b6c5dbadc602dfcda3a63b1ccce580930f61db91d4c0321ffee90ba5",
+      "size": 3403
+    },
+    {
+      "name": "@radix-ui/react-collection",
+      "version": "1.1.12",
+      "license": "MIT",
+      "sha256": "7aa6ef9d395b9adbda923e6b064e0b195afbb04b2a245e591c3a65784d422d23",
+      "size": 24956
+    },
+    {
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.3",
+      "license": "MIT",
+      "sha256": "d8c244d5d5192ce945b2e8e61901420787cef1da03153f913b824b0eff086749",
+      "size": 3573
+    },
+    {
+      "name": "@radix-ui/react-context",
+      "version": "1.2.0",
+      "license": "MIT",
+      "sha256": "ed17ccab936ebe3bdd6e902862a2f4b5309b02efd63d2fc8869eb19359c19f9f",
+      "size": 5813
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.19",
+      "license": "MIT",
+      "sha256": "dfb2e5f99f6c38db9bbfe43fda6dd07343280b12dd86f380379f7756fe27a5cd",
+      "size": 13153
+    },
+    {
+      "name": "@radix-ui/react-direction",
+      "version": "1.1.2",
+      "license": "MIT",
+      "sha256": "47d3ac7f4d6f248231015bc61b01e1a7618746e4e8c4b777b42ce8be8e3decfb",
+      "size": 3050
+    },
+    {
+      "name": "@radix-ui/react-dismissable-layer",
+      "version": "1.1.15",
+      "license": "MIT",
+      "sha256": "2195cc00f1fbd934d7dc04ad3c8f84164c7e4a1b4d280a52078587f613a697f5",
+      "size": 14402
+    },
+    {
+      "name": "@radix-ui/react-dropdown-menu",
+      "version": "2.1.20",
+      "license": "MIT",
+      "sha256": "30579bc71531f269fde5a2b4642e653c30a58ca68f19fe0f8566d701dd5ddbc3",
+      "size": 12785
+    },
+    {
+      "name": "@radix-ui/react-focus-guards",
+      "version": "1.1.4",
+      "license": "MIT",
+      "sha256": "e88b1e470fa0a2b06db8c4a17dcadcaf7a9f68314e8c8911e42c5df98380fb3a",
+      "size": 4051
+    },
+    {
+      "name": "@radix-ui/react-focus-scope",
+      "version": "1.1.12",
+      "license": "MIT",
+      "sha256": "048aa4c73439754b0dacdd297fb69ee274e86f8b78076cc22f8b86aebc32ce09",
+      "size": 11303
+    },
+    {
+      "name": "@radix-ui/react-icons",
+      "version": "1.3.2",
+      "license": "MIT",
+      "sha256": "140482246ef0e254ad1d2324f746688b70ee352cedfc9ed0e2ad45d3f1542d1f",
+      "size": 649650
+    },
+    {
+      "name": "@radix-ui/react-id",
+      "version": "1.1.2",
+      "license": "MIT",
+      "sha256": "7967bf18909c24cceddf520d241eb134cb978932c6ca5c271bded01211512b19",
+      "size": 3026
+    },
+    {
+      "name": "@radix-ui/react-label",
+      "version": "2.1.11",
+      "license": "MIT",
+      "sha256": "b0985d79b8cee09b2caf84cf4dc61f118f96e2106cef6ee10996910f3ab1c9ac",
+      "size": 3363
+    },
+    {
+      "name": "@radix-ui/react-menu",
+      "version": "2.1.20",
+      "license": "MIT",
+      "sha256": "c8b78b15b2b06dc3bb01037e5f7f3630a321b525f457f0343cc8ab594584c35b",
+      "size": 52108
+    },
+    {
+      "name": "@radix-ui/react-popper",
+      "version": "1.3.3",
+      "license": "MIT",
+      "sha256": "f02d53981a3e20fbe18c44fd514b4d9dda43e2437dc87d59613f03aa08806bfb",
+      "size": 14370
+    },
+    {
+      "name": "@radix-ui/react-portal",
+      "version": "1.1.13",
+      "license": "MIT",
+      "sha256": "dde369ed8073a34f4eff7501bc0b32be51814387d1ef24e8c62ba173a18937e4",
+      "size": 3533
+    },
+    {
+      "name": "@radix-ui/react-presence",
+      "version": "1.1.7",
+      "license": "MIT",
+      "sha256": "b87d76eda0e9147211d9db694abd6ba22c673ce8e49cb44f1d18f7703d5e5178",
+      "size": 9768
+    },
+    {
+      "name": "@radix-ui/react-primitive",
+      "version": "2.1.7",
+      "license": "MIT",
+      "sha256": "8c4b706282aa73537ad210a1a57b33f8fbc3375f7b93f30caa805a1a4f7991a4",
+      "size": 4980
+    },
+    {
+      "name": "@radix-ui/react-roving-focus",
+      "version": "1.1.15",
+      "license": "MIT",
+      "sha256": "c7c4512be6aa567f8425963da776de83ef7d635edffb40315829f6a8471288d9",
+      "size": 12006
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "version": "1.3.0",
+      "license": "MIT",
+      "sha256": "cfb5726a16739373480c14192c1d94b54bcfff648a15eb348a9a4f1ae5dcfbed",
+      "size": 8136
+    },
+    {
+      "name": "@radix-ui/react-tooltip",
+      "version": "1.2.12",
+      "license": "MIT",
+      "sha256": "934a58d1113ab74b0d12a0d43affc2f75acf2db9eda3cdac0b967cc1dfa6a3bd",
+      "size": 28485
+    },
+    {
+      "name": "@radix-ui/react-use-callback-ref",
+      "version": "1.1.2",
+      "license": "MIT",
+      "sha256": "0d5b9c77ed3e4eb34ec405a4c0549a5460d6f0eea35536ea4155f0e92ba6d104",
+      "size": 2825
+    },
+    {
+      "name": "@radix-ui/react-use-controllable-state",
+      "version": "1.2.3",
+      "license": "MIT",
+      "sha256": "c23f88879efc1acbdf8a77993f0f1d5a15219e4ab7da91fb5dcfd2afec591d0c",
+      "size": 6269
+    },
+    {
+      "name": "@radix-ui/react-use-is-hydrated",
+      "version": "0.1.1",
+      "license": "MIT",
+      "sha256": "aebc3f8b706060dd861307023c4709495eb03ae50a39188137480443db869f20",
+      "size": 3361
+    },
+    {
+      "name": "@radix-ui/react-use-layout-effect",
+      "version": "1.1.2",
+      "license": "MIT",
+      "sha256": "d53ca67944ab88eb95c8ae7ca28d91efbabec68334167dc6fbd50fd10cb49956",
+      "size": 2714
+    },
+    {
+      "name": "@radix-ui/react-use-size",
+      "version": "1.1.2",
+      "license": "MIT",
+      "sha256": "7934a833eecba9b591f6990ce9c607dae60ceaf88a3e9741000c20d59f3d87a1",
+      "size": 3663
+    },
+    {
+      "name": "@radix-ui/react-visually-hidden",
+      "version": "1.2.7",
+      "license": "MIT",
+      "sha256": "5e7d031f2095e785ad04d2e21169dbdb22f5d6a1e1c168feb17bd308d087d01e",
+      "size": 3592
+    },
+    {
+      "name": "@stitches/react",
+      "version": "1.2.8",
+      "license": "MIT",
+      "sha256": "c3a02eade69f818b69546a29c577a0a9dfa242984e01c071f215b1334a1ba228",
+      "size": 105599,
+      "notice": "stitches.txt"
+    },
+    {
+      "name": "@traefik-labs/faency",
+      "version": "12.3.9",
+      "license": "Apache-2.0",
+      "sha256": "c03beb1f32bdaf0c8fc37dcbe874f1fc3b7e0e98fd8d2a1f72838a44580b6118",
+      "size": 288975
+    },
+    {
+      "name": "@vanilla-extract/dynamic",
+      "version": "2.1.5",
+      "license": "MIT",
+      "sha256": "a33dda9949c1d71ae85bafbb02b9ad4fed1938df02761c3991031d241ea57aca",
+      "size": 3804
+    },
+    {
+      "name": "@vanilla-extract/private",
+      "version": "1.0.9",
+      "license": "MIT",
+      "sha256": "0bee4232ab1f751a6f9d30a691e48f0905030bf3687c809862b0d0193c5dcd0e",
+      "size": 3795
+    },
+    {
+      "name": "@vanilla-extract/recipes",
+      "version": "0.5.7",
+      "license": "MIT",
+      "sha256": "f3213eb409693e52075f781c9742796ed6f50c3e5d6d95dfbac2618a15d07dc3",
+      "size": 5717
+    },
+    {
+      "name": "aria-hidden",
+      "version": "1.2.4",
+      "license": "MIT",
+      "sha256": "96cabcd1d49f1e9e59ea40b40d292f1f688955951f3f59fe82539b4b0d01b38a",
+      "size": 5163
+    },
+    {
+      "name": "chart.js",
+      "version": "4.6.1",
+      "license": "MIT",
+      "sha256": "9345dacdf4bb4c5d40321f4b9aafab6fe676d37a534fc0bc2d17c4c4e29c4f00",
+      "size": 1591049
+    },
+    {
+      "name": "decode-uri-component",
+      "version": "0.2.2",
+      "license": "MIT",
+      "sha256": "c123eb79b76a5474327e07341702892e6d0c16271dbd14917a0ecd9031cd1263",
+      "size": 2884
+    },
+    {
+      "name": "dequal",
+      "version": "2.0.3",
+      "license": "MIT",
+      "sha256": "941d90d6629878167d10d2a05d8c6df8f8fa13acc826616abb49db63ac6a5c35",
+      "size": 4286
+    },
+    {
+      "name": "filter-obj",
+      "version": "1.1.0",
+      "license": "MIT",
+      "sha256": "2a2a98929edba48e2cc11468bd35ec62a76122f4e6c96eaa9eddd26824b0004b",
+      "size": 1698
+    },
+    {
+      "name": "framer-motion",
+      "version": "11.18.2",
+      "license": "MIT",
+      "sha256": "a1f1921a6eef0f1811b1fe4c5689039a784d8c635a100d34600ceb581ac656b3",
+      "size": 717387
+    },
+    {
+      "name": "get-nonce",
+      "version": "1.0.1",
+      "license": "MIT",
+      "sha256": "943112eb62102f2ef56bad6eb50a3fe12bc0b386da0893614d81c735baa05897",
+      "size": 2677
+    },
+    {
+      "name": "invariant",
+      "version": "2.2.4",
+      "license": "MIT",
+      "sha256": "68ca08de61805e195cb73d33803b433469bd5c8006166067a4734c9005effa81",
+      "size": 3079
+    },
+    {
+      "name": "lodash",
+      "version": "4.18.1",
+      "license": "MIT",
+      "sha256": "696942c2a488c9d7428e9ca5f12ccf03b52de01dcdbfe4d4751d392f0491ae16",
+      "size": 315640
+    },
+    {
+      "name": "lodash.debounce",
+      "version": "4.0.8",
+      "license": "MIT",
+      "sha256": "a518384c6f5694f12c752ff708869ce5790c32dbf01a47acdd53546be0980ba0",
+      "size": 5209
+    },
+    {
+      "name": "motion-dom",
+      "version": "11.18.1",
+      "license": "MIT",
+      "sha256": "860f6277f7da6c2a8f20ed4313bbcf005edf7ca82d013117de15cb34e8185d19",
+      "size": 23595
+    },
+    {
+      "name": "motion-utils",
+      "version": "11.18.1",
+      "license": "MIT",
+      "sha256": "be1fd22c99d37ad187e9a65308d45b24fbc67cf4bd088cf668ded5e02684f7de",
+      "size": 2386
+    },
+    {
+      "name": "msw",
+      "version": "2.15.0",
+      "license": "MIT",
+      "sha256": "b19cfa4715eb92af5b058c1682ed35045623892b06019124936c468e512d81e8",
+      "size": 1239608
+    },
+    {
+      "name": "query-string",
+      "version": "6.14.1",
+      "license": "MIT",
+      "sha256": "c1dd6e597fd26460e7cd71f2262f6ff1696b126904eee9ff12086b585b14908e",
+      "size": 8265
+    },
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "license": "MIT",
+      "sha256": "8d9bed01a672e7eaf387942d781ad47c6a43089a30a0306060f9fd5ac7870347",
+      "size": 81751
+    },
+    {
+      "name": "react-chartjs-2",
+      "version": "5.3.1",
+      "license": "MIT",
+      "sha256": "703a563f1cece83ddffa12d1eef05676a1ddf05e2b61e2d941c5c70b9edc59df",
+      "size": 10407
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "license": "MIT",
+      "sha256": "031d4427a99f2f3f6cac18bbbf308594a67e4f47d10f4896fdec446505b040e0",
+      "size": 1089001
+    },
+    {
+      "name": "react-error-boundary",
+      "version": "4.1.2",
+      "license": "MIT",
+      "sha256": "e145d0eb7dbb8cdd07aa6f61721a823fdbbbd290f10c3de6a8240e07a309ae1f",
+      "size": 6484
+    },
+    {
+      "name": "react-fast-compare",
+      "version": "3.2.2",
+      "license": "MIT",
+      "sha256": "ef24ecbec9fd5ad0006d39b7992be9f574b769b94fdfff7a8c4bd0d5f9a3c9af",
+      "size": 6194
+    },
+    {
+      "name": "react-helmet-async",
+      "version": "2.0.5",
+      "license": "Apache-2.0",
+      "sha256": "8da6e2d1836830f1becc8e596926cbdefbc2251ed4756e5771af32f34e6d0f7d",
+      "size": 16806
+    },
+    {
+      "name": "react-icons",
+      "version": "5.7.0",
+      "license": "MIT",
+      "sha256": "303a6555d6433f4368ed96802bf0e2ec0fa05164bb1918cdc090d7deabef3a5e",
+      "size": 22766600
+    },
+    {
+      "name": "react-infinite-scroll-hook",
+      "version": "4.1.1",
+      "license": "MIT",
+      "sha256": "fbafe4eea2ec126fc82e295d70f3070806a4b4121cf1f7ae5cb8c0667fe01c83",
+      "size": 7165
+    },
+    {
+      "name": "react-intersection-observer-hook",
+      "version": "2.1.1",
+      "license": "MIT",
+      "sha256": "221e2609ef006f046cddbffe6528644240c26b897b965f74b4271006c2c56e2f",
+      "size": 10092
+    },
+    {
+      "name": "react-remove-scroll",
+      "version": "2.7.2",
+      "license": "MIT",
+      "sha256": "b9c7cc76fbd5cfb209e03b668228d56e14a76afc922434e5964f2d2f36ccf1cc",
+      "size": 13764
+    },
+    {
+      "name": "react-remove-scroll-bar",
+      "version": "2.3.8",
+      "license": "MIT",
+      "sha256": "ccc872d7a2dc007cbf9d755f30d56b8d80eabdbe22c44c95a709129bfdc46f01",
+      "size": 4937,
+      "notice": "react-remove-scroll-bar.txt"
+    },
+    {
+      "name": "react-router",
+      "version": "7.18.5",
+      "license": "MIT",
+      "sha256": "2bb143950d33bf8af3dd0a29e8c1130a64c1fa14b119113ff95ced8e80f63c0f",
+      "size": 1089647
+    },
+    {
+      "name": "react-style-singleton",
+      "version": "2.2.3",
+      "license": "MIT",
+      "sha256": "8cd3380ee25e0ac80060dcee138c61433862a992fc21d665da823efbfe43ff0f",
+      "size": 4876
+    },
+    {
+      "name": "scheduler",
+      "version": "0.23.2",
+      "license": "MIT",
+      "sha256": "e4f1d8fe63a9ab93ef66c92b0ad1af9c1326adbf7f1bd5e9053cac0fee6f26ae",
+      "size": 17726
+    },
+    {
+      "name": "shallowequal",
+      "version": "1.1.0",
+      "license": "MIT",
+      "sha256": "6a36e06a307f7c40161f22d1178314b2971d7902e45ca1b486f690d1116a3f49",
+      "size": 3060
+    },
+    {
+      "name": "split-on-first",
+      "version": "1.1.0",
+      "license": "MIT",
+      "sha256": "512f1d9e496134b5bc3600098389b0ae77a1e75b9679cb42bf8b27cdba1820ae",
+      "size": 1894
+    },
+    {
+      "name": "strict-uri-encode",
+      "version": "2.0.0",
+      "license": "MIT",
+      "sha256": "652cc5ed88730bf0644a8e27f20fbe638dd376611b9fa2d7f9aa075a85f46879",
+      "size": 1511
+    },
+    {
+      "name": "swr",
+      "version": "2.5.1",
+      "license": "MIT",
+      "sha256": "0f93ebe93229faf97088b4243055567263ba298f38a7fa051ac9fe72c2a4baac",
+      "size": 75421
+    },
+    {
+      "name": "tinycolor2",
+      "version": "1.6.0",
+      "license": "MIT",
+      "sha256": "1fd8164c4b0e1bad09bf2252705fbcf6789dcce7c121aa52b515dd6438eb635b",
+      "size": 62909
+    },
+    {
+      "name": "tslib",
+      "version": "2.8.1",
+      "license": "0BSD",
+      "sha256": "66f635d5eeabae44807534976913a102cf615b9a045368359c9f79ae6ee2119e",
+      "size": 18477
+    },
+    {
+      "name": "use-callback-ref",
+      "version": "1.3.3",
+      "license": "MIT",
+      "sha256": "f1c0efff7a48011a8ad317c555fd043ef6e427c78b00ca2d438682958d880600",
+      "size": 9288
+    },
+    {
+      "name": "use-sidecar",
+      "version": "1.1.3",
+      "license": "MIT",
+      "sha256": "06e3040fe38ac958402bbda2cd640b556786048b6bd3d97900eec1d80702c0f8",
+      "size": 11241
+    },
+    {
+      "name": "use-sync-external-store",
+      "version": "1.7.0",
+      "license": "MIT",
+      "sha256": "4f62a44660396a55417322fb0c71c14413b784192e4cd18acfec6bdf3157e359",
+      "size": 4189
+    },
+    {
+      "name": "usehooks-ts",
+      "version": "2.16.0",
+      "license": "MIT",
+      "sha256": "16af41a99c42088e034b7640b6bcedd5b55ec8ed416274a3360f2054f7997e7e",
+      "size": 39651
+    }
+  ]
+}

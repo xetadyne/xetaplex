@@ -1,0 +1,334 @@
+{
+  "files": {
+    "acl/acl-2.3.2.tar.xz": {
+      "builderOnly": true,
+      "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd",
+      "size": 371680
+    },
+    "attr/attr-2.5.2.tar.xz": {
+      "builderOnly": true,
+      "sha256": "f2e97b0ab7ce293681ab701915766190d607a1dba7fae8a718138150b700a70b",
+      "size": 334180
+    },
+    "autoconf-archive/autoconf-archive-2023.02.20.tar.xz": {
+      "builderOnly": true,
+      "sha256": "71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33",
+      "size": 678184
+    },
+    "autoconf/autoconf-2.72.tar.xz": {
+      "builderOnly": true,
+      "sha256": "ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a",
+      "size": 1389680
+    },
+    "automake/automake-1.16.5.tar.xz": {
+      "builderOnly": true,
+      "sha256": "f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469",
+      "size": 1601740
+    },
+    "binutils/binutils-2.44.tar.xz": {
+      "builderOnly": true,
+      "sha256": "ce2017e059d63e67ddb9240e9d4ec49c2893605035cd60e92ad53177f4377237",
+      "size": 27285788
+    },
+    "bison/bison-3.8.2.tar.xz": {
+      "builderOnly": true,
+      "sha256": "9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2",
+      "size": 2817324
+    },
+    "blake3/blake3-1.5.4.tar.gz": {
+      "builderOnly": true,
+      "sha256": "ddd24f26a31d23373e63d9be2e723263ac46c8b6d49902ab08024b573fd2a416",
+      "size": 241798
+    },
+    "buildroot-2025.02.18.tar.gz": {
+      "sha256": "9a0f33022512709eb876db2c27943b0e2acfe2d67616cd3882e0d8ce251cd8d1",
+      "size": 7222872
+    },
+    "busybox/busybox-1.37.0.tar.bz2": {
+      "sha256": "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4",
+      "size": 2565764
+    },
+    "ccache/ccache-4.10.2.tar.xz": {
+      "builderOnly": true,
+      "sha256": "c0b85ddfc1a3e77b105ec9ada2d24aad617fa0b447c6a94d55890972810f0f5a",
+      "size": 485460
+    },
+    "conntrack-tools/conntrack-tools-1.4.7.tar.bz2": {
+      "sha256": "099debcf57e81690ced57f516b493588a73518f48c14d656f823b29b4fc24b5d",
+      "size": 539688
+    },
+    "coreutils/coreutils-9.5.tar.xz": {
+      "sha256": "cd328edeac92f6a665de9f323c93b712af1858bc2e0d88f3f7100469470a1b8a",
+      "size": 6007136
+    },
+    "ebtables/ebtables-2.0.11.tar.gz": {
+      "sha256": "b71f654784a726329f88b412ef7b96b4e5d786ed2bd28193ed7b4c0d677dfd2a",
+      "size": 428411
+    },
+    "ethtool/ethtool-6.14.tar.xz": {
+      "sha256": "9338bb00e492878d3bbe3cd2894e60db35813634c208db0b20f5c7ee84da69b1",
+      "size": 371928
+    },
+    "expat/expat-2.8.4.tar.xz": {
+      "builderOnly": true,
+      "sha256": "656ae1cc8da3b4ea513bb4e254f33e6243938084c0ec6239da873376b09985a7",
+      "size": 519688
+    },
+    "fakeroot/fakeroot_1.36.orig.tar.gz": {
+      "builderOnly": true,
+      "sha256": "7fe3cf3daf95ee93b47e568e85f4d341a1f9ae91766b4f9a9cdc29737dea4988",
+      "size": 573364
+    },
+    "findutils/findutils-4.10.0.tar.xz": {
+      "sha256": "1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5",
+      "size": 2240712
+    },
+    "flex/flex-2.6.4.tar.gz": {
+      "builderOnly": true,
+      "sha256": "e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995",
+      "size": 1419096
+    },
+    "fuse-overlayfs/fuse-overlayfs-1.13.tar.gz": {
+      "sha256": "96d10344921d5796bcba7a38580ae14a53c4e60399bb90b238ac5a10b3bb65b2",
+      "size": 99775
+    },
+    "gcc/gcc-14.4.0.tar.xz": {
+      "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9",
+      "size": 91586872
+    },
+    "gettext-tiny/gettext-0.22.4.tar.xz": {
+      "builderOnly": true,
+      "sha256": "29217f1816ee2e777fa9a01f9956a14139c0c23cc1b20368f06b2888e8a34116",
+      "size": 10255384
+    },
+    "gettext-tiny/gettext-tiny-0.3.2.tar.gz": {
+      "sha256": "29cc165e27e83d2bb3760118c2368eadab550830d962d758e51bd36eb860f383",
+      "size": 295387
+    },
+    "gmp/gmp-6.3.0.tar.xz": {
+      "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898",
+      "size": 2094196
+    },
+    "gperf/gperf-3.1.tar.gz": {
+      "builderOnly": true,
+      "sha256": "588546b945bba4b70b6a3a616e80b4ab466e3f33024a352fc2198112cdbb3ae2",
+      "size": 1215925
+    },
+    "hiredis/hiredis-1.3.0.tar.gz": {
+      "builderOnly": true,
+      "sha256": "25cee4500f359cf5cad3b51ed62059aadfc0939b05150c1f19c7e2829123631c",
+      "size": 124013
+    },
+    "iproute2/iproute2-6.14.0.tar.xz": {
+      "sha256": "a6d23588150096591c3d00fc27a324a82ee71d7a1a9eea78df5df17ad9b8461f",
+      "size": 929092
+    },
+    "ipset/ipset-7.16.tar.bz2": {
+      "sha256": "87b1d9cdf4a1de3d1d0671e7da33e111eb65087e65ad75268b22bf13f0f296d0",
+      "size": 684512
+    },
+    "iptables/iptables-1.8.11.tar.xz": {
+      "sha256": "d87303d55ef8c92bcad4dd3f978b26d272013642b029425775f5bad1009fe7b2",
+      "size": 649284
+    },
+    "jansson/jansson-2.14.tar.bz2": {
+      "sha256": "fba956f27c6ae56ce6dfd52fbf9d20254aad42821f74fa52f83957625294afb9",
+      "size": 434481
+    },
+    "libcap/libcap-2.73.tar.xz": {
+      "sha256": "6405f6089cf4cdd8c271540cd990654d78dd0b1989b2d9bda20f933a75a795a5",
+      "size": 195276
+    },
+    "libffi/libffi-3.4.6.tar.gz": {
+      "sha256": "b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e",
+      "size": 1391684
+    },
+    "libfuse3/libfuse3-3.16.2.tar.gz": {
+      "sha256": "1bc306be1a1f4f6c8965fbdd79c9ccca021fdc4b277d501483a711cbd7dbcd6c",
+      "size": 817044
+    },
+    "libglib2/glib-2.82.5.tar.xz": {
+      "sha256": "05c2031f9bdf6b5aba7a06ca84f0b4aced28b19bf1b50c6ab25cc675277cbc3f",
+      "size": 5554704
+    },
+    "libmnl/libmnl-1.0.5.tar.bz2": {
+      "sha256": "274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525",
+      "size": 314791
+    },
+    "libnetfilter_conntrack/libnetfilter_conntrack-1.0.9.tar.bz2": {
+      "sha256": "67bd9df49fe34e8b82144f6dfb93b320f384a8ea59727e92ff8d18b5f4b579a8",
+      "size": 373177
+    },
+    "libnetfilter_cthelper/libnetfilter_cthelper-1.0.1.tar.bz2": {
+      "sha256": "14073d5487233897355d3ff04ddc1c8d03cc5ba8d2356236aa88161a9f2dc912",
+      "size": 291739
+    },
+    "libnetfilter_cttimeout/libnetfilter_cttimeout-1.0.1.tar.bz2": {
+      "sha256": "0b59da2f3204e1c80cb85d1f6d72285fc07b01a2f5678abf5dccfbbefd650325",
+      "size": 292649
+    },
+    "libnetfilter_queue/libnetfilter_queue-1.0.5.tar.bz2": {
+      "sha256": "f9ff3c11305d6e03d81405957bdc11aea18e0d315c3e3f48da53a24ba251b9f5",
+      "size": 313856
+    },
+    "libnfnetlink/libnfnetlink-1.0.2.tar.bz2": {
+      "sha256": "b064c7c3d426efb4786e60a8e6859b82ee2f2c5e49ffeea640cfe4fe33cbc376",
+      "size": 298844
+    },
+    "libnftnl/libnftnl-1.2.8.tar.xz": {
+      "sha256": "37fea5d6b5c9b08de7920d298de3cdc942e7ae64b1a3e8b880b2d390ae67ad95",
+      "size": 343732
+    },
+    "libseccomp/libseccomp-2.5.5.tar.gz": {
+      "sha256": "248a2c8a4d9b9858aa6baf52712c34afefcf9c9e94b76dce02c1c9aa25fb3375",
+      "size": 642445
+    },
+    "libtirpc/libtirpc-1.3.6.tar.bz2": {
+      "sha256": "bbd26a8f0df5690a62a47f6aa30f797f3ef8d02560d1bc449a83066b5a1d3508",
+      "size": 566384
+    },
+    "libtool/libtool-2.4.6.tar.xz": {
+      "builderOnly": true,
+      "sha256": "7c87a8c2c8c0fc9cd5019e402bed4292462d00a718a7cd5f11218153bf28b26f",
+      "size": 973080
+    },
+    "libxml2/libxml2-2.15.4.tar.xz": {
+      "sha256": "98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821",
+      "size": 3177444
+    },
+    "libzlib/zlib-1.3.2.tar.xz": {
+      "sha256": "d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3",
+      "size": 1320064
+    },
+    "linenoise/linenoise-e26268de5e56bfaad773786471844578fe9f7f4b.tar.gz": {
+      "sha256": "d5e702e7e04f0fcd09393bd4c010ce2bb19b4d137e22f2dd6064e848f4a6b5b2",
+      "size": 21505
+    },
+    "linux/linux-6.6.156.tar.xz": {
+      "sha256": "aee2264a4eaf4a14344b47a0469bd42e8b4885b24f110b724262b3da956f411d",
+      "size": 140729724
+    },
+    "m4/m4-1.4.21.tar.xz": {
+      "builderOnly": true,
+      "sha256": "f25c6ab51548a73a75558742fb031e0625d6485fe5f9155949d6486a2408ab66",
+      "size": 2080016
+    },
+    "meson/meson-1.7.0.tar.gz": {
+      "builderOnly": true,
+      "sha256": "08efbe84803eed07f863b05092d653a9d348f7038761d900412fddf56deb0284",
+      "size": 2293975
+    },
+    "mpc/mpc-1.3.1.tar.gz": {
+      "builderOnly": true,
+      "sha256": "ab642492f5cf882b74aa0cb730cd410a81edcdbec895183ce930e706c1c759b8",
+      "size": 773573
+    },
+    "mpfr/mpfr-4.1.1.tar.xz": {
+      "builderOnly": true,
+      "sha256": "ffd195bd567dbaffc3b98b23fd00aad0537680c9896171e44fe3ff79e28ac33d",
+      "size": 1429836
+    },
+    "musl-compat-headers/queue.h": {
+      "sha256": "c13407edd0e33be73cae72514cb234f8612e1c0e54401c9448daffd3a240158b",
+      "size": 30075
+    },
+    "musl/musl-1.2.6.tar.gz": {
+      "sha256": "d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a",
+      "size": 1082499
+    },
+    "nftables/nftables-1.1.1.tar.xz": {
+      "sha256": "6358830f3a64f31e39b0ad421d7dadcd240b72343ded48d8ef13b8faf204865a",
+      "size": 989700
+    },
+    "ninja/ninja-1.11.1.g95dee.kitware.jobserver-1.tar.gz": {
+      "builderOnly": true,
+      "sha256": "7ba84551f5b315b4270dc7c51adef5dff83a2154a3665a6c9744245c122dd0db",
+      "size": 238418
+    },
+    "patchelf/patchelf-0.13.tar.bz2": {
+      "builderOnly": true,
+      "sha256": "4c7ed4bcfc1a114d6286e4a0d3c1a90db147a4c3adda1814ee0eee0f9ee917ed",
+      "size": 172499
+    },
+    "pcre/pcre-8.45.tar.bz2": {
+      "sha256": "4dae6fdcd2bb0bb6c37b5f97c33c2be954da743985369cddac3546e3218bffb8",
+      "size": 1578809
+    },
+    "pcre2/pcre2-10.46.tar.bz2": {
+      "sha256": "15fbc5aba6beee0b17aecb04602ae39432393aba1ebd8e39b7cabf7db883299f",
+      "size": 2035354
+    },
+    "pigz/pigz-2.8.tar.gz": {
+      "sha256": "eb872b4f0e1f0ebe59c9f7bd8c506c4204893ba6a8492de31df416f0d5170fd0",
+      "size": 121304
+    },
+    "pkgconf/pkgconf-2.3.0.tar.xz": {
+      "builderOnly": true,
+      "sha256": "3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b",
+      "size": 316160
+    },
+    "python-flit-core/flit_core-3.11.0.tar.gz": {
+      "builderOnly": true,
+      "sha256": "6ceeee3219e9d2ea282041f3e027c441597b450b33007cb81168e887b6113a8f",
+      "size": 52038
+    },
+    "python-installer/installer-0.7.0.tar.gz": {
+      "builderOnly": true,
+      "sha256": "a26d3e3116289bb08216e0d0f7d925fcef0b0194eedfa0c944bcaaa106c4b631",
+      "size": 474349
+    },
+    "python-packaging/packaging-24.2.tar.gz": {
+      "builderOnly": true,
+      "sha256": "c228a6dc5e932d346bc5739379109d49e8853dd8223571c7c5b55260edc0b97f",
+      "size": 163950
+    },
+    "python-pypa-build/build-1.2.2.tar.gz": {
+      "builderOnly": true,
+      "sha256": "119b2fb462adef986483438377a13b2f42064a2a3a4161f24a0cca698a07ac8c",
+      "size": 46516
+    },
+    "python-pyproject-hooks/pyproject_hooks-1.2.0.tar.gz": {
+      "builderOnly": true,
+      "sha256": "1e859bd5c40fae9448642dd871adf459e5e2084186e8d2c2a79a824c970da1f8",
+      "size": 19228
+    },
+    "python-setuptools/setuptools-80.9.0.tar.gz": {
+      "builderOnly": true,
+      "sha256": "f36b47402ecde768dbfafc46e8e4207b4360c654f1f3bb84475f0a28628fb19c",
+      "size": 1319958
+    },
+    "python-wheel/wheel-0.45.1.tar.gz": {
+      "builderOnly": true,
+      "sha256": "661e1abd9198507b1409a20c02106d9670b2576e916d58f520316666abca6729",
+      "size": 107545
+    },
+    "python3/Python-3.12.14.tar.xz": {
+      "builderOnly": true,
+      "sha256": "5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a",
+      "size": 20820300
+    },
+    "slirp/libslirp-v4.8.0.tar.bz2": {
+      "sha256": "1c2e3d30e41a055ed41f9d0b3234d0d143bc28f5ad84bb101413f830844df757",
+      "size": 128898
+    },
+    "slirp4netns/slirp4netns-1.3.1.tar.gz": {
+      "sha256": "a3b7c7b593b279c46d25a48b583371ab762968e98b6a46457d8d52a755852eb9",
+      "size": 64653
+    },
+    "util-linux/util-linux-2.40.4.tar.xz": {
+      "sha256": "5c1daf733b04e9859afdc3bd87cc481180ee0f88b5c0946b16fdec931975fb79",
+      "size": 8848216
+    },
+    "xxhash/xxhash-0.8.3.tar.gz": {
+      "builderOnly": true,
+      "sha256": "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80",
+      "size": 1147630
+    },
+    "zstd/zstd-1.5.7.tar.gz": {
+      "builderOnly": true,
+      "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+      "size": 2434947
+    }
+  },
+  "k3sRoot": "293577020b9c84ac45808d89ca9032bba7fdea53d42f1247e425528edd945500"
+}

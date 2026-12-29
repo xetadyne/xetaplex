@@ -1,0 +1,303 @@
+{
+  "files": {
+    "LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "sha512": "98f6b79b778f7b0a15415bd750c3a8a097d650511cb4ec8115188e115c47053fe700f578895c097051c9bc3dfb6197c2b13a15de203273e1a3218884f86e90e8",
+      "size": 11358
+    },
+    "build/build-image/cross/VERSION": {
+      "sha256": "95ca7ec6c289e627a96c96fafb64f5a44639741e4b3a2c431c35beece7401557",
+      "sha512": "e2c07fa03c21cb6040683308a6e2f86491cd75b6a65f880a5579358e160f14b24d9a85c0c7d74903e7874dc18413d3847d1b968b513a8e50bcbc91cdf06283ba",
+      "size": 27
+    },
+    "build/pause/Makefile": {
+      "sha256": "759dc296998d1de54d72c48d3e1d234f7eb0ebe0da639e3c0f6096a3f3581b05",
+      "sha512": "120db85c1be2bb71583d0e5b5f57e0902109f0d529da036bb43dd5d2c88b0d090c8c37ef1a4179c8337820795e2b53a1fd7cf1a71f9971e0e9f887719b3a8e12",
+      "size": 6942
+    },
+    "build/pause/linux/pause.c": {
+      "sha256": "14a3fe21ab5f8e62937a2b453e76f3b94b0d3c7c04c3d09bc37195f54c1695ea",
+      "sha512": "398ade03e609d1d8b5cabb859428fbbc99e6bb11f62a894fa6944379b24f75ea22ee8480c55c9048107b20479ba7f9f53b369698f4137a84be19400fee95c4cb",
+      "size": 1826
+    },
+    "debian/binutils_2.35.2-2/binutils_2.35.2-2.debian.tar.xz": {
+      "sha1": "90e45c950ce3261d72777d0fd8076b1c2f13bb10",
+      "sha256": "96f56b4d5259be49ce4a2f27057892356f7b0aed499742cb8a07f9f62b10dcb5",
+      "sha512": "76049e25a96fa5efdb526fe3126956c56e27e5406abae5e822fa534ec76f11f73c57a03d1184446de085f0dfa86931999a0226e5121c9e372f64954db8b88aad",
+      "size": 101124
+    },
+    "debian/binutils_2.35.2-2/binutils_2.35.2-2.dsc": {
+      "sha1": "332b9aa509406334fc539e8c8c42ec65fb6dee2c",
+      "sha256": "6643177e54ce708b0aa347624018c2b9cf725aca6731142a48a655b12013a9d9",
+      "sha512": "9ea9e8c059206813051c6e5c2d2caa9923f7e9f30a1d7943b4cbbd4be46059c1383a5cb2df5a1ed0d290bbd0ee0c3d0628fdf1029c5ebe09ea52a1316b7d1c2a",
+      "size": 11303
+    },
+    "debian/binutils_2.35.2-2/binutils_2.35.2.orig.tar.xz": {
+      "sha1": "90c2c4815e7e4f651a6bc410ec4a116d2a4b6482",
+      "sha256": "2643d99d7aba8557319a4b018f6bcae58677fc9bc853d4c2cd2eb571867b75e7",
+      "sha512": "00e4238cf0ad51b8227de298ae69931e0ffa02810fa4abe6f978367c9f0eeb666da17cca9f724060cca93583cb7df25c0e0a57429e0a4f6f4a362eaaeab9b88f",
+      "size": 23514376
+    },
+    "debian/cross-toolchain-base_53/cross-toolchain-base_53.dsc": {
+      "sha1": "7c09aba42e6907c58c555813d06786386bda1ccb",
+      "sha256": "d8cab73a68c5a92eef2da43e51fa567b6461de32033107c798c5f1a1a787f3c1",
+      "sha512": "4515306b306dd99f9659d9e3a743a106b2b1179ef30d783f65b37ab490b6f25b0b4139de22519d448c790c6264fbf62399762d908bfaa9731150294621e72ab1",
+      "size": 6290
+    },
+    "debian/cross-toolchain-base_53/cross-toolchain-base_53.tar.xz": {
+      "sha1": "24408149f8841d0c81b2a9bbdde1eeb0d48f91b9",
+      "sha256": "916f6646ffac1c68114ff18e81b05eefb1a2476b82e9db579c60b7882e8f30f4",
+      "sha512": "90556916da691c3034c7bc297d237ba3fc609bf6e58e91b56a31881b4444326532d8798106e98c281e7c6287af316e4c511d9bf3050c7ae4fe5685f6edddb2c1",
+      "size": 42964
+    },
+    "debian/gcc-10-cross_15/gcc-10-cross_15.dsc": {
+      "sha1": "38dadbb740a7622267712eac6d30c2c75cd4853c",
+      "sha256": "e70ecc2d732ee044b68a31c8fe21392d0e0d83ac4245a6ceeb3922466cbb732a",
+      "sha512": "aa3e0749a5f70d913f8955f207a6b6d7e90f21feba44e46dcfb0bd53a32b38fac949d07b95f8a41842558491a36f7d9f394241b7ce9bceb398c3cf271d7a3370",
+      "size": 35826
+    },
+    "debian/gcc-10-cross_15/gcc-10-cross_15.tar.xz": {
+      "sha1": "55c64f34983d5959953acf1174a2cb6f83898d98",
+      "sha256": "c04eeb675d4f0ef1b74f4fc4d65076b546ca6f6b7b45b73ca1192629e061f0e7",
+      "sha512": "65d7f1f3abc53aeb89fc6667ab7c4aa74167ef2238879edf6847f95f167bd2f1b75b73c775e846474c301f9e60fd3e140b28b20cbd71cfedeb13adb7d7989dbe",
+      "size": 42012
+    },
+    "debian/gcc-10_10.2.1-6/gcc-10_10.2.1-6.debian.tar.xz": {
+      "sha1": "aea05e45278deb4eb189c760ca235bfe1affb34d",
+      "sha256": "a95d6b9da2be83f9751850b002021281411ff1003d9feb77298b131da47820b3",
+      "sha512": "67829601c59e48da1ad7c5cb0e814ce4d895e410c07025950790b9ed9a7707c2abe702f8b02b6f38eb238040917ac0a23d4a3ff336e712b8a61cdf15a7a0d155",
+      "size": 2366560
+    },
+    "debian/gcc-10_10.2.1-6/gcc-10_10.2.1-6.dsc": {
+      "sha1": "6b494d45f4a077c5eae80b30cc6c345973edb9a3",
+      "sha256": "24024c1e225ca968f37ce39047ff5f1058219976db9e88a807173c2f07fa6029",
+      "sha512": "ac6dc62ded28ae1cec2446056988a5120b164438fe684cca11a00edb17f13d256fe351fb5b4cbe462d700ca635f1759b27f7cb0d2a3e6f53911cb0ef1b34b166",
+      "size": 27632
+    },
+    "debian/gcc-10_10.2.1-6/gcc-10_10.2.1.orig.tar.xz": {
+      "sha1": "8ad27f9465511b4ae3b1bac4a6e03d54c050df82",
+      "sha256": "ea3c05faa381486e6b859c047dc14977418bf1ccda4567064e016493fd6fffec",
+      "sha512": "7281801880388a575a9d4d6d2a529b7eb53f8c617cf3dff83038adc4ceaa00024cee322bee1487ac2dd8bff9b9318093ddea9f375049294f254ca7f9006cc6cd",
+      "size": 84547844
+    },
+    "debian/glibc_2.31-13+deb11u13/glibc_2.31-13+deb11u13.debian.tar.xz": {
+      "sha1": "e03480f8295ca5ecd86d65afe3e3fb6637208a13",
+      "sha256": "e0be307cc8dc1538e2664aae71f5e3d2e0d7c40ff547c997523c591228cc7eda",
+      "sha512": "43ec44d1f2fbb18851cc33525e588702ab1db0fb2e9dd5516172356138c27162405a73b958f00df15a86d801414efa0f11b42cd215e2a3df113a6589839b04b5",
+      "size": 971240
+    },
+    "debian/glibc_2.31-13+deb11u13/glibc_2.31-13+deb11u13.dsc": {
+      "sha1": "d770f5ef0477a5db67b90bf4d0cad15a46314210",
+      "sha256": "c32a130c8e4fc140cd1f3376a972a4d058074b6f8e778813387b5446a26f4334",
+      "sha512": "aec5ab216ae6c4e26653fed68c5dfa420a8fed1b1f81550e8e3d8e54c46adb797d617fdac39fefc9ab4bc1096768176a721b21e6691773531632d745e369abce",
+      "size": 8388
+    },
+    "debian/glibc_2.31-13+deb11u13/glibc_2.31.orig.tar.xz": {
+      "sha1": "026f14aa2836ff3a56b32d17e71f9ddb29a2b7ec",
+      "sha256": "3dc7704b6166839c37d7047626fd199f3d4c09aca0d90e48c51c31c967dce34e",
+      "sha512": "e3f2bdc1631805766dc8535a7918121c86e7b5a3fd666d595380abc7d7f23a39337335b5ebeaedf1aa8478d1fe901e91c960fdb08c485f301eb6ebe0be714b85",
+      "size": 17254692
+    },
+    "debian/glibc_2.31-9/glibc_2.31-9.debian.tar.xz": {
+      "sha1": "c276c405aa11e3a7a4eee88a79a19fa2a7d7a3e5",
+      "sha256": "4d1644f39bfbbb2eec8c3e4aceda7472ee435a7a9bf73dc2967ddde0a2e35230",
+      "sha512": "70fa411ccffb56c879a1007544212ae8e8bfa0dde0980d46aacf2a197bcdc02de115d9c2206807d0058b7b88750c23cc7fefd895c68ff49abb711ef52c8a9e65",
+      "size": 902504
+    },
+    "debian/glibc_2.31-9/glibc_2.31-9.dsc": {
+      "sha1": "b80503b444cc6b04ea66a60551552fab550f3a3e",
+      "sha256": "5f4848ef9d3b98e3271ec9a8077b50147d37db93575fa73a9de487b095e2973c",
+      "sha512": "23beaf943a25a17c80b2e09bfef2bf0000a643eabf2983dbb8aaa6d8c944afcd75434d2263f9fc2b360cc3ea08086b03762358242ab162fd375bba54bf13a048",
+      "size": 8311
+    },
+    "debian/glibc_2.31-9/glibc_2.31.orig.tar.xz": {
+      "sha1": "026f14aa2836ff3a56b32d17e71f9ddb29a2b7ec",
+      "sha256": "3dc7704b6166839c37d7047626fd199f3d4c09aca0d90e48c51c31c967dce34e",
+      "sha512": "e3f2bdc1631805766dc8535a7918121c86e7b5a3fd666d595380abc7d7f23a39337335b5ebeaedf1aa8478d1fe901e91c960fdb08c485f301eb6ebe0be714b85",
+      "size": 17254692
+    },
+    "debian/linux_5.10.13-1/linux_5.10.13-1.debian.tar.xz": {
+      "sha1": "10b82510f07d799884a23c61504767f7eeb39758",
+      "sha256": "6fef4385cf488885f5ce5f9fc5b45b220f0ed426173305a5ce13683c19116ec0",
+      "sha512": "5e8342c84b6c8fbc58fabf2d485487fe8dcc590c2ad2241300721381fcf8ee5db39aa98a2308c96b6da61be72dd249404a9c70ab3cd7a8f1c0e2cfa8e0484713",
+      "size": 4005688
+    },
+    "debian/linux_5.10.13-1/linux_5.10.13-1.dsc": {
+      "sha1": "c2f824d2358a0e1d48cf26c53db45480159def1c",
+      "sha256": "910a5b687678ae2f3655923d411c42dac8a71a477269794154096fb4982a2f35",
+      "sha512": "09ec27d493903ec105d7ae7a925bd46627091cd362d1bc78689c266d75c3be530742f767e5ab3852cf26d692eca96428036cd8f958c0a5bf06b45867e9b25c6d",
+      "size": 195000
+    },
+    "debian/linux_5.10.13-1/linux_5.10.13.orig.tar.xz": {
+      "sha1": "758975dac538868546abf102daf883cd7e15ed27",
+      "sha256": "c04de3551864e52485fd100249df430840c995c9263aaa552b1b527d48f867ca",
+      "sha512": "02ce47475511d082d19b9d9d14c5d0af97e331db058d276b357d35a737a7b6b4620d6fdf83f388f588b559d1d4f07ff9280c5221b1f25df89f9f3954e18e55b4",
+      "size": 121445856
+    },
+    "debian/linux_5.10.247-1/linux_5.10.247-1.debian.tar.xz": {
+      "sha1": "b83f171d4b90ae1ec575be4ff7012e867f4af62a",
+      "sha256": "90014e16f6627a6b14733d55901580f5be24f99d510d5ece0228b54bcea033c1",
+      "sha512": "6b9a26169295d0d83dd367a2095deb3a344a5a38ad08fe9e25626262bb3798c02df927fead8602588638e8d3e4b76f984afec88112a2e520939999abbac2d9c3",
+      "size": 1769544
+    },
+    "debian/linux_5.10.247-1/linux_5.10.247-1.dsc": {
+      "sha1": "3dde2ab9e626ebaa06d78136760774626252346d",
+      "sha256": "4decac0295de58278eab28e88c98ecc4df8eeaa320f197a4b3a4211b77a065f5",
+      "sha512": "d5cd038a5803a20600f5b01a6f95787df7367d548da4fe0ed2e3209687ab5310f387d3b1c696d14a06fb612cdbef580787f8ac171d6e78dea0f33528fcfe15dc",
+      "size": 209429
+    },
+    "debian/linux_5.10.247-1/linux_5.10.247.orig.tar.xz": {
+      "sha1": "cf1ee5fcd11850b72802396180206062335aa730",
+      "sha256": "dce0db938fd1bd36b619301e2abaee5126420add50d8851a4312e5dad1abc3b1",
+      "sha512": "b49bdf3bc4c0c36218a91b5410c7b9eae9cb602a352fe022f9bb7d5be7811dffc7e4ca2a930fb1b23b4950481f0bbddf08e419fd0e1cc43b0c71d68dda257ef0",
+      "size": 122115324
+    }
+  },
+  "sources": {
+    "binutils_2.35.2-2": {
+      "dsc": "debian/binutils_2.35.2-2/binutils_2.35.2-2.dsc",
+      "inputs": {
+        "binutils_2.35.2-2.debian.tar.xz": "debian/binutils_2.35.2-2/binutils_2.35.2-2.debian.tar.xz",
+        "binutils_2.35.2.orig.tar.xz": "debian/binutils_2.35.2-2/binutils_2.35.2.orig.tar.xz"
+      },
+      "notices": {
+        "binutils_2.35.2-2.debian.tar.xz": {
+          "debian/copyright": "677c595f0afa160e1021627e7dcdcd1eb1741963b58d6cdf706eb3bacf9a9297"
+        },
+        "binutils_2.35.2.orig.tar.xz": {
+          "binutils-2.35.2/COPYING": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c",
+          "binutils-2.35.2/COPYING.LIB": "56bdea73b6145ef6ac5259b3da390b981d840c24cb03b8e1cbc678de7ecfa18d",
+          "binutils-2.35.2/COPYING3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "binutils-2.35.2/COPYING3.LIB": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+          "binutils-2.35.2/bfd/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "binutils-2.35.2/gas/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "binutils-2.35.2/include/COPYING": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c",
+          "binutils-2.35.2/include/COPYING3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "binutils-2.35.2/libiberty/COPYING.LIB": "32434afcc8666ba060e111d715bfdb6c2d5dd8a35fa4d3ab8ad67d8f850d2f2b",
+          "binutils-2.35.2/libiberty/copying-lib.texi": "2918aa121b28e45984a4493dd5d2ae04aafba648ab000c50bb4bfd3c85a174d3",
+          "binutils-2.35.2/zlib/contrib/dotzlib/LICENSE_1_0.txt": "36266a8fd073568394cb81cdb2b124f7fdae2c64c1a7ed09db34b4d22efa2951"
+        }
+      }
+    },
+    "cross-toolchain-base_53": {
+      "dsc": "debian/cross-toolchain-base_53/cross-toolchain-base_53.dsc",
+      "inputs": {
+        "cross-toolchain-base_53.tar.xz": "debian/cross-toolchain-base_53/cross-toolchain-base_53.tar.xz"
+      },
+      "notices": {
+        "cross-toolchain-base_53.tar.xz": {
+          "cross-toolchain-base/debian/copyright": "b84b47cde3276e6c004f735bfcb00ba2cda11ab6ed9fc9defe460db2c329e1f3"
+        }
+      }
+    },
+    "gcc-10-cross_15": {
+      "dsc": "debian/gcc-10-cross_15/gcc-10-cross_15.dsc",
+      "inputs": {
+        "gcc-10-cross_15.tar.xz": "debian/gcc-10-cross_15/gcc-10-cross_15.tar.xz"
+      },
+      "notices": {
+        "gcc-10-cross_15.tar.xz": {
+          "gcc-cross/debian/copyright": "f79f7fd47e6352dee4324730cbe1235a2b251d8c4bd689087e60c47a7019f438"
+        }
+      }
+    },
+    "gcc-10_10.2.1-6": {
+      "dsc": "debian/gcc-10_10.2.1-6/gcc-10_10.2.1-6.dsc",
+      "inputs": {
+        "gcc-10_10.2.1-6.debian.tar.xz": "debian/gcc-10_10.2.1-6/gcc-10_10.2.1-6.debian.tar.xz",
+        "gcc-10_10.2.1.orig.tar.xz": "debian/gcc-10_10.2.1-6/gcc-10_10.2.1.orig.tar.xz"
+      },
+      "notices": {
+        "gcc-10_10.2.1-6.debian.tar.xz": {
+          "debian/copyright": "719dd73912334e65a64c63fb1f7ccdacf70c27258570de0fb123b33d490eddf5",
+          "debian/copyright.in": "992fbbe4a9cae3f58d8d2d5b9c90727fd5b794d496685801f8dd724aa8004cfc"
+        },
+        "gcc-10_10.2.1.orig.tar.xz": {}
+      }
+    },
+    "glibc_2.31-13+deb11u13": {
+      "dsc": "debian/glibc_2.31-13+deb11u13/glibc_2.31-13+deb11u13.dsc",
+      "inputs": {
+        "glibc_2.31-13+deb11u13.debian.tar.xz": "debian/glibc_2.31-13+deb11u13/glibc_2.31-13+deb11u13.debian.tar.xz",
+        "glibc_2.31.orig.tar.xz": "debian/glibc_2.31-13+deb11u13/glibc_2.31.orig.tar.xz"
+      },
+      "notices": {
+        "glibc_2.31-13+deb11u13.debian.tar.xz": {
+          "debian/copyright": "40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987"
+        },
+        "glibc_2.31.orig.tar.xz": {
+          "glibc-2.31/COPYING": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+          "glibc-2.31/COPYING.LIB": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+          "glibc-2.31/LICENSES": "b33d0bd9f685b46853548814893a6135e74430d12f6d94ab3eba42fc591f83bc",
+          "glibc-2.31/posix/rxspencer/COPYRIGHT": "66994e75c03e014b084b4f4fdca49f37882bb3da8b0736b237c074c33d4b212a"
+        }
+      }
+    },
+    "glibc_2.31-9": {
+      "dsc": "debian/glibc_2.31-9/glibc_2.31-9.dsc",
+      "inputs": {
+        "glibc_2.31-9.debian.tar.xz": "debian/glibc_2.31-9/glibc_2.31-9.debian.tar.xz",
+        "glibc_2.31.orig.tar.xz": "debian/glibc_2.31-9/glibc_2.31.orig.tar.xz"
+      },
+      "notices": {
+        "glibc_2.31-9.debian.tar.xz": {
+          "debian/copyright": "40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987"
+        },
+        "glibc_2.31.orig.tar.xz": {
+          "glibc-2.31/COPYING": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+          "glibc-2.31/COPYING.LIB": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+          "glibc-2.31/LICENSES": "b33d0bd9f685b46853548814893a6135e74430d12f6d94ab3eba42fc591f83bc",
+          "glibc-2.31/posix/rxspencer/COPYRIGHT": "66994e75c03e014b084b4f4fdca49f37882bb3da8b0736b237c074c33d4b212a"
+        }
+      }
+    },
+    "linux_5.10.13-1": {
+      "dsc": "debian/linux_5.10.13-1/linux_5.10.13-1.dsc",
+      "inputs": {
+        "linux_5.10.13-1.debian.tar.xz": "debian/linux_5.10.13-1/linux_5.10.13-1.debian.tar.xz",
+        "linux_5.10.13.orig.tar.xz": "debian/linux_5.10.13-1/linux_5.10.13.orig.tar.xz"
+      },
+      "notices": {
+        "linux_5.10.13-1.debian.tar.xz": {
+          "debian/copyright": "fef446089d019a7cd9a2716a32bf4c1d914551cc99d5c2368782925255e3f390"
+        },
+        "linux_5.10.13.orig.tar.xz": {
+          "linux-5.10.13/COPYING": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+          "linux-5.10.13/Documentation/COPYING-logo": "10486db7007735c86ca687e57973c61d10b86804553551f1eed1e8e83210eaba",
+          "linux-5.10.13/Documentation/process/license-rules.rst": "eabaa82f704625a0be40f248f0888b236d320121a951ce6880099d5491b5e0ec",
+          "linux-5.10.13/Documentation/scsi/LICENSE.FlashPoint": "effc722d2f0ee223eaa9e1e352fb4ac421119dd9b5328f9e566489c17c6384c3",
+          "linux-5.10.13/Documentation/translations/it_IT/process/license-rules.rst": "bf90d52465d79494f004acde2cf3abd51e32669b870ca6bf3fa69d49fb9a6e36",
+          "linux-5.10.13/Documentation/translations/zh_CN/process/license-rules.rst": "ccbf1dfdd8682497720c61c663bd6288dd870d036004d5a5f22642c07abf5e07",
+          "linux-5.10.13/drivers/net/LICENSE.SRC": "926bbcf0ff4b061b3ee987a486877fc09fb1ecb506e3375652bd97d925c9cd12",
+          "linux-5.10.13/drivers/net/wireless/marvell/libertas/LICENSE": "d252a214b30d9a81ad9eb2e3b6b7e1c8ed75f40a43db173903f1d38559234a99",
+          "linux-5.10.13/fs/jffs2/LICENCE": "bf3c94946e93bf3def3106f0f5ef7e6ed86f82406edacaca1a20d445c6b00ffb",
+          "linux-5.10.13/tools/usb/usbip/COPYING": "cd5c66af63b509ccd75ec85fee41b6e5cbb77cd6bf9392a54900acc0f02be4a6"
+        }
+      }
+    },
+    "linux_5.10.247-1": {
+      "dsc": "debian/linux_5.10.247-1/linux_5.10.247-1.dsc",
+      "inputs": {
+        "linux_5.10.247-1.debian.tar.xz": "debian/linux_5.10.247-1/linux_5.10.247-1.debian.tar.xz",
+        "linux_5.10.247.orig.tar.xz": "debian/linux_5.10.247-1/linux_5.10.247.orig.tar.xz"
+      },
+      "notices": {
+        "linux_5.10.247-1.debian.tar.xz": {
+          "debian/copyright": "fef446089d019a7cd9a2716a32bf4c1d914551cc99d5c2368782925255e3f390"
+        },
+        "linux_5.10.247.orig.tar.xz": {
+          "linux-5.10.247/COPYING": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+          "linux-5.10.247/Documentation/COPYING-logo": "10486db7007735c86ca687e57973c61d10b86804553551f1eed1e8e83210eaba",
+          "linux-5.10.247/Documentation/process/license-rules.rst": "eabaa82f704625a0be40f248f0888b236d320121a951ce6880099d5491b5e0ec",
+          "linux-5.10.247/Documentation/scsi/LICENSE.FlashPoint": "effc722d2f0ee223eaa9e1e352fb4ac421119dd9b5328f9e566489c17c6384c3",
+          "linux-5.10.247/Documentation/translations/it_IT/process/license-rules.rst": "bf90d52465d79494f004acde2cf3abd51e32669b870ca6bf3fa69d49fb9a6e36",
+          "linux-5.10.247/Documentation/translations/zh_CN/process/license-rules.rst": "ccbf1dfdd8682497720c61c663bd6288dd870d036004d5a5f22642c07abf5e07",
+          "linux-5.10.247/drivers/net/LICENSE.SRC": "926bbcf0ff4b061b3ee987a486877fc09fb1ecb506e3375652bd97d925c9cd12",
+          "linux-5.10.247/drivers/net/wireless/marvell/libertas/LICENSE": "d252a214b30d9a81ad9eb2e3b6b7e1c8ed75f40a43db173903f1d38559234a99",
+          "linux-5.10.247/fs/jffs2/LICENCE": "bf3c94946e93bf3def3106f0f5ef7e6ed86f82406edacaca1a20d445c6b00ffb",
+          "linux-5.10.247/tools/usb/usbip/COPYING": "cd5c66af63b509ccd75ec85fee41b6e5cbb77cd6bf9392a54900acc0f02be4a6"
+        }
+      }
+    }
+  }
+}

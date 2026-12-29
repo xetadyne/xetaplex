@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Preserve Linux source bytes and the required context prefix in unified diffs.
+components/xetafs-direct/upstream/** -text diff whitespace=-blank-at-eof
+*.patch text eol=lf whitespace=-blank-at-eol,-space-before-tab,-blank-at-eof

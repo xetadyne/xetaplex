@@ -1,0 +1,273 @@
+# SPDX-License-Identifier: MIT
+version: "3"
+
+vars:
+  RUST_PACKAGES:
+    - components/xetafs-sync/bins/xetafsd
+    - components/xetafs-sync/examples
+    - components/xetafs-direct/receiver
+
+tasks:
+  kernel:extract:
+    desc: Extract the boot files from one decompressed guest disk
+    requires:
+      vars: [IMAGE_FILE, OUT]
+    cmds:
+      - >-
+        go run tools/kernel_disk/main.go tools/kernel_disk/gpt.go
+        tools/kernel_disk/inputs.go tools/kernel_disk/record.go
+        extract -image {{shellQuote .IMAGE_FILE}} -out {{shellQuote .OUT}}
+
+  kernel:evidence:
+    desc: Prepare tested disks and their sources for kernel:release
+    requires:
+      vars: [AMD64, ARM64, SETS, OUT]
+    cmds:
+      - >-
+        python3 -IB images/evidence.py stage
+        {{shellQuote .AMD64}} {{shellQuote .ARM64}}
+        {{shellQuote .SETS}} {{shellQuote .OUT}}
+
+  kernel:release:
+    desc: Assemble a local guest release for separate signing
+    requires:
+      vars: [TAG, INPUT, OUT, CREATED_AT, PREVIOUS]
+    cmds:
+      - |
+        set -eu
+        state=$(git status --porcelain --untracked-files=all)
+        if [ -n "$state" ]; then
+          echo 'Assemble from a clean checkout with output files outside it.' >&2
+          exit 1
+        fi
+        WITHDRAWALS={{shellQuote (.WITHDRAW | default "")}}
+        set -f
+        set --
+        for old in $WITHDRAWALS; do
+          set -- "$@" -withdraw "$old"
+        done
+        commit=$(git rev-parse --verify HEAD)
+        go build -o target/kernel_disk tools/kernel_disk/main.go \
+          tools/kernel_disk/gpt.go tools/kernel_disk/inputs.go tools/kernel_disk/record.go
+        go run tools/kernel_release/main.go tools/kernel_release/manifest.go \
+          tools/kernel_release/evidence.go tools/kernel_release/files.go \
+          tools/kernel_release/signature.go assemble \
+          -kernel-disk target/kernel_disk -source-commit "$commit" -guest-abi 1 \
+          -created-at {{shellQuote .CREATED_AT}} -tag {{shellQuote .TAG}} -previous {{shellQuote .PREVIOUS}} \
+          -in {{shellQuote .INPUT}} -out {{shellQuote .OUT}} "$@"
+
+  kernel:verify:
+    desc: Authenticate and check a complete signed guest release offline
+    requires:
+      vars: [INPUT, PUBLIC_KEY]
+    cmds:
+      - |
+        if [ -z {{shellQuote .PUBLIC_KEY}} ]; then
+          echo 'An independent trusted public key is required.' >&2
+          exit 1
+        fi
+      - >-
+        go build -o target/kernel_disk tools/kernel_disk/main.go tools/kernel_disk/gpt.go
+        tools/kernel_disk/inputs.go tools/kernel_disk/record.go
+      - >-
+        go run tools/kernel_release/main.go tools/kernel_release/manifest.go
+        tools/kernel_release/evidence.go tools/kernel_release/files.go
+        tools/kernel_release/signature.go verify
+        -kernel-disk target/kernel_disk -dir {{shellQuote .INPUT}} -public-key {{shellQuote .PUBLIC_KEY}}
+
+  kernel:k3s:inventory:
+    desc: Inspect a local K3s air-gap archive and print JSON
+    silent: true
+    requires:
+      vars:
+        - name: CPU
+          enum: [amd64, arm64]
+        - INPUT
+    env:
+      K3S_INPUT: '{{.INPUT}}'
+    cmds:
+      - >-
+        go run tools/k3s_inventory/main.go {{.CPU}}
+        "$K3S_INPUT/k3s-airgap-images-{{.CPU}}.tar.zst"
+        "$K3S_INPUT/k3s-images.txt"
+
+  hooks:install:
+    desc: Enable 80-column commit message formatting for this clone
+    cmds:
+      - sh tools/install-hooks.sh
+
+  fetch:
+    desc: Download the locked Rust dependencies before working offline
+    cmds:
+      - for: { var: RUST_PACKAGES }
+        cmd: cargo fetch --locked --manifest-path {{.ITEM}}/Cargo.toml
+
+  fmt:
+    desc: Format the Rust packages and Go tools
+    cmds:
+      - for: { var: RUST_PACKAGES }
+        cmd: cargo fmt --manifest-path {{.ITEM}}/Cargo.toml
+      - go fmt ./tools/format_commit_message/*.go
+      - go fmt ./tools/k3s_inventory/*.go
+      - go fmt ./tools/debian_root/*.go
+      - go fmt ./tools/kernel_disk/*.go
+      - go fmt ./tools/kernel_release/*.go
+
+  lint:
+    desc: Check formatting, run Clippy and vet the Go tools
+    cmds:
+      - for: { var: RUST_PACKAGES }
+        cmd: cargo fmt --manifest-path {{.ITEM}}/Cargo.toml --check
+      - for: { var: RUST_PACKAGES }
+        cmd: >-
+          cargo clippy --locked --offline --manifest-path {{.ITEM}}/Cargo.toml
+          --all-targets -- -D warnings
+      - go vet ./tools/format_commit_message/*.go
+      - go vet ./tools/k3s_inventory/*.go
+      - go vet ./tools/debian_root/*.go
+      - go vet ./tools/kernel_disk/*.go
+      - go vet ./tools/kernel_release/*.go
+      - |
+        files=$(gofmt -l tools/format_commit_message/*.go tools/k3s_inventory/*.go tools/debian_root/*.go tools/kernel_disk/*.go tools/kernel_release/*.go)
+        if [ -n "$files" ]; then
+          echo "$files" >&2
+          exit 1
+        fi
+
+  test:
+    desc: Run the host tests, source checks and observation vectors
+    cmds:
+      - go test ./tools/format_commit_message/*.go
+      - go test ./tools/k3s_inventory/*.go
+      - go test ./tools/debian_root/*.go
+      - go test ./tools/kernel_disk/*.go
+      - go test ./tools/kernel_release/*.go
+      - python3 -IB tools/publication/test_publish.py
+      - bash .github/scripts/test-merge.sh
+      - for: { var: RUST_PACKAGES }
+        cmd: cargo test --locked --offline --manifest-path {{.ITEM}}/Cargo.toml
+      - python3 -B images/kubernetes/test_sources.py
+      - python3 -B images/kubernetes/test_layer_sources.py
+      - python3 -B images/kubernetes/test_busybox_sources.py
+      - python3 -B images/kubernetes/test_rebuild_pause.py
+      - python3 -B images/alpine/test_sources.py
+      - python3 -B images/test_program_sources.py
+      - python3 -IB images/test_evidence.py
+      - python3 -B images/inventory/test_inventory.py
+      - python3 -IB images/source_sets/test_assemble.py
+      - python3 components/xetafs-direct/scripts/test_source.py
+      - >-
+        python3 components/xetafs-sync/scripts/check-build.py self-test
+      - >-
+        python3 components/xetafs-sync/scripts/check-build.py vectors
+        components/xetafs-direct/tests/observation-v1.txt
+
+  build:
+    desc: Build the broker and direct-peer examples for this host
+    cmds:
+      - >-
+        cargo build --locked --offline --bin broker
+        --manifest-path components/xetafs-sync/examples/Cargo.toml
+      - >-
+        cargo build --locked --offline --bin direct-peer
+        --manifest-path components/xetafs-direct/receiver/Cargo.toml
+
+  build:guest:
+    desc: Build both Linux guest programs for CPU=aarch64 or CPU=x86_64
+    requires:
+      vars:
+        - name: CPU
+          enum: [aarch64, x86_64]
+    env:
+      RUSTFLAGS: -Clinker-flavor=ld.lld -Clinker=rust-lld -Clink-self-contained=yes
+    cmds:
+      - >-
+        cargo build --locked --offline --target {{.CPU}}-unknown-linux-musl
+        --manifest-path components/xetafs-sync/bins/xetafsd/Cargo.toml
+        --bin xetafsd
+      - >-
+        cargo build --locked --offline --target {{.CPU}}-unknown-linux-musl
+        --manifest-path components/xetafs-direct/receiver/Cargo.toml
+        --bin xetafs-direct-receiver
+
+  modules:prepare:
+    desc: Apply and verify the Direct patches (-- NEW_DIRECTORY)
+    cmds:
+      - python3 components/xetafs-direct/scripts/source.py prepare {{.CLI_ARGS}}
+
+  kernel:linux:fetch:
+    desc: Fetch and verify the signed kernel inputs
+    requires:
+      vars: [CACHE]
+    env:
+      CACHE: '{{.CACHE}}'
+    cmds:
+      - python3 kernel/build.py fetch "$CACHE"
+
+  kernel:linux:build:
+    desc: Build the kernel and modules on native Linux
+    requires:
+      vars:
+        - name: CPU
+          enum: [amd64, arm64]
+        - CACHE
+        - OUT
+    env:
+      CACHE: '{{.CACHE}}'
+      OUT: '{{.OUT}}'
+    cmds:
+      - python3 kernel/build.py build {{.CPU}} "$CACHE" "$OUT"
+
+  kernel:linux:test:
+    desc: Load and unload the modules in a networkless test guest
+    requires:
+      vars: [OUT]
+    env:
+      OUT: '{{.OUT}}'
+    cmds:
+      - sh kernel/test.sh "$OUT/payload"
+
+  kernel:fetch:
+    desc: Fetch the guest build inputs
+    requires:
+      vars:
+        - name: CPU
+          enum: [amd64, arm64]
+        - CACHE
+        - OUT
+    env:
+      CACHE: '{{.CACHE}}'
+      OUT: '{{.OUT}}'
+      CPU: '{{.CPU}}'
+    cmds:
+      - bash images/native.sh fetch "$CPU" "$CACHE" "$OUT"
+
+  kernel:build:
+    desc: Build the kernel and all four guest disks offline
+    requires:
+      vars:
+        - name: CPU
+          enum: [amd64, arm64]
+        - CACHE
+        - OUT
+    env:
+      CACHE: '{{.CACHE}}'
+      OUT: '{{.OUT}}'
+      CPU: '{{.CPU}}'
+    cmds:
+      - bash images/native.sh build "$CPU" "$CACHE" "$OUT"
+
+  kernel:test:
+    desc: Boot the kernel and all four guest disks under QEMU
+    requires:
+      vars:
+        - name: CPU
+          enum: [amd64, arm64]
+        - CACHE
+        - OUT
+    env:
+      CACHE: '{{.CACHE}}'
+      OUT: '{{.OUT}}'
+      CPU: '{{.CPU}}'
+    cmds:
+      - bash images/native.sh test "$CPU" "$CACHE" "$OUT"

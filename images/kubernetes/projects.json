@@ -1,0 +1,97 @@
+{
+  "GoogleContainerTools/distroless": {
+    "commit": "b105d3858691c056fca3cc29ca6e33060ca3f2ef",
+    "sha256": "ef5082c46797ae72aa1c56263dabf993ad9698182d665260d94f8c6c7af7a448",
+    "size": 151356
+  },
+  "coredns/coredns": {
+    "commit": "a6fde3fe339c6ec848447e11cc9796be8c97b4e0",
+    "sha256": "94c2c332ce7cdd724da9caead82e145b322e0d0590f77984c252dd659bf335c0",
+    "size": 1093425
+  },
+  "flannel-io/cni-plugin": {
+    "commit": "0940aaf4a0edda6c9bcd9bc34b3466a0d579ddda",
+    "sha256": "f4fda6d5564e054d82421030ffb2bcd0800fb643fc6f27695b47392ae09699ea",
+    "size": 30279
+  },
+  "helm/helm": {
+    "commit": "c0d08d0d6d9424d4a14febb5e8a3e51b0dd00dff",
+    "sha256": "5813dcddd4bd57f316e2331080959d53a5c3c6b51a2e2d2119098c1a1a506cb4",
+    "size": 1061253
+  },
+  "helm/helm-mapkubeapis": {
+    "commit": "a8a487a350db0ca85fb4247afb7e220d5f254b6f",
+    "sha256": "1dac9c76812dd37c32093c78ff214c3a5bb36e443c2c00ecf9d34e2fe90eff20",
+    "size": 43686
+  },
+  "k3s-io/containerd": {
+    "commit": "203605655a9ab5f95ef12485464f9b0ec78f634d",
+    "sha256": "301c476cef6b9d8be08997c18f72aa4185f7dcfbc255287d701ed30fddd4a8a6",
+    "size": 13930323
+  },
+  "k3s-io/helm-set-status": {
+    "commit": "aa683c2b38a34bbd7261c5cd59e8d7c02e9d5c6e",
+    "sha256": "d4882d5a9f6abacca6ae2c962f94403b2eb2e7d0553fe9a06a1eec28893b74e1",
+    "size": 26099
+  },
+  "k3s-io/k3s": {
+    "commit": "131e6d9a0cfebfa9824f44878737e02890b9f5de",
+    "sha256": "fcc85f34bffe061478dc2dbb7eb217e1b6710be317e93a9e8191d1d12c324018",
+    "size": 777849
+  },
+  "k3s-io/k3s-charts": {
+    "commit": "2592cc05154ada6333f877d0cc279c25d0c1488b",
+    "sha256": "9cbcc5a2197ba44dbbd7bc254217a6734d136ff11a180419e62b903fbf87787c",
+    "size": 15578699
+  },
+  "k3s-io/k3s-root": {
+    "commit": "1031ce26d1a575a7e073685c3f3341c20da27efc",
+    "sha256": "293577020b9c84ac45808d89ca9032bba7fdea53d42f1247e425528edd945500",
+    "size": 53061
+  },
+  "k3s-io/klipper-helm": {
+    "commit": "ad84b45f5990c55281030a6401e11eb74ccf361e",
+    "sha256": "92c6f7b515d4d2e3eaf0c7c663b90e367818eda7f392b9d984956dc4731c35f8",
+    "size": 13026
+  },
+  "k3s-io/klipper-lb": {
+    "commit": "0c5f4c91e9517a26833576ccc6abf31107082c38",
+    "sha256": "412f0e4e1a549ae42b1828ab14fcc1c1d25451ed883a835646efeee2e57ad08c",
+    "size": 8421
+  },
+  "kubernetes-sigs/metrics-server": {
+    "commit": "550205bb75d8997b3d61d55f3972c302cede0545",
+    "sha256": "dfac268a380337c386b73e24e00f08309b6617a56dc4f92833702e166ca79820",
+    "size": 142268
+  },
+  "opencontainers/runc": {
+    "commit": "46365c62967c76a765a5e347f48f0c7b3b571fe9",
+    "sha256": "ce378072179f55547e944e4c54fb7f6085ec496b23a76882aeaed105a37095a3",
+    "size": 2669062
+  },
+  "rancher/local-path-provisioner": {
+    "commit": "49b2be8e26d6d34c9afaa21fa33108d2e82f8955",
+    "sha256": "2b95efae90cd01de97dd9809739d24b0ad2ccaded6e86e308f71733b690b3de8",
+    "size": 6977659
+  },
+  "rancher/plugins": {
+    "commit": "413c9c219e9021d7bd8ab64a696655ab45382382",
+    "sha256": "802826ab41f9eaa5b2c4ab45bc3e40044ea823aea46539506f1b1b9c8a2a7629",
+    "size": 4200838
+  },
+  "traefik/traefik": {
+    "commit": "7dafd6dba371bd1aee70c443c2975c229c969711",
+    "sha256": "ed67b81f62343eada7c7b5d0f27a3cb5c0153b1fe4d417ebc9506b8c6b197fed",
+    "size": 13729695
+  },
+  "traefik/traefik-helm-chart": {
+    "commit": "cb6cedfce0ae38aba44e1bc649906df0deb01cc4",
+    "sha256": "76b541d7b1bdc2b064f1195b7f7203379242bb349274b4e90014326b9aa6aaae",
+    "size": 446666
+  },
+  "traefik/traefik-library-image": {
+    "commit": "991f7219c159647ae8011a7cee88ac500ef9aeeb",
+    "sha256": "0177b7d41df7edb5010353b27e5eaaf240a2aef50c255ec7145550e419ec7f18",
+    "size": 13516
+  }
+}

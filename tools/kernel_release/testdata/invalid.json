@@ -1,0 +1,267 @@
+[
+  {
+    "name": "unknown schema",
+    "find": "\"schema\": 1",
+    "replace": "\"schema\": 2"
+  },
+  {
+    "name": "duplicate field",
+    "find": "\"schema\": 1,",
+    "replace": "\"schema\": 1,\n  \"schema\": 1,"
+  },
+  {
+    "name": "unknown field",
+    "find": "\"schema\": 1,",
+    "replace": "\"schema\": 1,\n  \"url\": \"https://example.com/\","
+  },
+  {
+    "name": "missing field",
+    "find": "  \"guestAbi\": 1,\n",
+    "replace": ""
+  },
+  {
+    "name": "other whitespace",
+    "find": "\"schema\": 1",
+    "replace": "\"schema\":1"
+  },
+  {
+    "name": "trailing data",
+    "find": "\n}\n",
+    "replace": "\n}\n{}\n"
+  },
+  {
+    "name": "missing final newline",
+    "find": "\n}\n",
+    "replace": "\n}"
+  },
+  {
+    "name": "truncated document",
+    "find": "\n}\n",
+    "replace": "\n"
+  },
+  {
+    "name": "other repository",
+    "find": "\"xetadyne/xetaplex\"",
+    "replace": "\"example/xetaplex\""
+  },
+  {
+    "name": "malformed tag",
+    "find": "\"tag\": \"kernel-7.3.11-xetaplex.1\"",
+    "replace": "\"tag\": \"kernel-7.3.11-xetaplex.01\""
+  },
+  {
+    "name": "kernel version differs from tag",
+    "find": "\"kernelVersion\": \"7.3.11\"",
+    "replace": "\"kernelVersion\": \"7.3.12\""
+  },
+  {
+    "name": "revision differs from tag",
+    "find": "\"revision\": 1",
+    "replace": "\"revision\": 2"
+  },
+  {
+    "name": "abbreviated commit",
+    "find": "\"0123456789abcdef0123456789abcdef01234567\"",
+    "replace": "\"0123456\""
+  },
+  {
+    "name": "time with offset",
+    "find": "12:00:00Z",
+    "replace": "12:00:00+00:00"
+  },
+  {
+    "name": "time with fractional seconds",
+    "find": "12:00:00Z",
+    "replace": "12:00:00.5Z"
+  },
+  {
+    "name": "guest ABI of zero",
+    "find": "\"guestAbi\": 1",
+    "replace": "\"guestAbi\": 0"
+  },
+  {
+    "name": "guest ABI as text",
+    "find": "\"guestAbi\": 1",
+    "replace": "\"guestAbi\": \"1\""
+  },
+  {
+    "name": "fractional guest ABI",
+    "find": "\"guestAbi\": 1",
+    "replace": "\"guestAbi\": 1.5"
+  },
+  {
+    "name": "unknown CPU",
+    "find": "\"cpu\": \"amd64\"",
+    "replace": "\"cpu\": \"riscv64\""
+  },
+  {
+    "name": "duplicate combination",
+    "find": "\"cpu\": \"amd64\",\n      \"name\": \"xetaplex-utility-amd64.img.zst\"",
+    "replace": "\"cpu\": \"arm64\",\n      \"name\": \"xetaplex-utility-arm64.img.zst\""
+  },
+  {
+    "name": "path in image name",
+    "find": "\"xetaplex-utility-amd64.img.zst\"",
+    "replace": "\"../xetaplex-utility-amd64.img.zst\""
+  },
+  {
+    "name": "image of 2 GiB",
+    "find": "\"size\": 21000000",
+    "replace": "\"size\": 2147483648"
+  },
+  {
+    "name": "negative size",
+    "find": "\"size\": 21000000",
+    "replace": "\"size\": -1"
+  },
+  {
+    "name": "uppercase digest",
+    "find": "\"a00123456789abcdef",
+    "replace": "\"A00123456789ABCDEF"
+  },
+  {
+    "name": "short digest",
+    "find": "\"a00123456789abcdef",
+    "replace": "\""
+  },
+  {
+    "name": "other kernel release",
+    "find": "\"kernelRelease\": \"7.3.11-xetaplex.1\"",
+    "replace": "\"kernelRelease\": \"7.3.11-xetaplex.2\""
+  },
+  {
+    "name": "wrong distro",
+    "find": "\"distro\": \"alpine\"",
+    "replace": "\"distro\": \"debian\""
+  },
+  {
+    "name": "runtime version for utility",
+    "find": "\"distroVersion\": \"3.24.1\",\n      \"kernel\"",
+    "replace": "\"distroVersion\": \"3.24.1\",\n      \"runtimeVersion\": \"2.3.4\",\n      \"kernel\""
+  },
+  {
+    "name": "missing runtime version for container",
+    "find": "      \"runtimeVersion\": \"2.3.4\",\n",
+    "replace": ""
+  },
+  {
+    "name": "kernel differs between kinds",
+    "find": "\"d00123456789abcdef",
+    "replace": "\"f00123456789abcdef"
+  },
+  {
+    "name": "one digest for two sizes",
+    "find": "\"c00123456789abcdef",
+    "replace": "\"d00123456789abcdef"
+  },
+  {
+    "name": "kernel inside the partition table",
+    "find": "\"offset\": 1048576",
+    "replace": "\"offset\": 0"
+  },
+  {
+    "name": "initramfs overlaps the kernel",
+    "find": "\"offset\": 14680064",
+    "replace": "\"offset\": 13631488"
+  },
+  {
+    "name": "initramfs outside the disk",
+    "find": "\"rawSize\": 25165824",
+    "replace": "\"rawSize\": 23068672"
+  },
+  {
+    "name": "wrong root partition",
+    "find": "\"rootPartition\": 3",
+    "replace": "\"rootPartition\": 2"
+  },
+  {
+    "name": "root partition of zero for utility",
+    "find": "      \"sourceSets\"",
+    "replace": "      \"rootPartition\": 0,\n      \"sourceSets\""
+  },
+  {
+    "name": "unknown source reference",
+    "find": "        \"alpine\"\n",
+    "replace": "        \"other\"\n"
+  },
+  {
+    "name": "missing source reference",
+    "find": "        \"alpine\",\n        \"kubernetes\"\n",
+    "replace": "        \"alpine\"\n"
+  },
+  {
+    "name": "missing boot source reference for debian",
+    "find": "        \"alpine\",\n        \"debian\"\n",
+    "replace": "        \"debian\"\n"
+  },
+  {
+    "name": "source references out of order",
+    "find": "        \"kernel\",\n        \"alpine\"\n",
+    "replace": "        \"alpine\",\n        \"kernel\"\n"
+  },
+  {
+    "name": "duplicate source reference",
+    "find": "        \"alpine\"\n",
+    "replace": "        \"alpine\",\n        \"alpine\"\n"
+  },
+  {
+    "name": "duplicate source set",
+    "find": "\"id\": \"alpine\"",
+    "replace": "\"id\": \"kernel\""
+  },
+  {
+    "name": "path in source name",
+    "find": "\"sources-kernel.tar.zst\"",
+    "replace": "\"/sources-kernel.tar.zst\""
+  },
+  {
+    "name": "single part differs from archive",
+    "find": "\"sha256\": \"e00123456789abcdef",
+    "replace": "\"sha256\": \"f00123456789abcdef"
+  },
+  {
+    "name": "parts out of order",
+    "find": ".part001",
+    "replace": ".part002"
+  },
+  {
+    "name": "parts do not add up",
+    "find": "\"size\": 500000000",
+    "replace": "\"size\": 499999999"
+  },
+  {
+    "name": "withdrawn tags are null",
+    "find": "[\n    \"kernel-7.3.10-xetaplex.1\",\n    \"kernel-7.3.10-xetaplex.2\"\n  ]",
+    "replace": "null"
+  },
+  {
+    "name": "malformed withdrawn tag",
+    "find": "\"kernel-7.3.10-xetaplex.1\"",
+    "replace": "\"7.3.10-xetaplex.1\""
+  },
+  {
+    "name": "duplicate withdrawn tag",
+    "find": "\"kernel-7.3.10-xetaplex.1\"",
+    "replace": "\"kernel-7.3.10-xetaplex.2\""
+  },
+  {
+    "name": "release withdraws itself",
+    "find": "\"kernel-7.3.10-xetaplex.2\"",
+    "replace": "\"kernel-7.3.11-xetaplex.1\""
+  },
+  {
+    "name": "newer revision withdrawn",
+    "find": "\"kernel-7.3.10-xetaplex.2\"",
+    "replace": "\"kernel-7.3.11-xetaplex.2\""
+  },
+  {
+    "name": "newer kernel version withdrawn",
+    "find": "\"kernel-7.3.10-xetaplex.2\"",
+    "replace": "\"kernel-7.3.12-xetaplex.1\""
+  },
+  {
+    "name": "newer kernel series withdrawn",
+    "find": "\"kernel-7.3.10-xetaplex.2\"",
+    "replace": "\"kernel-7.4.0-xetaplex.1\""
+  }
+]

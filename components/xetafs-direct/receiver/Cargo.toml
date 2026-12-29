@@ -1,0 +1,12 @@
+# Standalone Direct directory-observation receiver.
+[package]
+name = "xetafs-direct-receiver"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[workspace]
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "=0.2.186"

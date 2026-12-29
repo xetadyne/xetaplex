@@ -1,0 +1,222 @@
+# SPDX-License-Identifier: MIT
+name: Inventory K3s air-gap images
+
+on:
+  workflow_dispatch:
+    inputs:
+      relink:
+        description: Relink the cgo programs in native Alpine builders
+        type: boolean
+        default: false
+      busybox:
+        description: Compare the air-gap BusyBox in native Debian builders
+        type: boolean
+        default: false
+      rebuild:
+        description: Rebuild and compare the embedded utilities offline
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        cpu: [amd64, arm64]
+    env:
+      CPU: ${{ matrix.cpu }}
+      GOPROXY: "off"
+      GOTOOLCHAIN: local
+      CGO_ENABLED: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test inventory tools
+        run: |
+          go version
+          go vet ./tools/k3s_inventory/*.go
+          go test ./tools/k3s_inventory/*.go
+      - name: Fetch upstream GitHub release files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          program=k3s
+          if [ "$CPU" = arm64 ]; then program=k3s-arm64; fi
+          echo "PROGRAM=$program" >> "$GITHUB_ENV"
+          gh release download 'v1.35.11+k3s1' --repo k3s-io/k3s \
+            --pattern "k3s-airgap-images-${CPU}.tar.zst" \
+            --pattern "$program" --pattern k3s-images.txt --dir "$RUNNER_TEMP"
+      - name: Verify and inspect without running images
+        run: |
+          go run tools/k3s_inventory/main.go "$CPU" \
+            "$RUNNER_TEMP/k3s-airgap-images-${CPU}.tar.zst" \
+            "$RUNNER_TEMP/k3s-images.txt" > "k3s-${CPU}.json"
+          go run tools/k3s_inventory/main.go --binary "$CPU" \
+            "$RUNNER_TEMP/$PROGRAM" > "executable-${CPU}.json"
+          sha256sum "k3s-${CPU}.json" "executable-${CPU}.json"
+      - name: Resolve the embedded utilities and build tools
+        run: |
+          python3 -IB images/kubernetes/root_config.py "$CPU" \
+            "$RUNNER_TEMP/inputs" . --fetch
+      - name: Retain only the inventory
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: k3s-inventory-${{ matrix.cpu }}
+          path: |
+            k3s-${{ matrix.cpu }}.json
+            executable-${{ matrix.cpu }}.json
+            buildroot-${{ matrix.cpu }}.json
+            buildroot-${{ matrix.cpu }}.config
+          if-no-files-found: error
+          retention-days: 14
+      - name: Check the static pause build against the layer
+        run: |
+          python3 -IB images/kubernetes/rebuild_pause.py "$CPU" "k3s-${CPU}.json"
+
+      - name: Prepare the utility rebuild
+        if: inputs.rebuild
+        run: |
+          ubuntu=/etc/apt/sources.list.d/ubuntu.sources
+          test -s "$ubuntu"
+          sources=(-o "Dir::Etc::sourcelist=$ubuntu" -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${sources[@]}" update
+          sudo apt-get "${sources[@]}" install --no-install-recommends -y \
+            bc build-essential bzip2 cmake cpio file gawk git gzip libncurses-dev \
+            lz4 patch python3 rsync unzip wget xz-utils zstd
+          python3 -B images/kubernetes/root_sources.py fetch "$RUNNER_TEMP/inputs" > /dev/null
+          df -h "$RUNNER_TEMP"
+      - name: Rebuild without network access
+        if: inputs.rebuild
+        run: |
+          bash images/kubernetes/compare_tools.sh "$CPU" \
+            "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/output" "executable-$CPU.json"
+      - name: Save only the comparison
+        if: always() && inputs.rebuild && !cancelled()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: k3s-comparison-${{ matrix.cpu }}
+          path: ${{ runner.temp }}/output/compare-${{ matrix.cpu }}.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  busybox:
+    if: inputs.busybox
+    needs: inventory
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - cpu: amd64
+            runner: ubuntu-24.04
+          - cpu: arm64
+            runner: ubuntu-24.04-arm
+    env:
+      CPU: ${{ matrix.cpu }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: k3s-inventory-*
+          path: ${{ runner.temp }}/reports
+          merge-multiple: true
+      - name: Fetch the reviewed BusyBox and glibc sources
+        run: |
+          test "$(dpkg --print-architecture)" = "$CPU"
+          python3 -IB images/kubernetes/busybox_sources.py fetch \
+            "$RUNNER_TEMP/reports" "$RUNNER_TEMP/cache" > /dev/null
+      - name: Prepare a native Debian builder
+        run: |
+          ubuntu=/etc/apt/sources.list.d/ubuntu.sources
+          test -s "$ubuntu"
+          sources=(-o "Dir::Etc::sourcelist=$ubuntu" -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${sources[@]}" update
+          sudo apt-get "${sources[@]}" install --no-install-recommends -y \
+            mmdebstrap gnupg gpgv debian-archive-keyring
+          bash images/debian/keyring.sh "$RUNNER_TEMP/keys"
+          # Allow apt's sandbox to read the public archive keyring.
+          chmod 0755 "$RUNNER_TEMP/keys"
+          chmod 0644 "$RUNNER_TEMP/keys/debian.gpg"
+          root="$RUNNER_TEMP/root"
+          snapshot=https://snapshot.debian.org/archive/debian/20261101T000000Z/
+          sudo -n unshare --mount -- mmdebstrap --mode=root --variant=apt \
+            --format=directory --keyring="$RUNNER_TEMP/keys/debian.gpg" \
+            --include=build-essential,bzip2,libc-bin,patch,python3 \
+            --aptopt='Acquire::Retries "3"' trixie "$root" \
+            "deb [check-valid-until=no] $snapshot trixie main"
+          for package in libc-bin libc6; do
+            version=$(sudo -n chroot "$root" dpkg-query -W -f='${Version}' "$package")
+            test "$version" = 2.41-12+deb13u4
+          done
+          sudo -n install -d -m 0755 "$root/src/images"
+          sudo -n cp -R images/{alpine,kubernetes} "$root/src/images/"
+          sudo -n cp -R "$RUNNER_TEMP"/{reports,cache} "$root/src/"
+          sudo -n install -d -o 65534 -g 65534 -m 0755 "$root/output"
+      - name: Rebuild and compare without network access
+        run: |
+          sudo -n unshare --net -- chroot --userspec=65534:65534 \
+            "$RUNNER_TEMP/root" /usr/bin/python3 -IB \
+            /src/images/kubernetes/busybox_compare.py /src/reports /src/cache /output
+          for name in "busybox-$CPU.config" "busybox-compare-$CPU.json"; do
+            item="$RUNNER_TEMP/root/output/$name"
+            test -f "$item" && test ! -L "$item" || exit 1
+            cp "$item" .
+          done
+      - name: Save only the comparison and configuration
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: busybox-comparison-${{ matrix.cpu }}
+          path: |
+            busybox-${{ matrix.cpu }}.config
+            busybox-compare-${{ matrix.cpu }}.json
+          if-no-files-found: error
+          retention-days: 14
+
+  relink:
+    if: inputs.relink
+    needs: inventory
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - cpu: amd64
+            runner: ubuntu-24.04
+          - cpu: arm64
+            runner: ubuntu-24.04-arm
+    env:
+      CPU: ${{ matrix.cpu }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: k3s-inventory-*
+          path: ${{ runner.temp }}/reports
+          merge-multiple: true
+      - name: Collect and verify the program and library sources
+        run: |
+          python3 -IB images/kubernetes/sources.py fetch \
+            "$RUNNER_TEMP/reports" "$RUNNER_TEMP/cache" > /dev/null
+          python3 -IB images/source_sets/runtime.py fetch kubernetes \
+            "$RUNNER_TEMP/runtime"
+      - name: Prepare the builder and relink offline
+        run: bash images/kubernetes/relink_root.sh "$CPU" "$RUNNER_TEMP"
+      - name: Save only the relink evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: relink-${{ matrix.cpu }}
+          path: relink-${{ matrix.cpu }}.json
+          if-no-files-found: error
+          retention-days: 14

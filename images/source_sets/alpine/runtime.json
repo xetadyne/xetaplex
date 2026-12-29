@@ -1,0 +1,165 @@
+{
+  "files": {
+    "distfiles/v3.25/go1.27.4.src.tar.gz": {
+      "sha256": "73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099",
+      "sha512": "bc5cb8bd8a92293afbb0ea2d949453fede75706ee94147dd163b336913acb4b5cf3c41c861d7f0c1a4a6373856720eb44032bf5916054f0d8fb926657fb5b754",
+      "size": 35153471
+    },
+    "distfiles/v3.25/go1.27.5.src.tar.gz": {
+      "sha256": "72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779",
+      "sha512": "01f9ab35cf9860028a5f8528823658c7e4905404719e7714ea7e6978748c9817401c1361d3e025e12cc3f07b3cabdedc1910a5cc4a8adc75b3d578eb92dabace",
+      "size": 35216288
+    },
+    "distfiles/v3.25/musl-1.2.5.tar.gz": {
+      "sha256": "a9a118bbe84d8764da0ea0d28b3ab3fae8477fc7e4085d90102b8596fc7c75e4",
+      "sha512": "7bb7f7833923cd69c7a1a9b8a5f1784bfd5289663eb6061dcd43d583e45987df8a68a1be05d75cc1c88a3f5b610653d1a70f4a9cff4d8f7fd41ae73ee058c17c",
+      "size": 1080786
+    },
+    "distfiles/v3.25/rustc-1.99.1-src.tar.xz": {
+      "sha256": "6451598a99e77f07571960f6b21d577399d3a30f33e80cbd2e3a4aae6535d265",
+      "sha512": "641fb7ebb205cc8fc7a05d79f1353ae4aedf5a1080cd3928da51865b6b7ec721c755992c8bfdcc9fe93893dfac15439093e78580e7a78913a7f1db4e3b6f95e8",
+      "size": 265270392
+    },
+    "distfiles/v3.25/skalibs-2.16.0.0.tar.gz": {
+      "sha256": "90a3deda94a40d7d6a4495fe6feaf91c0185e0428d59cbd150a1a468741269aa",
+      "sha512": "1eb8d49b22efdeae39507dc8d54dc434fb18519d021e12bb888d714d1833a4ef96a111c371979ef7dac564642da2a82f3ad3261c569d37388f7ae731351c7fa5",
+      "size": 269049
+    },
+    "distfiles/v3.25/utmps-0.1.3.4.tar.gz": {
+      "sha256": "12dcc102ad6ac81f81aecc4950733db94f35081947054b9b1473cac5c90810bc",
+      "sha512": "e0878a69fb6c25637eadefc96041034a13ae9393ddb369d23f75dde96382a89d18e3f2920e17309d1be58fe4d4e0c0c471f8be766feccca4dd3081318e0928da",
+      "size": 35835
+    },
+    "recipes/community/go-39e14de41663c6d3537f19962a98ac6b73902bac.tar.gz": {
+      "sha256": "379f1ac5921cacaffc016fa5ed20c3a6af0add87f04e68b7c25badb4a8ce019c",
+      "sha512": "d0d02429c61bfa0630a4f163bc55025b3c657872d4d49e401fab77be3c9cba3f7d4e36a71b9ec8c3957f90b1b5fca27f1582095e9ffed0666bc2d85ff8af1a46",
+      "size": 5643
+    },
+    "recipes/community/go-4025a1540ad42f9fdd805235cb276d029cea9056.tar.gz": {
+      "sha256": "5ee71d4c780a90249d6cc60566228ffb93d9fd71e30d0513165e2d8a5620240f",
+      "sha512": "8b0ea1b571d6c8b0002ccc779bcd1b3854d993624008e797f218c442f0ed874b71dd6cc5c922cd103674c020b2bc9f7f2baddbe378b5d1c40b7ba2d454ea2352",
+      "size": 5620
+    },
+    "recipes/main/musl-494a61016db8d643534788c47f074935ef2e6035.tar.gz": {
+      "sha256": "c776d2b133609b7af42b5f4db0852e8bc516bbe04a3e954729d5af038a22ad3d",
+      "sha512": "09ed7f082799b9954e10fbb819094d61d5f0d716df773e553404948d4b8916f73dce4ed0ed0c41a377e7ddb7cf5e71728279aa55065d489520e23b14d5fc3f30",
+      "size": 20361
+    },
+    "recipes/main/rust-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2.tar.gz": {
+      "sha256": "8d4b53d0fcae0e750ac877ad181dc2ddc83345dd06be705927eaae6ae249fc37",
+      "sha512": "a5ba90f775b10ec596dabd9ad7501e1cc1f13cd0637384e022dfe8232c57b195720dc43a7f9b0c7e3ca5b368df6ee2e2661e3aa54c7929c6d8a369e41ef70e14",
+      "size": 19590
+    },
+    "recipes/main/skalibs-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz": {
+      "sha256": "bf13f0859429d7ff154ef45095886d14e8a454d6dc955eec7d3aaf540a74c7ad",
+      "sha512": "6c13ccee7eaaccf39767ee9532afa7717ce2af55a45020b4df243f54317d9cb31832fb8449e1147072fd700c2c000b9405d1932c9daabd48a8473a944d8a337d",
+      "size": 1141
+    },
+    "recipes/main/utmps-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz": {
+      "sha256": "95e5f54e22106290110ae4252811b6569d19e6f3f0d9f9c503e7b2e6a946969f",
+      "sha512": "8573a1f9828c79e455ddad8b70b613b09ddc6b3b1a52bd0aa06a75331e0228f2ce2638a63514e6e80d540ee768ec73aa5c6d18ca0b8cd94429bc6c3ae6b647fa",
+      "size": 3378
+    }
+  },
+  "sources": {
+    "community/go/39e14de41663c6d3537f19962a98ac6b73902bac": {
+      "archive": "recipes/community/go-39e14de41663c6d3537f19962a98ac6b73902bac.tar.gz",
+      "directory": "aports-39e14de41663c6d3537f19962a98ac6b73902bac-39e14de41663c6d3537f19962a98ac6b73902bac-community-go/community/go/",
+      "inputs": {
+        "0001-cmd-link-prefer-musl-s-over-glibc-s-ld.so-during-dyn.patch": "recipe",
+        "0002-go.env-Don-t-switch-Go-toolchain-version-as-directed.patch": "recipe",
+        "go1.27.5.src.tar.gz": "distfiles/v3.25/go1.27.5.src.tar.gz",
+        "tests-fchmodat-not-supported.patch": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "1.27.5-r0"
+    },
+    "community/go/4025a1540ad42f9fdd805235cb276d029cea9056": {
+      "archive": "recipes/community/go-4025a1540ad42f9fdd805235cb276d029cea9056.tar.gz",
+      "directory": "aports-4025a1540ad42f9fdd805235cb276d029cea9056-4025a1540ad42f9fdd805235cb276d029cea9056-community-go/community/go/",
+      "inputs": {
+        "0001-cmd-link-prefer-musl-s-over-glibc-s-ld.so-during-dyn.patch": "recipe",
+        "0002-go.env-Don-t-switch-Go-toolchain-version-as-directed.patch": "recipe",
+        "go1.27.4.src.tar.gz": "distfiles/v3.25/go1.27.4.src.tar.gz",
+        "tests-fchmodat-not-supported.patch": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "1.27.4-r0"
+    },
+    "main/musl/494a61016db8d643534788c47f074935ef2e6035": {
+      "archive": "recipes/main/musl-494a61016db8d643534788c47f074935ef2e6035.tar.gz",
+      "directory": "aports-494a61016db8d643534788c47f074935ef2e6035-494a61016db8d643534788c47f074935ef2e6035-main-musl/main/musl/",
+      "inputs": {
+        "0001-add-stub-for-pthread_mutexattr_setprioceiling.patch": "recipe",
+        "CVE-2025-26519.patch": "recipe",
+        "LoongArch64-add-new-reloc-types-and-NT_LOONGARCH_HW_.patch": "recipe",
+        "__stack_chk_fail_local.c": "recipe",
+        "backport-posix_getdents.patch": "recipe",
+        "getconf.c": "recipe",
+        "getent.c": "recipe",
+        "handle-aux-at_base.patch": "recipe",
+        "iconv.c": "recipe",
+        "isatty-glibc-align.patch": "recipe",
+        "ldconfig": "recipe",
+        "ldso-fix-non-functional-fix-to-early-dynamic-PAGE_SI.patch": "recipe",
+        "loongarch64-Add-lsx-and-lasx-vector-structure-defini.patch": "recipe",
+        "loongarch64-add-TLSDESC-support.patch": "recipe",
+        "loongarch64-add-bits-hwcap.h.patch": "recipe",
+        "loongarch64-add-fpu-and-simd-context-to-signal.h.patch": "recipe",
+        "musl-1.2.5.tar.gz": "distfiles/v3.25/musl-1.2.5.tar.gz",
+        "s390x-dont-allow-br-r0-in-crtjmp.patch": "recipe",
+        "stdio-skip-empty-iovec-when-buffering-is-disabled.patch": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "1.2.5-r17"
+    },
+    "main/rust/74b3632135628cbf6fde6bd4d96d8356ccfe7cf2": {
+      "archive": "recipes/main/rust-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2.tar.gz",
+      "directory": "aports-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2-74b3632135628cbf6fde6bd4d96d8356ccfe7cf2-main-rust/main/rust/",
+      "inputs": {
+        "alpine-move-py-scripts-to-share.patch": "recipe",
+        "alpine-target.patch": "recipe",
+        "check-rustc": "recipe",
+        "do-not-install-libunwind-source.patch": "recipe",
+        "gcc-eh-libunwind.patch": "recipe",
+        "install-template-shebang.patch": "recipe",
+        "libc-cfg.patch": "recipe",
+        "no-export-ld-library-path.patch": "recipe",
+        "remove-musl-root.patch": "recipe",
+        "rustc-1.99.1-src.tar.xz": "distfiles/v3.25/rustc-1.99.1-src.tar.xz",
+        "rustix-1.1.2-statx_flags.diff": "recipe",
+        "rustix-1.1.4-statx_flags.diff": "recipe",
+        "system-uefi-ld.patch": "recipe",
+        "system-wasm-ld.patch": "recipe"
+      },
+      "network_build": true,
+      "recipe_version": "1.99.1-r0"
+    },
+    "main/skalibs/4d62dac8d4f41291a4424ce7bc29773a53d72336": {
+      "archive": "recipes/main/skalibs-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz",
+      "directory": "aports-4d62dac8d4f41291a4424ce7bc29773a53d72336-4d62dac8d4f41291a4424ce7bc29773a53d72336-main-skalibs/main/skalibs/",
+      "inputs": {
+        "skalibs-2.16.0.0.tar.gz": "distfiles/v3.25/skalibs-2.16.0.0.tar.gz"
+      },
+      "network_build": false,
+      "recipe_version": "2.16.0.0-r0"
+    },
+    "main/utmps/4d62dac8d4f41291a4424ce7bc29773a53d72336": {
+      "archive": "recipes/main/utmps-4d62dac8d4f41291a4424ce7bc29773a53d72336.tar.gz",
+      "directory": "aports-4d62dac8d4f41291a4424ce7bc29773a53d72336-4d62dac8d4f41291a4424ce7bc29773a53d72336-main-utmps/main/utmps/",
+      "inputs": {
+        "btmpd.initd": "recipe",
+        "btmpd.logrotate": "recipe",
+        "setup-utmp": "recipe",
+        "utmp-init.initd": "recipe",
+        "utmp-prepare.initd": "recipe",
+        "utmpd.initd": "recipe",
+        "utmps-0.1.3.4.tar.gz": "distfiles/v3.25/utmps-0.1.3.4.tar.gz",
+        "wtmpd.initd": "recipe",
+        "wtmpd.logrotate": "recipe"
+      },
+      "network_build": false,
+      "recipe_version": "0.1.3.4-r1"
+    }
+  }
+}

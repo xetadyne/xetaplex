@@ -1,0 +1,60 @@
+# SPDX-License-Identifier: MIT
+name: merge
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: read
+  checks: read
+
+jobs:
+  merge:
+    if: >-
+      github.repository == 'xetadyne/xetaplex' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.issue.pull_request &&
+      startsWith(github.event.comment.body, '/merge') &&
+      github.run_attempt == 1
+    environment: merge-bot
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Only the trusted main scripts run in the merge environment.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+          sparse-checkout-cone-mode: false
+      - name: Authorize the commenter before minting a write token
+        id: authorize
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMENTER: ${{ github.event.comment.user.login }}
+        run: |
+          jq -e '.comment.body | test("^\\s*/merge\\s*$")' \
+            "$GITHUB_EVENT_PATH" >/dev/null || exit 0
+          gh api "repos/$GITHUB_REPOSITORY/collaborators/$COMMENTER/permission" |
+            jq -e '.permission | IN("admin","maintain","write")' >/dev/null
+          echo "allowed=true" >> "$GITHUB_OUTPUT"
+        shell: bash
+      - name: Mint a repository-scoped merge token
+        if: steps.authorize.outputs.allowed == 'true'
+        id: bot
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: ${{ vars.XETADYNE_MERGE_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.XETADYNE_MERGE_BOT_PRIVATE_KEY }}
+          permission-contents: write
+          permission-workflows: write
+          permission-pull-requests: write
+      - name: Check the exact head again and fast-forward main
+        if: steps.authorize.outputs.allowed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOT_TOKEN: ${{ steps.bot.outputs.token }}
+          PR_NUMBER: ${{ github.event.issue.number }}
+        run: bash .github/scripts/merge.sh

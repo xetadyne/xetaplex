@@ -1,0 +1,1477 @@
+diff --git a/fs/fuse/Makefile b/fs/fuse/Makefile
+index 245e67852b03e8c8e76a23c86ae75e2c0ac185b3..68ba362ad9725a54a26c40382bd4fcf1556932f5 100644
+--- a/fs/fuse/Makefile
++++ b/fs/fuse/Makefile
+@@ -2,6 +2,11 @@
+ #
+ # Makefile for the FUSE filesystem.
+ #
++# MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++# Based on fs/fuse/Makefile from Linux 7.3.11.
++# Change: build direct.o into fuse.ko.
++# The date identifies this source revision, not the first modification.
++#
+ 
+ # Needed for trace events
+ ccflags-y = -I$(src)
+@@ -13,7 +18,7 @@ obj-$(CONFIG_VIRTIO_FS) += virtiofs.o
+ fuse-y := trace.o	# put trace.o first so we see ftrace errors sooner
+ fuse-y += dev.o dir.o file.o inode.o control.o xattr.o acl.o readdir.o ioctl.o req_timeout.o req.o
+ fuse-y += poll.o notify.o
+-fuse-y += iomode.o
++fuse-y += iomode.o direct.o
+ fuse-$(CONFIG_FUSE_DAX) += dax.o
+ fuse-$(CONFIG_FUSE_PASSTHROUGH) += passthrough.o backing.o
+ fuse-$(CONFIG_SYSCTL) += sysctl.o
+diff --git a/fs/fuse/dir.c b/fs/fuse/dir.c
+index e3ad2cac7f3f9eebcd5e2028ba5bf535f4f4ea12..efaa50671344595d1ca2572978ae52d0ae477691 100644
+--- a/fs/fuse/dir.c
++++ b/fs/fuse/dir.c
+@@ -3,9 +3,17 @@
+   FUSE: Filesystem in Userspace
+   Copyright (C) 2001-2008  Miklos Szeredi <miklos@szeredi.hu>
+ */
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/dir.c from Linux 7.3.11.
++ * Changes: Direct ownership in permission checks, attribute changes and stat
++ * results, and fresh lookups of names in the device root.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ #include "dev.h"
+ #include "fuse_i.h"
++#include "direct.h"
+ 
+ #include <linux/pagemap.h>
+ #include <linux/file.h>
+@@ -434,6 +442,8 @@ static int fuse_dentry_revalidate(struct inode *dir, const struct qstr *name,
+ 		/* Zero nodeid is same as -ENOENT */
+ 		if (!ret && !outarg.nodeid)
+ 			ret = -ENOENT;
++		if (!ret)
++			fuse_direct_prepare_entry(fm, get_node_id(dir), &outarg);
+ 		if (!ret) {
+ 			fi = get_fuse_inode(inode);
+ 			if (outarg.nodeid != get_node_id(inode) ||
+@@ -584,6 +594,8 @@ int fuse_lookup_name(struct super_block *sb, u64 nodeid, const struct qstr *name
+ 
+ 	fuse_lookup_init(&args, nodeid, name, outarg);
+ 	err = fuse_simple_request(fm, &args);
++	if (!err)
++		fuse_direct_prepare_entry(fm, nodeid, outarg);
+ 	/* Zero nodeid is same as -ENOENT, but with valid timeout */
+ 	if (err || !outarg->nodeid)
+ 		goto out_put_forget;
+@@ -1797,6 +1809,25 @@ static int fuse_permission(struct mnt_idmap *idmap,
+ 		}
+ 	}
+ 
++	/* The Dynamic view uses owner mode bits without changing credentials.
++	 * It does not support POSIX ACLs or generic VFS ownership checks.
++	 */
++	if (fuse_direct_mount_policy(get_fuse_mount(inode)) &&
++	    fuse_direct_mount_policy(get_fuse_mount(inode))->dynamic) {
++		int requested = mask & (MAY_READ | MAY_WRITE | MAY_EXEC);
++
++		if (fc->posix_acl)
++			return -EOPNOTSUPP;
++		err = requested & ~(inode->i_mode >> 6) ? -EACCES : 0;
++		/* Match the stock stale-mode denial refresh and one retry. */
++		if (err == -EACCES && !refreshed) {
++			err = fuse_perm_getattr(inode, mask);
++			if (!err && (requested & ~(inode->i_mode >> 6)))
++				err = -EACCES;
++		}
++		return err;
++	}
++
+ 	if (fc->default_permissions) {
+ 		err = generic_permission(idmap, inode, mask);
+ 
+@@ -1917,6 +1948,10 @@ static int fuse_dir_open(struct inode *inode, struct file *file)
+ 	if (!err) {
+ 		struct fuse_file *ff = file->private_data;
+ 
++		/* Every new device-root listing must observe the current host slots. */
++		if (fuse_direct_policy(fm->fc) && get_node_id(inode) == FUSE_ROOT_ID)
++			ff->open_flags &= ~FOPEN_CACHE_DIR;
++
+ 		/*
+ 		 * Keep handling FOPEN_STREAM and FOPEN_NONSEEKABLE for
+ 		 * directories for backward compatibility, though it's unlikely
+@@ -2146,6 +2181,63 @@ int fuse_flush_times(struct inode *inode, struct fuse_file *ff)
+  * vmtruncate() doesn't allow for this case, so do the rlimit checking
+  * and the actual truncation by hand.
+  */
++/* Validate ordinary Dynamic owner changes after actual-caller VFS/LSM checks.
++ * The caller-is-owner rule is explicit filesystem policy, not credentials.
++ * Size, verity and privilege cleanup still use the stock preparation helper.
++ */
++static int fuse_direct_prepare_setattr(struct mnt_idmap *idmap,
++				       struct dentry *dentry, struct iattr *attr)
++{
++	struct inode *inode = d_inode(dentry);
++	const struct fuse_direct_policy *p = fuse_direct_mount_policy(get_fuse_mount(inode));
++	struct iattr validation;
++
++	if (!p || !p->dynamic)
++		return setattr_prepare(idmap, dentry, attr);
++	if (attr->ia_valid & ATTR_MODE) {
++		/* A Dynamic view cannot change privilege or sticky bits. */
++		if ((attr->ia_mode ^ inode->i_mode) & (S_ISUID | S_ISGID | S_ISVTX))
++			return -EOPNOTSUPP;
++	}
++
++	/* Keep all non-ownership validation on the real inode and real caller. */
++	validation = *attr;
++	validation.ia_valid &= ~(ATTR_MODE | ATTR_ATIME_SET | ATTR_MTIME_SET |
++				 ATTR_TIMES_SET);
++	return setattr_prepare(idmap, dentry, &validation);
++}
++
++/* Acknowledge only an ownership-only update without changing the host object.
++ * Return one for a completed no-op, zero for another operation, or an error.
++ */
++static int fuse_direct_noop_chown(struct mnt_idmap *idmap,
++				  struct dentry *dentry, struct iattr *attr)
++{
++	const struct fuse_direct_policy *p = fuse_direct_mount_policy(get_fuse_mount(d_inode(dentry)));
++	unsigned int allowed = ATTR_UID | ATTR_GID | ATTR_CTIME | ATTR_KILL_SUID |
++		ATTR_KILL_SGID | ATTR_KILL_PRIV | ATTR_MODE;
++	struct iattr validation;
++	int err;
++
++	if (!p || !(attr->ia_valid & (ATTR_UID | ATTR_GID)))
++		return 0;
++	/* Never swallow a real combined size, time or explicit mode update. */
++	if ((attr->ia_valid & ~allowed) ||
++	    ((attr->ia_valid & ATTR_MODE) &&
++	     !(attr->ia_valid & (ATTR_KILL_SUID | ATTR_KILL_SGID))))
++		return -EOPNOTSUPP;
++	if (!p->dynamic) {
++		/* Fixed views keep ordinary ownership authorization for a no-op. */
++		validation = *attr;
++		validation.ia_valid &= ~(ATTR_KILL_PRIV | ATTR_KILL_SUID |
++					 ATTR_KILL_SGID | ATTR_MODE);
++		err = setattr_prepare(idmap, dentry, &validation);
++		if (err)
++			return err;
++	}
++	return 1;
++}
++
+ int fuse_do_setattr(struct mnt_idmap *idmap, struct dentry *dentry,
+ 		    struct iattr *attr, struct file *file)
+ {
+@@ -2168,7 +2260,7 @@ int fuse_do_setattr(struct mnt_idmap *idmap, struct dentry *dentry,
+ 	if (!fc->default_permissions)
+ 		attr->ia_valid |= ATTR_FORCE;
+ 
+-	err = setattr_prepare(idmap, dentry, attr);
++	err = fuse_direct_prepare_setattr(idmap, dentry, attr);
+ 	if (err)
+ 		return err;
+ 
+@@ -2341,6 +2433,10 @@ static int fuse_setattr(struct mnt_idmap *idmap, struct dentry *entry,
+ 	if (!fuse_allow_current_process(get_fuse_conn(inode)))
+ 		return -EACCES;
+ 
++	ret = fuse_direct_noop_chown(idmap, entry, attr);
++	if (ret)
++		return ret == 1 ? 0 : ret;
++
+ 	if (attr->ia_valid & (ATTR_KILL_SUID | ATTR_KILL_SGID)) {
+ 		attr->ia_valid &= ~(ATTR_KILL_SUID | ATTR_KILL_SGID |
+ 				    ATTR_MODE);
+@@ -2413,7 +2509,14 @@ static int fuse_getattr(struct mnt_idmap *idmap,
+ 		return -EACCES;
+ 	}
+ 
+-	return fuse_update_get_attr(idmap, inode, NULL, stat, request_mask, flags);
++	{
++		int err = fuse_update_get_attr(idmap, inode, NULL, stat,
++					       request_mask, flags);
++
++		if (!err)
++			fuse_direct_stat_owner(inode, stat);
++		return err;
++	}
+ }
+ 
+ static const struct inode_operations fuse_dir_inode_operations = {
+diff --git a/fs/fuse/direct.c b/fs/fuse/direct.c
+new file mode 100644
+index 0000000000000000000000000000000000000000..6855c2688c638a7f0d2c63e239ee1cf477a3f3d6
+--- /dev/null
++++ b/fs/fuse/direct.c
+@@ -0,0 +1,248 @@
++// SPDX-License-Identifier: GPL-2.0-only
++/*
++ * Direct connections, mounts and ownership.
++ * Copyright (c) 2026 xetadyne, LLC
++ *
++ * ADDED BY XETADYNE. Source revision dated 2026-12-28.
++ * This file has no counterpart in Linux 7.3.11.
++ * Ordinary FUSE allocations never enter here.
++ */
++#include "fuse_i.h"
++#include "direct.h"
++#include <linux/seq_file.h>
++#include <linux/completion.h>
++
++/* The stock connection remains the first member of its owned allocation. */
++struct fuse_direct_conn {
++	struct fuse_conn fc;
++	struct fuse_direct_policy policy;
++};
++
++/* The lifetime callback identifies allocations made by this file. */
++static void fuse_direct_release(struct fuse_conn *fc)
++{
++	kfree(container_of(fc, struct fuse_direct_conn, fc));
++}
++
++/* Allocate an opted-in connection with immutable canonical identity. */
++struct fuse_conn *fuse_direct_conn_new(struct fuse_mount *fm,
++	struct user_namespace *user_ns, struct fuse_chan *chan,
++	const struct fuse_direct_policy *policy)
++{
++	struct fuse_direct_conn *direct;
++
++	direct = kzalloc(sizeof(*direct), GFP_KERNEL);
++	if (!direct)
++		return NULL;
++	fuse_conn_init(&direct->fc, fm, user_ns, chan);
++	direct->policy = *policy;
++	direct->fc.release = fuse_direct_release;
++	return &direct->fc;
++}
++EXPORT_SYMBOL_GPL(fuse_direct_conn_new);
++
++/* Check the type-identifying callback before reading the larger allocation. */
++const struct fuse_direct_policy *fuse_direct_policy(const struct fuse_conn *fc)
++{
++	if (fc->release != fuse_direct_release)
++		return NULL;
++	return &container_of(fc, struct fuse_direct_conn, fc)->policy;
++}
++EXPORT_SYMBOL_GPL(fuse_direct_policy);
++
++/* Canonical identity belongs to the connection, not a presentation policy. */
++bool fuse_direct_canonical_equal(const struct fuse_conn *fc,
++	const struct fuse_direct_policy *requested)
++{
++	const struct fuse_direct_policy *old = fuse_direct_policy(fc);
++
++	return old && requested->enabled &&
++		uid_eq(old->canonical_uid, requested->canonical_uid) &&
++		gid_eq(old->canonical_gid, requested->canonical_gid);
++}
++EXPORT_SYMBOL_GPL(fuse_direct_canonical_equal);
++
++/* Every Direct mount owns its immutable policy and exact root role. */
++struct fuse_direct_mount {
++	struct fuse_mount fm;
++	struct fuse_direct_policy policy;
++	enum fuse_direct_mount_kind kind;
++	/* A dependent superblock owns one active reference to the original base. */
++	struct super_block *base_sb;
++	/* One sentinel plus each file object until its release has dropped inode. */
++	refcount_t files;
++	struct completion files_done;
++};
++
++/* Allocate the stock mount at the start of its private allocation. */
++struct fuse_mount *fuse_direct_mount_new(const struct fuse_direct_policy *policy,
++	enum fuse_direct_mount_kind kind)
++{
++	struct fuse_direct_mount *direct;
++
++	BUILD_BUG_ON(offsetof(struct fuse_direct_mount, fm) != 0);
++	direct = kzalloc(sizeof(*direct), GFP_KERNEL);
++	if (!direct)
++		return NULL;
++	direct->policy = *policy;
++	direct->kind = kind;
++	refcount_set(&direct->files, 1);
++	init_completion(&direct->files_done);
++	INIT_LIST_HEAD(&direct->fm.fc_entry);
++	return &direct->fm;
++}
++EXPORT_SYMBOL_GPL(fuse_direct_mount_new);
++
++/* Only identified Direct connections contain extended mount allocations. */
++const struct fuse_direct_policy *fuse_direct_mount_policy(const struct fuse_mount *fm)
++{
++	if (!fuse_direct_policy(fm->fc))
++		return NULL;
++	return &container_of(fm, struct fuse_direct_mount, fm)->policy;
++}
++
++/* Only the privileged connection-control root is a base. */
++bool fuse_direct_mount_is_base(const struct fuse_mount *fm)
++{
++	return fuse_direct_policy(fm->fc) &&
++		container_of(fm, struct fuse_direct_mount, fm)->kind == FUSE_DIRECT_BASE;
++}
++EXPORT_SYMBOL_GPL(fuse_direct_mount_is_base);
++
++/* Reuse a root only for the exact role, connection and immutable policy. */
++bool fuse_direct_mount_equal(const struct fuse_mount *left,
++	const struct fuse_mount *right)
++{
++	const struct fuse_direct_mount *a = container_of(left, struct fuse_direct_mount, fm);
++	const struct fuse_direct_mount *b = container_of(right, struct fuse_direct_mount, fm);
++
++	return left->fc == right->fc && a->kind == b->kind &&
++		a->kind != FUSE_DIRECT_SUBMOUNT &&
++		a->policy.dynamic == b->policy.dynamic &&
++		uid_eq(a->policy.owner_uid, b->policy.owner_uid) &&
++		gid_eq(a->policy.owner_gid, b->policy.owner_gid);
++}
++EXPORT_SYMBOL_GPL(fuse_direct_mount_equal);
++
++/* Keep the mount alive through all references of one opened file object. */
++void fuse_direct_file_get(struct fuse_mount *fm)
++{
++	if (fuse_direct_policy(fm->fc))
++		refcount_inc(&container_of(fm, struct fuse_direct_mount, fm)->files);
++}
++
++/* Complete only after the last file object's final inode access is finished. */
++void fuse_direct_file_put(struct fuse_mount *fm)
++{
++	struct fuse_direct_mount *direct;
++
++	if (!fuse_direct_policy(fm->fc))
++		return;
++	direct = container_of(fm, struct fuse_direct_mount, fm);
++	if (refcount_dec_and_test(&direct->files))
++		complete(&direct->files_done);
++}
++
++/* Seal a retiring mount and wait only for its file objects, not other views. */
++void fuse_direct_wait_files(struct fuse_mount *fm)
++{
++	struct fuse_direct_mount *direct;
++
++	if (!fuse_direct_policy(fm->fc))
++		return;
++	direct = container_of(fm, struct fuse_direct_mount, fm);
++	if (!refcount_dec_and_test(&direct->files))
++		wait_for_completion(&direct->files_done);
++}
++EXPORT_SYMBOL_GPL(fuse_direct_wait_files);
++
++/* Transfer an already held original-base reference into a new policy root. */
++void fuse_direct_mount_set_base(struct fuse_mount *fm, struct super_block *base)
++{
++	container_of(fm, struct fuse_direct_mount, fm)->base_sb = base;
++}
++EXPORT_SYMBOL_GPL(fuse_direct_mount_set_base);
++
++/* Consume a dependent's pin only when its superblock lock is no longer held. */
++struct super_block *fuse_direct_mount_take_base(struct fuse_mount *fm)
++{
++	struct fuse_direct_mount *direct;
++	struct super_block *base;
++
++	if (!fuse_direct_policy(fm->fc))
++		return NULL;
++	direct = container_of(fm, struct fuse_direct_mount, fm);
++	base = direct->base_sb;
++	direct->base_sb = NULL;
++	return base;
++}
++
++/* Report immutable Direct identity without adding options to stock mounts. */
++void fuse_direct_show_options(struct seq_file *m, const struct fuse_mount *fm)
++{
++	const struct fuse_direct_policy *p = fuse_direct_mount_policy(fm);
++
++	if (!p)
++		return;
++	if (fuse_direct_mount_is_base(fm))
++		seq_puts(m, ",xeta_base");
++	else if (p->dynamic)
++		seq_puts(m, ",xeta_owner=dynamic");
++	else
++		seq_printf(m, ",xeta_owner=fixed:%u:%u",
++			   from_kuid(fm->fc->user_ns, p->owner_uid),
++			   from_kgid(fm->fc->user_ns, p->owner_gid));
++	seq_printf(m, ",xeta_canonical=%u:%u",
++		   from_kuid(fm->fc->user_ns, p->canonical_uid),
++		   from_kgid(fm->fc->user_ns, p->canonical_gid));
++}
++
++/* Stock backend submounts inherit their parent policy without relabeling. */
++struct fuse_mount *fuse_direct_submount_new(struct fuse_inode *parent)
++{
++	struct fuse_mount *parent_fm = get_fuse_mount(&parent->inode);
++	const struct fuse_direct_policy *p = fuse_direct_mount_policy(parent_fm);
++	struct fuse_direct_mount *direct;
++	struct super_block *base;
++	struct fuse_mount *fm;
++
++	if (!p)
++		return kzalloc(sizeof(struct fuse_mount), GFP_KERNEL);
++
++	/* The mounted parent already holds this base alive; never pin a view. */
++	direct = container_of(parent_fm, struct fuse_direct_mount, fm);
++	base = direct->kind == FUSE_DIRECT_BASE ? parent_fm->sb : direct->base_sb;
++	if (!base || !atomic_inc_not_zero(&base->s_active))
++		return ERR_PTR(-ESTALE);
++	fm = fuse_direct_mount_new(p, FUSE_DIRECT_SUBMOUNT);
++	if (!fm) {
++		deactivate_super(base);
++		return NULL;
++	}
++	fuse_direct_mount_set_base(fm, base);
++	return fm;
++}
++
++/* Root slots must be looked up afresh after host removal or label reuse. */
++void fuse_direct_prepare_entry(struct fuse_mount *fm, u64 parent,
++	struct fuse_entry_out *entry)
++{
++	if (!fuse_direct_policy(fm->fc) || parent != FUSE_ROOT_ID)
++		return;
++	entry->entry_valid = 0;
++	entry->entry_valid_nsec = 0;
++	entry->attr_valid = 0;
++	entry->attr_valid_nsec = 0;
++}
++
++/* Dynamic ownership is a caller-local result, never a shared inode mutation. */
++void fuse_direct_stat_owner(struct inode *inode, struct kstat *stat)
++{
++	const struct fuse_direct_policy *p =
++		fuse_direct_mount_policy(get_fuse_mount(inode));
++
++	if (!p)
++		return;
++	stat->uid = p->dynamic ? current_fsuid() : p->owner_uid;
++	stat->gid = p->dynamic ? current_fsgid() : p->owner_gid;
++}
+diff --git a/fs/fuse/direct.h b/fs/fuse/direct.h
+new file mode 100644
+index 0000000000000000000000000000000000000000..b2f06482ae2f02bbcd27b36a0b9f23aebb300d9f
+--- /dev/null
++++ b/fs/fuse/direct.h
+@@ -0,0 +1,53 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++/*
++ * Shared declarations for Direct mounts.
++ * Copyright (c) 2026 xetadyne, LLC
++ *
++ * ADDED BY XETADYNE. Source revision dated 2026-12-28.
++ * This file has no counterpart in Linux 7.3.11.
++ */
++#ifndef FUSE_DIRECT_H
++#define FUSE_DIRECT_H
++
++/* Canonical storage identity and immutable per-superblock presentation. */
++struct fuse_direct_policy {
++	bool enabled;
++	bool dynamic;
++	kuid_t owner_uid;
++	kgid_t owner_gid;
++	kuid_t canonical_uid;
++	kgid_t canonical_gid;
++};
++
++/* A backend submount must never satisfy an explicit root mount request. */
++enum fuse_direct_mount_kind {
++	FUSE_DIRECT_BASE,
++	FUSE_DIRECT_VIEW,
++	FUSE_DIRECT_SUBMOUNT,
++};
++
++/* These helpers preserve the complete upstream FUSE type layouts. */
++struct fuse_conn *fuse_direct_conn_new(struct fuse_mount *fm,
++	struct user_namespace *user_ns, struct fuse_chan *chan,
++	const struct fuse_direct_policy *policy);
++const struct fuse_direct_policy *fuse_direct_policy(const struct fuse_conn *fc);
++bool fuse_direct_canonical_equal(const struct fuse_conn *fc,
++	const struct fuse_direct_policy *requested);
++struct fuse_mount *fuse_direct_mount_new(const struct fuse_direct_policy *policy,
++	enum fuse_direct_mount_kind kind);
++const struct fuse_direct_policy *fuse_direct_mount_policy(const struct fuse_mount *fm);
++bool fuse_direct_mount_is_base(const struct fuse_mount *fm);
++bool fuse_direct_mount_equal(const struct fuse_mount *left,
++	const struct fuse_mount *right);
++void fuse_direct_file_get(struct fuse_mount *fm);
++void fuse_direct_file_put(struct fuse_mount *fm);
++void fuse_direct_wait_files(struct fuse_mount *fm);
++void fuse_direct_mount_set_base(struct fuse_mount *fm, struct super_block *base);
++struct super_block *fuse_direct_mount_take_base(struct fuse_mount *fm);
++void fuse_direct_show_options(struct seq_file *m, const struct fuse_mount *fm);
++struct fuse_mount *fuse_direct_submount_new(struct fuse_inode *parent);
++int fuse_direct_fill_super(struct super_block *sb, struct super_block *parent);
++void fuse_direct_prepare_entry(struct fuse_mount *fm, u64 parent,
++	struct fuse_entry_out *entry);
++void fuse_direct_stat_owner(struct inode *inode, struct kstat *stat);
++#endif
+diff --git a/fs/fuse/file.c b/fs/fuse/file.c
+index 77abe2c56202732020f058e0f169ca3805b8f5cd..1ac4cbf6acaf52a3b4027f8dec1f5b4fa576a907 100644
+--- a/fs/fuse/file.c
++++ b/fs/fuse/file.c
+@@ -3,9 +3,16 @@
+   FUSE: Filesystem in Userspace
+   Copyright (C) 2001-2008  Miklos Szeredi <miklos@szeredi.hu>
+ */
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/file.c from Linux 7.3.11.
++ * Change: count open files so that a Direct mount outlives their last use.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ #include "fuse_i.h"
+ #include "dev.h"
++#include "direct.h"
+ 
+ #include <linux/pagemap.h>
+ #include <linux/slab.h>
+@@ -75,13 +82,18 @@ struct fuse_file *fuse_file_alloc(struct fuse_mount *fm, bool release)
+ 
+ 	ff->kh = atomic64_inc_return(&fm->fc->khctr);
+ 
++	/* Direct teardown must retain delayed reads, writeback and RELEASE. */
++	fuse_direct_file_get(fm);
+ 	return ff;
+ }
+ 
+ void fuse_file_free(struct fuse_file *ff)
+ {
++	struct fuse_mount *fm = ff->fm;
++
+ 	kfree(ff->args);
+ 	kfree(ff);
++	fuse_direct_file_put(fm);
+ }
+ 
+ static struct fuse_file *fuse_file_get(struct fuse_file *ff)
+@@ -93,9 +105,17 @@ static struct fuse_file *fuse_file_get(struct fuse_file *ff)
+ static void fuse_release_end(struct fuse_args *args, int error)
+ {
+ 	struct fuse_release_args *ra = container_of(args, typeof(*ra), args);
++	struct fuse_mount *fm = ra->inode ? get_fuse_mount(ra->inode) : NULL;
++
++	/* Ordinary FUSE needs no post-iput access to its mount. */
++	if (fm && !fuse_direct_policy(fm->fc))
++		fm = NULL;
+ 
++	/* The inode must be gone before the retiring mount is allowed to proceed. */
+ 	iput(ra->inode);
+ 	kfree(ra);
++	if (fm)
++		fuse_direct_file_put(fm);
+ }
+ 
+ static void fuse_file_put(struct fuse_file *ff, bool sync)
+@@ -103,6 +123,8 @@ static void fuse_file_put(struct fuse_file *ff, bool sync)
+ 	if (refcount_dec_and_test(&ff->count)) {
+ 		struct fuse_release_args *ra = &ff->args->release_args;
+ 		struct fuse_args *args = (ra ? &ra->args : NULL);
++		struct fuse_mount *fm = ff->fm;
++		bool no_inode = !ra || !ra->inode;
+ 
+ 		if (ra && ra->inode)
+ 			fuse_file_io_release(ff, ra->inode);
+@@ -127,6 +149,9 @@ static void fuse_file_put(struct fuse_file *ff, bool sync)
+ 				fuse_release_end(args, -ENOTCONN);
+ 		}
+ 		kfree(ff);
++		/* Without a held inode, no RELEASE callback owns the Direct count. */
++		if (no_inode)
++			fuse_direct_file_put(fm);
+ 	}
+ }
+ 
+diff --git a/fs/fuse/inode.c b/fs/fuse/inode.c
+index 59d06d78bb11c55ba1d81ecf4c921bc1b00b42bc..12aa2c919e6801a968bd8e3e92e3e69a171a9b37 100644
+--- a/fs/fuse/inode.c
++++ b/fs/fuse/inode.c
+@@ -3,9 +3,17 @@
+   FUSE: Filesystem in Userspace
+   Copyright (C) 2001-2008  Miklos Szeredi <miklos@szeredi.hu>
+ */
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/inode.c from Linux 7.3.11.
++ * Changes: Direct ownership on inodes, displayed mount options, connection
++ * negotiation limits, and setup and teardown of Direct mounts.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ #include "dev.h"
+ #include "fuse_i.h"
++#include "direct.h"
+ 
+ #include <linux/dax.h>
+ #include <linux/pagemap.h>
+@@ -249,13 +257,26 @@ void fuse_change_attributes_common(struct inode *inode, struct fuse_attr *attr,
+ 		set_mask_bits(&fi->inval_mask, STATX_BASIC_STATS, 0);
+ 
+ 	fi->attr_version = atomic64_inc_return(&fc->attr_version);
+-	fi->i_time = attr_valid;
++	/* Synthetic device roots never cache a removed or reused host slot. */
++	fi->i_time = fuse_direct_policy(fc) && fi->nodeid == FUSE_ROOT_ID ?
++		0 : attr_valid;
+ 
+ 	inode->i_ino     = fuse_squash_ino(attr->ino);
+ 	inode->i_mode    = (inode->i_mode & S_IFMT) | (attr->mode & 07777);
+ 	set_nlink(inode, attr->nlink);
+-	inode->i_uid     = make_kuid(fc->user_ns, attr->uid);
+-	inode->i_gid     = make_kgid(fc->user_ns, attr->gid);
++	/* Select the immutable presentation before exposing either inode ID. */
++	{
++		const struct fuse_direct_policy *p = fuse_direct_mount_policy(get_fuse_mount(inode));
++		kuid_t uid = make_kuid(fc->user_ns, attr->uid);
++		kgid_t gid = make_kgid(fc->user_ns, attr->gid);
++
++		if (p) {
++			uid = p->dynamic ? p->canonical_uid : p->owner_uid;
++			gid = p->dynamic ? p->canonical_gid : p->owner_gid;
++		}
++		inode->i_uid = uid;
++		inode->i_gid = gid;
++	}
+ 	inode->i_blocks  = attr->blocks;
+ 
+ 	/* Sanitize nsecs */
+@@ -970,6 +991,7 @@ static int fuse_show_options(struct seq_file *m, struct dentry *root)
+ 		seq_puts(m, ",dax=inode");
+ #endif
+ 
++	fuse_direct_show_options(m, get_fuse_mount_super(sb));
+ 	return 0;
+ }
+ 
+@@ -1354,8 +1376,13 @@ static void process_init_reply(struct fuse_args *args, int error)
+ 			}
+ 			if (flags & FUSE_ASYNC_DIO)
+ 				fc->async_dio = 1;
+-			if (flags & FUSE_WRITEBACK_CACHE)
+-				fc->writeback_cache = 1;
++			if (flags & FUSE_WRITEBACK_CACHE) {
++				/* Direct policy caches require host size/mtime revalidation. */
++				if (fuse_direct_policy(fc))
++					ok = false;
++				else
++					fc->writeback_cache = 1;
++			}
+ 			if (flags & FUSE_PARALLEL_DIROPS)
+ 				fc->parallel_dirops = 1;
+ 			if (flags & FUSE_HANDLE_KILLPRIV)
+@@ -1428,8 +1455,10 @@ static void process_init_reply(struct fuse_args *args, int error)
+ 			if (flags & FUSE_NO_EXPORT_SUPPORT)
+ 				fm->sb->s_export_op = &fuse_export_fid_operations;
+ 			if (flags & FUSE_ALLOW_IDMAP) {
+-				if (fc->default_permissions)
++				if (fc->default_permissions && !fuse_direct_policy(fc))
+ 					fm->sb->s_iflags &= ~SB_I_NOIDMAP;
++				else if (fc->default_permissions)
++					; /* Direct mounts do not support idmaps. */
+ 				else
+ 					ok = false;
+ 			}
+@@ -1511,6 +1540,9 @@ static struct fuse_init_args *fuse_new_init(struct fuse_mount *fm)
+ 	if (fuse_uring_enabled())
+ 		flags |= FUSE_OVER_IO_URING | FUSE_HAS_IO_URING_BUFPOOL;
+ 
++	/* Different Direct policies must never negotiate writeback-cache authority. */
++	if (fuse_direct_policy(fm->fc))
++		flags &= ~(u64)FUSE_WRITEBACK_CACHE;
+ 	ia->in.flags = flags;
+ 	ia->in.flags2 = flags >> 32;
+ 
+@@ -1642,7 +1674,8 @@ static void fuse_sb_defaults(struct super_block *sb)
+ }
+ 
+ static int fuse_fill_super_submount(struct super_block *sb,
+-				    struct fuse_inode *parent_fi)
++				    struct fuse_inode *parent_fi,
++				    bool policy_root)
+ {
+ 	struct fuse_mount *fm = get_fuse_mount_super(sb);
+ 	struct super_block *parent_sb = parent_fi->inode.i_sb;
+@@ -1660,6 +1693,11 @@ static int fuse_fill_super_submount(struct super_block *sb,
+ 	sb->s_xattr = parent_sb->s_xattr;
+ 	sb->s_export_op = parent_sb->s_export_op;
+ 	sb->s_time_gran = parent_sb->s_time_gran;
++	if (policy_root) {
++		/* Copy negotiated flags without repeating connection initialization. */
++		sb->s_flags |= parent_sb->s_flags & (SB_POSIXACL | SB_NOSEC);
++		sb->s_stack_depth = parent_sb->s_stack_depth;
++	}
+ 	sb->s_blocksize = parent_sb->s_blocksize;
+ 	sb->s_blocksize_bits = parent_sb->s_blocksize_bits;
+ 	sb->s_subtype = kstrdup(parent_sb->s_subtype, GFP_KERNEL);
+@@ -1691,7 +1729,7 @@ static int fuse_fill_super_submount(struct super_block *sb,
+ 	 * triggered until all users have finished with it.
+ 	 */
+ 	sl = parent_fi->submount_lookup;
+-	WARN_ON(!sl);
++	WARN_ON(!sl && !policy_root);
+ 	if (sl) {
+ 		refcount_inc(&sl->count);
+ 		fi->submount_lookup = sl;
+@@ -1700,6 +1738,18 @@ static int fuse_fill_super_submount(struct super_block *sb,
+ 	return 0;
+ }
+ 
++/* Build one policy root from a pinned initialized root, without another INIT. */
++int fuse_direct_fill_super(struct super_block *sb, struct super_block *parent)
++{
++	struct fuse_inode *root = get_fuse_inode(d_inode(parent->s_root));
++
++	if (!fuse_direct_policy(get_fuse_conn_super(sb)) ||
++	    root->nodeid != FUSE_ROOT_ID)
++		return -EINVAL;
++	return fuse_fill_super_submount(sb, root, true);
++}
++EXPORT_SYMBOL_GPL(fuse_direct_fill_super);
++
+ /* Filesystem context private data holds the FUSE inode of the mount point */
+ static int fuse_get_tree_submount(struct fs_context *fsc)
+ {
+@@ -1709,7 +1759,9 @@ static int fuse_get_tree_submount(struct fs_context *fsc)
+ 	struct super_block *sb;
+ 	int err;
+ 
+-	fm = kzalloc_obj(struct fuse_mount);
++	fm = fuse_direct_submount_new(mp_fi);
++	if (IS_ERR(fm))
++		return PTR_ERR(fm);
+ 	if (!fm)
+ 		return -ENOMEM;
+ 
+@@ -1722,7 +1774,7 @@ static int fuse_get_tree_submount(struct fs_context *fsc)
+ 		return PTR_ERR(sb);
+ 
+ 	/* Initialize superblock, making @mp_fi its root */
+-	err = fuse_fill_super_submount(sb, mp_fi);
++	err = fuse_fill_super_submount(sb, mp_fi, false);
+ 	if (err) {
+ 		deactivate_locked_super(sb);
+ 		return err;
+@@ -2018,8 +2070,13 @@ static void fuse_sb_destroy(struct super_block *sb)
+ 
+ void fuse_mount_destroy(struct fuse_mount *fm)
+ {
++	struct super_block *base = fuse_direct_mount_take_base(fm);
++
++	/* All kill_sb callers have completed generic shutdown and dropped s_umount. */
+ 	fuse_conn_put(fm->fc);
+ 	kfree_rcu(fm, rcu);
++	if (base)
++		deactivate_super(base);
+ }
+ EXPORT_SYMBOL(fuse_mount_destroy);
+ 
+diff --git a/fs/fuse/readdir.c b/fs/fuse/readdir.c
+index 5780d62d1e9c55fa3d80b0957e7907686a8cae7f..724bfa3f8b8449aa61b605b6300e035932db97c1 100644
+--- a/fs/fuse/readdir.c
++++ b/fs/fuse/readdir.c
+@@ -3,9 +3,16 @@
+   FUSE: Filesystem in Userspace
+   Copyright (C) 2001-2018  Miklos Szeredi <miklos@szeredi.hu>
+ */
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/readdir.c from Linux 7.3.11.
++ * Change: require fresh lookups of names listed in a Direct device root.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ 
+ #include "fuse_i.h"
++#include "direct.h"
+ #include <linux/iversion.h>
+ #include <linux/posix_acl.h>
+ #include <linux/pagemap.h>
+@@ -196,6 +203,7 @@ static int fuse_direntplus_link(struct file *file,
+ 	if (memchr(name.name, '\0', name.len))
+ 		return -EIO;
+ 
++	fuse_direct_prepare_entry(get_fuse_mount(dir), get_node_id(dir), o);
+ 	fc = get_fuse_conn(dir);
+ 	epoch = atomic_read(&fc->epoch);
+ 
+diff --git a/fs/fuse/req.c b/fs/fuse/req.c
+index baaffa78af8aae22094a514ffdc3fbadc4476956..d96f743a0e986ccdb9e73e61af2bddb866d33866 100644
+--- a/fs/fuse/req.c
++++ b/fs/fuse/req.c
+@@ -1,7 +1,15 @@
+ // SPDX-License-Identifier: GPL-2.0-only
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/req.c from Linux 7.3.11.
++ * Change: send the canonical owner in requests that create an object on a
++ * Direct mount.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ #include "dev.h"
+ #include "fuse_i.h"
++#include "direct.h"
+ 
+ static int fuse_fill_creds(struct fuse_mount *fm, struct fuse_args *args, struct mnt_idmap *idmap)
+ {
+@@ -45,6 +53,14 @@ static int fuse_fill_creds(struct fuse_mount *fm, struct fuse_args *args, struct
+ 	if (no_idmap && unlikely(args->uid == ((uid_t)-1) || args->gid == ((gid_t)-1)))
+ 		return -EOVERFLOW;
+ 
++	{
++		const struct fuse_direct_policy *p = fuse_direct_mount_policy(fm);
++
++		if (p && idmap != &invalid_mnt_idmap) {
++			args->uid = from_kuid(fc->user_ns, p->canonical_uid);
++			args->gid = from_kgid(fc->user_ns, p->canonical_gid);
++		}
++	}
+ 	return 0;
+ }
+ 
+diff --git a/fs/fuse/virtio_fs.c b/fs/fuse/virtio_fs.c
+index bad9c652000da0db75c5619d4b6b3fb578ce59a1..7eac23c7bc8649e5611aad0e9ce267de916bbcd4 100644
+--- a/fs/fuse/virtio_fs.c
++++ b/fs/fuse/virtio_fs.c
+@@ -3,6 +3,13 @@
+  * virtio-fs: Virtio Filesystem
+  * Copyright (C) 2018 Red Hat, Inc.
+  */
++/*
++ * MODIFIED BY XETADYNE. Source revision dated 2026-12-28.
++ * Based on fs/fuse/virtio_fs.c from Linux 7.3.11.
++ * Changes: Direct mount options, base and view mounts on one connection, and
++ * admission and teardown rules that keep Direct and stock mounts apart.
++ * The date identifies this source revision, not the first modification.
++ */
+ 
+ #include <linux/fs.h>
+ #include <linux/dax.h>
+@@ -18,9 +25,11 @@
+ #include <linux/fs_parser.h>
+ #include <linux/highmem.h>
+ #include <linux/cleanup.h>
++#include <linux/capability.h>
+ #include <linux/uio.h>
+ #include "dev.h"
+ #include "fuse_i.h"
++#include "direct.h"
+ #include "fuse_dev_i.h"
+ 
+ /* Used to help calculate the FUSE connection's max_pages limit for a request's
+@@ -78,6 +87,17 @@ struct virtio_fs {
+ 	void *window_kaddr;
+ 	phys_addr_t window_phys_addr;
+ 	size_t window_len;
++
++	/* Direct admission state is protected by virtio_fs_mutex. */
++	struct fuse_conn *direct_fc;
++	unsigned int direct_pending;
++	unsigned int direct_retiring;
++	unsigned int stock_pending;
++	bool direct_starting;
++	bool direct_draining;
++	bool direct_destroyed;
++	bool direct_queues;
++	bool stock_draining;
+ };
+ 
+ struct virtio_fs_forget_req {
+@@ -119,13 +139,90 @@ static const struct fs_parameter_spec virtio_fs_parameters[] = {
+ 	{}
+ };
+ 
++/* Each mount attempt carries a complete explicit policy, or stock behavior. */
++struct virtio_fs_direct_context {
++	struct fuse_fs_context fuse;
++	struct fuse_direct_policy policy;
++	bool canonical_seen;
++	enum fuse_direct_mount_kind kind;
++	struct virtio_fs *device;
++	struct super_block *parent_sb;
++	bool reserved;
++	bool stock_reserved;
++};
++
++static void virtio_fs_context_clear(struct virtio_fs_direct_context *ctx);
++static void virtio_fs_direct_unreserve(struct virtio_fs_direct_context *ctx);
++static void virtio_fs_put(struct virtio_fs *fs);
++
++/* Parse one complete decimal pair without trailing text or user lookup. */
++static int virtio_fs_direct_pair(const char *text, u32 *uid, u32 *gid)
++{
++	char *copy = kstrdup(text, GFP_KERNEL);
++	char *cursor = copy;
++	char *first;
++	int err = -EINVAL;
++
++	if (!copy)
++		return -ENOMEM;
++	first = strsep(&cursor, ":");
++	if (cursor && !strchr(cursor, ':') && !kstrtou32(first, 10, uid) &&
++	    !kstrtou32(cursor, 10, gid) && *uid != (u32)-1 && *gid != (u32)-1)
++		err = 0;
++	kfree(copy);
++	return err;
++}
++
+ static int virtio_fs_parse_param(struct fs_context *fsc,
+ 				 struct fs_parameter *param)
+ {
+ 	struct fs_parse_result result;
+ 	struct fuse_fs_context *ctx = fsc->fs_private;
++	struct virtio_fs_direct_context *direct = fsc->fs_private;
++	u32 uid, gid;
+ 	int opt;
+ 
++	if (!strcmp(param->key, "xeta_base")) {
++		if (param->type != fs_value_is_flag || direct->policy.enabled)
++			return -EINVAL;
++		direct->policy.enabled = true;
++		direct->kind = FUSE_DIRECT_BASE;
++		direct->policy.owner_uid = GLOBAL_ROOT_UID;
++		direct->policy.owner_gid = GLOBAL_ROOT_GID;
++		return 0;
++	}
++	if (!strcmp(param->key, "xeta_owner")) {
++		if (param->type != fs_value_is_string || direct->policy.enabled)
++			return -EINVAL;
++		if (!strcmp(param->string, "dynamic")) {
++			direct->policy.dynamic = true;
++		} else if (!strncmp(param->string, "fixed:", 6)) {
++			if (virtio_fs_direct_pair(param->string + 6, &uid, &gid))
++				return -EINVAL;
++			direct->policy.owner_uid = make_kuid(fsc->user_ns, uid);
++			direct->policy.owner_gid = make_kgid(fsc->user_ns, gid);
++			if (!uid_valid(direct->policy.owner_uid) ||
++			    !gid_valid(direct->policy.owner_gid))
++				return -EINVAL;
++		} else {
++			return -EINVAL;
++		}
++		direct->policy.enabled = true;
++		direct->kind = FUSE_DIRECT_VIEW;
++		return 0;
++	}
++	if (!strcmp(param->key, "xeta_canonical")) {
++		if (param->type != fs_value_is_string || direct->canonical_seen ||
++		    virtio_fs_direct_pair(param->string, &uid, &gid))
++			return -EINVAL;
++		direct->policy.canonical_uid = make_kuid(fsc->user_ns, uid);
++		direct->policy.canonical_gid = make_kgid(fsc->user_ns, gid);
++		if (!uid_valid(direct->policy.canonical_uid) ||
++		    !gid_valid(direct->policy.canonical_gid))
++			return -EINVAL;
++		direct->canonical_seen = true;
++		return 0;
++	}
+ 	opt = fs_parse(fsc, virtio_fs_parameters, param, &result);
+ 	if (opt < 0)
+ 		return opt;
+@@ -146,8 +243,10 @@ static int virtio_fs_parse_param(struct fs_context *fsc,
+ 
+ static void virtio_fs_free_fsc(struct fs_context *fsc)
+ {
+-	struct fuse_fs_context *ctx = fsc->fs_private;
++	struct virtio_fs_direct_context *ctx = fsc->fs_private;
+ 
++	/* VFS has released the selected s_umount before dropping context pins. */
++	virtio_fs_context_clear(ctx);
+ 	kfree(ctx);
+ }
+ 
+@@ -1654,6 +1753,13 @@ static int virtio_fs_fill_super(struct super_block *sb, struct fs_context *fsc)
+ 	}
+ 
+ 	err = -ENOMEM;
++	/* Never install another queue connection beside an admitted Direct one. */
++	if ((fuse_direct_policy(fc) && fs->stock_draining) ||
++	    (fs->direct_fc && fs->direct_fc != fc)) {
++		err = -EBUSY;
++		goto err;
++	}
++
+ 	/* Allocate fuse_dev for hiprio and notification queues */
+ 	for (i = 0; i < fs->nvqs; i++) {
+ 		struct virtio_fs_vq *fsvq = &fs->vqs[i];
+@@ -1684,6 +1790,9 @@ static int virtio_fs_fill_super(struct super_block *sb, struct fs_context *fsc)
+ 
+ 	/* Previous unmount will stop all queues. Start these again */
+ 	virtio_fs_start_all_queues(fs);
++	if (fuse_direct_policy(fc))
++		fs->direct_queues = true;
++	/* Keep stock asynchronous INIT ownership across mounter interruption. */
+ 	fuse_send_init(fm);
+ 	mutex_unlock(&virtio_fs_mutex);
+ 	return 0;
+@@ -1725,34 +1834,352 @@ static void virtio_fs_conn_destroy(struct fuse_mount *fm)
+ 	virtio_fs_free_devs(vfs);
+ }
+ 
++/* Select final teardown while admission and the live-mount list are stable. */
++static bool virtio_fs_direct_begin_destroy(struct virtio_fs *fs)
++{
++	bool empty;
++
++	lockdep_assert_held(&virtio_fs_mutex);
++	if (!fs->direct_fc || fs->direct_starting || fs->direct_draining ||
++	    fs->direct_pending)
++		return false;
++	down_read(&fs->direct_fc->killsb);
++	empty = list_empty(&fs->direct_fc->mounts);
++	up_read(&fs->direct_fc->killsb);
++	if (empty)
++		fs->direct_draining = true;
++	return empty;
++}
++
++/* Release admission only after queue destruction and full superblock retirement. */
++static struct fuse_conn *virtio_fs_direct_finish_destroy(struct virtio_fs *fs)
++{
++	struct fuse_conn *fc;
++
++	lockdep_assert_held(&virtio_fs_mutex);
++	if (!fs->direct_draining || !fs->direct_destroyed || fs->direct_retiring)
++		return NULL;
++	fc = fs->direct_fc;
++	fs->direct_fc = NULL;
++	fs->direct_draining = false;
++	fs->direct_destroyed = false;
++	fs->direct_queues = false;
++	return fc;
++}
++
++/* Queue destruction can wait, so it runs outside the admission mutex. */
++static void virtio_fs_direct_destroy(struct virtio_fs *fs)
++{
++	struct fuse_conn *fc = fs->direct_fc;
++	struct fuse_mount anchor = { .fc = fc };
++
++	/* A first-fill failure before queue installation owns no device queues. */
++	if (fs->direct_queues)
++		virtio_fs_conn_destroy(&anchor);
++	else
++		fuse_conn_destroy(&anchor);
++	mutex_lock(&virtio_fs_mutex);
++	fs->direct_destroyed = true;
++	fc = virtio_fs_direct_finish_destroy(fs);
++	mutex_unlock(&virtio_fs_mutex);
++	if (fc)
++		fuse_conn_put(fc);
++}
++
++/* Finish a pending mount without exposing it to live FUSE mount consumers. */
++static void virtio_fs_direct_unreserve(struct virtio_fs_direct_context *ctx)
++{
++	struct virtio_fs *fs = ctx->device;
++	bool destroy;
++
++	if (!ctx->reserved)
++		return;
++	mutex_lock(&virtio_fs_mutex);
++	fs->direct_pending--;
++	fs->direct_starting = false;
++	ctx->reserved = false;
++	destroy = virtio_fs_direct_begin_destroy(fs);
++	mutex_unlock(&virtio_fs_mutex);
++	if (destroy)
++		virtio_fs_direct_destroy(fs);
++}
++
++/* Balance every context-owned reservation and reference exactly once. */
++static void virtio_fs_context_clear(struct virtio_fs_direct_context *ctx)
++{
++	struct virtio_fs *fs = ctx->device;
++
++	/* Donor pins are released only outside all selected superblock locks. */
++	if (ctx->parent_sb) {
++		deactivate_super(ctx->parent_sb);
++		ctx->parent_sb = NULL;
++	}
++	virtio_fs_direct_unreserve(ctx);
++	if (ctx->stock_reserved) {
++		mutex_lock(&virtio_fs_mutex);
++		fs->stock_pending--;
++		ctx->stock_reserved = false;
++		mutex_unlock(&virtio_fs_mutex);
++	}
++	if (fs) {
++		ctx->device = NULL;
++		virtio_fs_put(fs);
++	}
++}
++
+ static void virtio_kill_sb(struct super_block *sb)
+ {
+ 	struct fuse_mount *fm = get_fuse_mount_super(sb);
++	struct virtio_fs *stock = NULL;
++	struct virtio_fs *direct = NULL;
++	struct fuse_conn *finished;
+ 	bool last;
+ 
+-	/* If mount failed, we can still be called without any fc */
+-	if (sb->s_root) {
++	if (fuse_direct_policy(fm->fc)) {
++		struct virtio_fs *fs = fm->fc->chan->iq.priv;
++
++		/* Keep admission shut until this whole superblock, not just queues, dies. */
++		mutex_lock(&virtio_fs_mutex);
++		fs->direct_retiring++;
++		kobject_get(&fs->kobj);
++		direct = fs;
++		mutex_unlock(&virtio_fs_mutex);
++
++		/* Delayed file completions must drop their inodes before VFS eviction. */
++		fuse_direct_wait_files(fm);
++
++		/* Dependents still pin the original base until after their shutdown. */
++		mutex_lock(&virtio_fs_mutex);
++		if (!list_empty(&fm->fc_entry))
++			fuse_mount_remove(fm);
++		last = virtio_fs_direct_begin_destroy(fs);
++		mutex_unlock(&virtio_fs_mutex);
++		if (last)
++			virtio_fs_direct_destroy(fs);
++	} else if (sb->s_root) {
++		struct virtio_fs *fs = fm->fc->chan->iq.priv;
++
++		/* Only Direct admission is excluded while a stock owner is retiring. */
++		mutex_lock(&virtio_fs_mutex);
+ 		last = fuse_mount_remove(fm);
++		if (last) {
++			fs->stock_draining = true;
++			kobject_get(&fs->kobj);
++			stock = fs;
++		}
++		mutex_unlock(&virtio_fs_mutex);
+ 		if (last)
+ 			virtio_fs_conn_destroy(fm);
+ 	}
++
++	/* Drop a dependent's original-base pin only after s_umount is released. */
+ 	kill_anon_super(sb);
+ 	fuse_mount_destroy(fm);
++	if (direct) {
++		/* Dropping a dependent base pin can nest the final base's kill_sb. */
++		mutex_lock(&virtio_fs_mutex);
++		direct->direct_retiring--;
++		finished = virtio_fs_direct_finish_destroy(direct);
++		mutex_unlock(&virtio_fs_mutex);
++		if (finished)
++			fuse_conn_put(finished);
++		virtio_fs_put(direct);
++	}
++	if (stock) {
++		mutex_lock(&virtio_fs_mutex);
++		stock->stock_draining = false;
++		mutex_unlock(&virtio_fs_mutex);
++		virtio_fs_put(stock);
++	}
+ }
+ 
++/* Stock mounts reuse by device; Direct roots require exact connection/policy. */
+ static int virtio_fs_test_super(struct super_block *sb,
+ 				struct fs_context *fsc)
+ {
+-	struct fuse_mount *fsc_fm = fsc->s_fs_info;
+-	struct fuse_mount *sb_fm = get_fuse_mount_super(sb);
++	struct fuse_mount *request = fsc->s_fs_info;
++	struct fuse_mount *live = get_fuse_mount_super(sb);
++	bool direct = fuse_direct_policy(request->fc) != NULL;
++
++	if (request->fc->chan->iq.priv != live->fc->chan->iq.priv ||
++	    direct != (fuse_direct_policy(live->fc) != NULL))
++		return false;
++	return !direct || fuse_direct_mount_equal(request, live);
++}
++
++/* Pin only the original admin root, which owns the live BDI and root lookup. */
++static struct super_block *virtio_fs_direct_parent(struct fuse_conn *fc)
++{
++	struct fuse_mount *fm;
++	struct super_block *parent = NULL;
++
++	down_read(&fc->killsb);
++	list_for_each_entry(fm, &fc->mounts, fc_entry) {
++		if (fuse_direct_mount_is_base(fm) && fm->sb && fm->sb->s_root &&
++		    atomic_inc_not_zero(&fm->sb->s_active)) {
++			parent = fm->sb;
++			break;
++		}
++	}
++	up_read(&fc->killsb);
++	return parent;
++}
++
++/* Admit an admin or policy root on the device's one initialized connection. */
++static int virtio_fs_direct_get_tree(struct fs_context *fsc)
++{
++	struct virtio_fs_direct_context *ctx = fsc->fs_private;
++	struct fuse_chan *fch __free(fuse_chan_free) = fuse_chan_new();
++	struct fuse_mount *fm;
++	struct fuse_conn *fc;
++	struct virtio_fs *fs;
++	struct super_block *sb;
++	unsigned int queue_size;
++	bool first = false;
++	int err = -ENOMEM;
++
++	/* Initial-namespace administrators own all private roots and controls. */
++	if (!ns_capable(&init_user_ns, CAP_SYS_ADMIN))
++		return -EPERM;
++	if (ctx->fuse.dax_mode != FUSE_DAX_INODE_DEFAULT &&
++	    ctx->fuse.dax_mode != FUSE_DAX_NEVER)
++		return -EOPNOTSUPP;
++	ctx->fuse.dax_mode = FUSE_DAX_NEVER;
++	if (!fch)
++		return -ENOMEM;
++	fm = fuse_direct_mount_new(&ctx->policy, ctx->kind);
++	if (!fm)
++		return -ENOMEM;
++
++	/* Reserve connection lifetime before any blocking VFS work. */
++	mutex_lock(&virtio_fs_mutex);
++	fs = virtio_fs_find_instance(fsc->source);
++	if (!fs) {
++		err = -ENODEV;
++		goto unlock_free;
++	}
++	ctx->device = fs;
++	if (fs->direct_starting || fs->direct_draining || fs->direct_retiring ||
++	    fs->stock_pending || fs->stock_draining) {
++		err = -EBUSY;
++		goto unlock_free;
++	}
++	fc = fs->direct_fc;
++	if (fc) {
++		/* A pending INIT may still own the original mount and superblock. */
++		if (!smp_load_acquire(&fc->chan->initialized)) {
++			err = -EAGAIN;
++			goto unlock_free;
++		}
++		if (fc->conn_error || !READ_ONCE(fc->chan->connected)) {
++			err = -ENOTCONN;
++			goto unlock_free;
++		}
++		if (fc->user_ns != fsc->user_ns ||
++		    !fuse_direct_canonical_equal(fc, &ctx->policy)) {
++			err = -EINVAL;
++			goto unlock_free;
++		}
++		fm->fc = fuse_conn_get(fc);
++	} else {
++		if (ctx->kind != FUSE_DIRECT_BASE) {
++			err = -ENODEV;
++			goto unlock_free;
++		}
++		if (fs->vqs[VQ_HIPRIO].fud) {
++			err = -EBUSY;
++			goto unlock_free;
++		}
++		queue_size = virtqueue_get_vring_size(fs->vqs[VQ_REQUEST].vq);
++		if (queue_size <= FUSE_HEADER_OVERHEAD) {
++			err = -EINVAL;
++			goto unlock_free;
++		}
++
++		/* The channel and context each retain their own device reference. */
++		kobject_get(&fs->kobj);
++		fuse_iqueue_init(&fch->iq, &virtio_fs_fiq_ops, fs);
++		fc = fuse_direct_conn_new(fm, fsc->user_ns, fch, &ctx->policy);
++		if (!fc) {
++			virtio_fs_put_locked(fs);
++			goto unlock_free;
++		}
++		fch = NULL;
++		list_del_init(&fm->fc_entry);
++		fc->delete_stale = true;
++		fc->auto_submounts = true;
++		fc->sync_fs = true;
++		fc->use_pages_for_kvec_io = true;
++		fc->max_pages_limit = min_t(unsigned int, fc->max_pages_limit,
++					 queue_size - FUSE_HEADER_OVERHEAD);
++		fs->direct_fc = fuse_conn_get(fc);
++		fs->direct_starting = true;
++		first = true;
++	}
++	fs->direct_pending++;
++	ctx->reserved = true;
++	mutex_unlock(&virtio_fs_mutex);
+ 
+-	return fsc_fm->fc->chan->iq.priv == sb_fm->fc->chan->iq.priv;
++	/* INIT completed before admission, so only base-root pinning remains. */
++	if (!first) {
++		ctx->parent_sb = virtio_fs_direct_parent(fc);
++		if (!ctx->parent_sb) {
++			err = -ENODEV;
++			goto destroy_mount;
++		}
++	}
++	fsc->s_fs_info = fm;
++	sb = sget_fc(fsc, virtio_fs_test_super, set_anon_super_fc);
++	if (fsc->s_fs_info) {
++		fsc->s_fs_info = NULL;
++		fuse_mount_destroy(fm);
++	}
++	if (IS_ERR(sb)) {
++		err = PTR_ERR(sb);
++		goto unreserve;
++	}
++	fm = get_fuse_mount_super(sb);
++	if (!sb->s_root) {
++		err = first ? virtio_fs_fill_super(sb, fsc) :
++			fuse_direct_fill_super(sb, ctx->parent_sb);
++		if (err) {
++			deactivate_locked_super(sb);
++			goto unreserve;
++		}
++
++		/* A view owns its original-base pin until its last dependent bind dies. */
++		if (ctx->kind == FUSE_DIRECT_VIEW) {
++			fuse_direct_mount_set_base(fm, ctx->parent_sb);
++			ctx->parent_sb = NULL;
++		}
++
++		/* Publish only a complete live superblock to reverse notifications. */
++		down_write(&fc->killsb);
++		list_add_tail(&fm->fc_entry, &fc->mounts);
++		up_write(&fc->killsb);
++		sb->s_flags |= SB_ACTIVE;
++	}
++	fsc->root = dget(sb->s_root);
++	virtio_fs_direct_unreserve(ctx);
++	return 0;
++
++unlock_free:
++	mutex_unlock(&virtio_fs_mutex);
++	kfree(fm);
++	virtio_fs_context_clear(ctx);
++	return err;
++destroy_mount:
++	fuse_mount_destroy(fm);
++unreserve:
++	virtio_fs_context_clear(ctx);
++	return err;
+ }
+ 
+ static int virtio_fs_get_tree(struct fs_context *fsc)
+ {
+ 	struct virtio_fs *fs;
+ 	struct super_block *sb;
++	struct virtio_fs_direct_context *direct = fsc->fs_private;
+ 	struct fuse_conn *fc = NULL;
+ 	struct fuse_mount *fm;
+ 	unsigned int virtqueue_size;
+@@ -1764,6 +2191,13 @@ static int virtio_fs_get_tree(struct fs_context *fsc)
+ 
+ 	if (!fsc->source)
+ 		return invalf(fsc, "No source specified");
++	/* A successful tree remains owned by this context until VFS frees it. */
++	if (fsc->root || direct->device)
++		return -EBUSY;
++	if (direct->policy.enabled != direct->canonical_seen)
++		return invalf(fsc, "Direct requires base/owner and canonical options");
++	if (direct->policy.enabled)
++		return virtio_fs_direct_get_tree(fsc);
+ 
+ 	/* This gets a reference on virtio_fs object. This ptr gets installed
+ 	 * in chan->iq->priv. Once fuse_conn is going away, it calls ->put()
+@@ -1771,8 +2205,19 @@ static int virtio_fs_get_tree(struct fs_context *fsc)
+ 	 */
+ 	mutex_lock(&virtio_fs_mutex);
+ 	fs = virtio_fs_find_instance(fsc->source);
+-	if (fs)
++	if (fs) {
++		direct->device = fs;
++		if (fs->direct_fc || fs->direct_starting || fs->direct_draining) {
++			mutex_unlock(&virtio_fs_mutex);
++			virtio_fs_context_clear(direct);
++			return -EBUSY;
++		}
++		fs->stock_pending++;
++		direct->stock_reserved = true;
++		/* The context and its candidate channel own independent references. */
++		kobject_get(&fs->kobj);
+ 		virtqueue_size = virtqueue_get_vring_size(fs->vqs[VQ_REQUEST].vq);
++	}
+ 	mutex_unlock(&virtio_fs_mutex);
+ 
+ 	if (!fs) {
+@@ -1784,17 +2229,17 @@ static int virtio_fs_get_tree(struct fs_context *fsc)
+ 		goto out_err;
+ 
+ 	err = -ENOMEM;
+-	fc = kzalloc_obj(struct fuse_conn);
+-	if (!fc)
+-		goto out_err;
+-
+ 	fm = kzalloc_obj(struct fuse_mount);
+ 	if (!fm)
+ 		goto out_err;
+ 
+ 	fuse_iqueue_init(&fch->iq, &virtio_fs_fiq_ops, fs);
++	fc = kzalloc_obj(struct fuse_conn);
++	if (!fc) {
++		kfree(fm);
++		goto out_err;
++	}
+ 	fuse_conn_init(fc, fm, fsc->user_ns, no_free_ptr(fch));
+-
+ 	fc->release = fuse_free_conn;
+ 	fc->delete_stale = true;
+ 	fc->auto_submounts = true;
+@@ -1807,15 +2252,21 @@ static int virtio_fs_get_tree(struct fs_context *fsc)
+ 
+ 	fsc->s_fs_info = fm;
+ 	sb = sget_fc(fsc, virtio_fs_test_super, set_anon_super_fc);
+-	if (fsc->s_fs_info)
++	if (fsc->s_fs_info) {
++		fsc->s_fs_info = NULL;
+ 		fuse_mount_destroy(fm);
+-	if (IS_ERR(sb))
+-		return PTR_ERR(sb);
++	}
++	if (IS_ERR(sb)) {
++		err = PTR_ERR(sb);
++		virtio_fs_context_clear(direct);
++		return err;
++	}
+ 
+ 	if (!sb->s_root) {
+ 		err = virtio_fs_fill_super(sb, fsc);
+ 		if (err) {
+ 			deactivate_locked_super(sb);
++			virtio_fs_context_clear(direct);
+ 			return err;
+ 		}
+ 
+@@ -1824,11 +2275,13 @@ static int virtio_fs_get_tree(struct fs_context *fsc)
+ 
+ 	WARN_ON(fsc->root);
+ 	fsc->root = dget(sb->s_root);
++	virtio_fs_context_clear(direct);
+ 	return 0;
+ 
+ out_err:
+ 	kfree(fc);
+ 	virtio_fs_put(fs);
++	virtio_fs_context_clear(direct);
+ 	return err;
+ }
+ 
+@@ -1845,7 +2298,7 @@ static int virtio_fs_init_fs_context(struct fs_context *fsc)
+ 	if (fsc->purpose == FS_CONTEXT_FOR_SUBMOUNT)
+ 		return fuse_init_fs_context_submount(fsc);
+ 
+-	ctx = kzalloc_obj(struct fuse_fs_context);
++	ctx = (void *)kzalloc_obj(struct virtio_fs_direct_context);
+ 	if (!ctx)
+ 		return -ENOMEM;
+ 	fsc->fs_private = ctx;

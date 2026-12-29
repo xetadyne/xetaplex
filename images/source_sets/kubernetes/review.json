@@ -1,0 +1,553 @@
+{
+  "schema": 1,
+  "files": {},
+  "components": [
+    {
+      "name": "k3s/sqlite",
+      "version": "3.53.4",
+      "path": "runtime/recipes/main/sqlite-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "images": [
+        "xetaplex-kubernetes-amd64.img.zst",
+        "xetaplex-kubernetes-arm64.img.zst"
+      ]
+    },
+    {
+      "name": "k3s/libseccomp",
+      "version": "2.6.1",
+      "path": "runtime/recipes/main/libseccomp-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "images": [
+        "xetaplex-kubernetes-amd64.img.zst",
+        "xetaplex-kubernetes-arm64.img.zst"
+      ]
+    },
+    {
+      "name": "k3s/musl",
+      "version": "1.2.6",
+      "path": "runtime/recipes/main/musl-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "images": [
+        "xetaplex-kubernetes-amd64.img.zst",
+        "xetaplex-kubernetes-arm64.img.zst"
+      ]
+    },
+    {
+      "name": "k3s/gcc",
+      "version": "15.2.0",
+      "path": "runtime/recipes/main/gcc-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+      "images": [
+        "xetaplex-kubernetes-amd64.img.zst",
+        "xetaplex-kubernetes-arm64.img.zst"
+      ]
+    }
+  ],
+  "resolved": [
+    {
+      "items": [
+        "build-downloads/layers/alpine/main/busybox/c3ef5d10e6ef6528852c51f0564963e2f8c1be19"
+      ],
+      "note": "APKBUILD requests net for check(), which runs the test suite. The build itself uses the local patches and pinned upstream tarball. Static linkage is tracked separately.",
+      "paths": [
+        "layers/distfiles/v3.24/busybox-1.37.0.tar.bz2",
+        "layers/recipes/main/busybox-c3ef5d10e6ef6528852c51f0564963e2f8c1be19.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/alexflint/go-filemutex@v1.3.0",
+        "module-without-sum/github.com/containernetworking/cni@v1.3.0",
+        "module-without-sum/github.com/coreos/go-iptables@v0.8.0",
+        "module-without-sum/github.com/mattn/go-shellwords@v1.0.12",
+        "module-without-sum/github.com/moby/sys/reexec@v0.1.0",
+        "module-without-sum/github.com/networkplumbing/go-nft@v0.4.0",
+        "module-without-sum/github.com/safchain/ethtool@v0.6.2",
+        "module-without-sum/sigs.k8s.io/knftables@v0.0.18"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/plugins-413c9c219e9021d7bd8ab64a696655ab45382382.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/godbus/dbus/v5@v5.1.0"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/containerd-203605655a9ab5f95ef12485464f9b0ec78f634d.tar.gz",
+        "kubernetes/projects/plugins-413c9c219e9021d7bd8ab64a696655ab45382382.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/pkg/errors@v0.9.1"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/local-path-provisioner-49b2be8e26d6d34c9afaa21fa33108d2e82f8955.tar.gz",
+        "kubernetes/projects/plugins-413c9c219e9021d7bd8ab64a696655ab45382382.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/vishvananda/netlink@v1.3.1",
+        "module-without-sum/github.com/vishvananda/netns@v0.0.5"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/plugins-413c9c219e9021d7bd8ab64a696655ab45382382.tar.gz",
+        "kubernetes/projects/runc-46365c62967c76a765a5e347f48f0c7b3b571fe9.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/golang.org/x/sys@v0.40.0"
+      ],
+      "note": "The affected cni, containerd shim and runc binaries report modified trees (vcs.modified=true). This dependency version differs from the upstream vendor tree. Use the exact zip verified against another linked instance with an h1 sum. The project archives alone do not reproduce the dependency selection.",
+      "paths": [
+        "kubernetes/modules/golang.org/x/sys/@v/v0.40.0.zip",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/cilium/ebpf@v0.16.0",
+        "module-without-sum/github.com/containerd/cgroups/v3@v3.1.2",
+        "module-without-sum/github.com/containerd/containerd/api@v1.10.0",
+        "module-without-sum/github.com/containerd/continuity@v0.4.5",
+        "module-without-sum/github.com/containerd/errdefs/pkg@v0.3.0",
+        "module-without-sum/github.com/containerd/errdefs@v1.0.0",
+        "module-without-sum/github.com/containerd/fifo@v1.1.0",
+        "module-without-sum/github.com/containerd/go-runc@v1.1.0",
+        "module-without-sum/github.com/containerd/log@v0.1.0",
+        "module-without-sum/github.com/containerd/plugin@v1.0.0",
+        "module-without-sum/github.com/containerd/ttrpc@v1.2.7",
+        "module-without-sum/github.com/containerd/typeurl/v2@v2.2.3",
+        "module-without-sum/github.com/coreos/go-systemd/v22@v22.6.0",
+        "module-without-sum/github.com/mdlayher/socket@v0.5.1",
+        "module-without-sum/github.com/mdlayher/vsock@v1.2.1",
+        "module-without-sum/github.com/moby/sys/userns@v0.1.0",
+        "module-without-sum/github.com/opencontainers/go-digest@v1.0.0",
+        "module-without-sum/github.com/opencontainers/image-spec@v1.1.1",
+        "module-without-sum/golang.org/x/exp@v0.0.0-20241108190413-2d47ceb2692f",
+        "module-without-sum/google.golang.org/genproto/googleapis/rpc@v0.0.0-20251029180050-ab9386a59fda",
+        "module-without-sum/google.golang.org/grpc@v1.78.0",
+        "module-without-sum/google.golang.org/protobuf@v1.36.12-0.20260120151049-f2248ac996af"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/containerd-203605655a9ab5f95ef12485464f9b0ec78f634d.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/containerd/console@v1.0.5",
+        "module-without-sum/github.com/docker/go-units@v0.5.0",
+        "module-without-sum/github.com/moby/sys/mountinfo@v0.7.2",
+        "module-without-sum/github.com/opencontainers/runtime-spec@v1.3.0"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/containerd-203605655a9ab5f95ef12485464f9b0ec78f634d.tar.gz",
+        "kubernetes/projects/runc-46365c62967c76a765a5e347f48f0c7b3b571fe9.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/gogo/protobuf@v1.3.2",
+        "module-without-sum/github.com/google/go-cmp@v0.7.0"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/containerd-203605655a9ab5f95ef12485464f9b0ec78f634d.tar.gz",
+        "kubernetes/projects/local-path-provisioner-49b2be8e26d6d34c9afaa21fa33108d2e82f8955.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/sirupsen/logrus@v1.9.4"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/containerd-203605655a9ab5f95ef12485464f9b0ec78f634d.tar.gz",
+        "kubernetes/projects/local-path-provisioner-49b2be8e26d6d34c9afaa21fa33108d2e82f8955.tar.gz",
+        "kubernetes/projects/runc-46365c62967c76a765a5e347f48f0c7b3b571fe9.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/golang.org/x/net@v0.60.0"
+      ],
+      "note": "The affected containerd shim and runc binaries report modified trees (vcs.modified=true). This dependency version differs from the upstream vendor tree. Use the exact zip verified against another linked instance with an h1 sum. The project archives alone do not reproduce the dependency selection.",
+      "paths": [
+        "kubernetes/modules/golang.org/x/net/@v/v0.60.0.zip",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/golang.org/x/sync@v0.23.0"
+      ],
+      "note": "The affected containerd shim binaries report modified trees (vcs.modified=true). This dependency version differs from the upstream vendor tree. Use the exact zip verified against another linked instance with an h1 sum. The project archives alone do not reproduce the dependency selection.",
+      "paths": [
+        "kubernetes/modules/golang.org/x/sync/@v/v0.23.0.zip",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/golang.org/x/text@v0.42.0"
+      ],
+      "note": "The affected containerd shim binaries report modified trees (vcs.modified=true). This dependency version differs from the upstream vendor tree. Use the exact zip verified against another linked instance with an h1 sum. The project archives alone do not reproduce the dependency selection.",
+      "paths": [
+        "kubernetes/modules/golang.org/x/text/@v/v0.42.0.zip",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/aperturerobotics/protobuf-go-lite@v0.14.0",
+        "module-without-sum/github.com/checkpoint-restore/go-criu/v8@v8.3.0",
+        "module-without-sum/github.com/cilium/ebpf@v0.17.3",
+        "module-without-sum/github.com/coreos/go-systemd/v22@v22.7.0",
+        "module-without-sum/github.com/cpuguy83/go-md2man/v2@v2.0.7",
+        "module-without-sum/github.com/cyphar/filepath-securejoin@v0.7.0",
+        "module-without-sum/github.com/godbus/dbus/v5@v5.2.2",
+        "module-without-sum/github.com/moby/sys/capability@v0.5.0",
+        "module-without-sum/github.com/moby/sys/user@v0.4.0",
+        "module-without-sum/github.com/moby/sys/userns@v0.2.1",
+        "module-without-sum/github.com/mrunalp/fileutils@v0.5.1",
+        "module-without-sum/github.com/opencontainers/cgroups@v0.1.0",
+        "module-without-sum/github.com/opencontainers/selinux@v1.13.1",
+        "module-without-sum/github.com/russross/blackfriday/v2@v2.1.0",
+        "module-without-sum/github.com/seccomp/libseccomp-golang@v0.12.0",
+        "module-without-sum/github.com/urfave/cli@v1.22.17"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/runc-46365c62967c76a765a5e347f48f0c7b3b571fe9.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/github.com/beorn7/perks@v1.0.1",
+        "module-without-sum/github.com/cespare/xxhash/v2@v2.3.0",
+        "module-without-sum/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+        "module-without-sum/github.com/emicklei/go-restful/v3@v3.12.1",
+        "module-without-sum/github.com/fxamacker/cbor/v2@v2.7.0",
+        "module-without-sum/github.com/go-logr/logr@v1.4.2",
+        "module-without-sum/github.com/go-openapi/jsonpointer@v0.21.0",
+        "module-without-sum/github.com/go-openapi/jsonreference@v0.21.0",
+        "module-without-sum/github.com/go-openapi/swag@v0.23.0",
+        "module-without-sum/github.com/google/gnostic-models@v0.6.9",
+        "module-without-sum/github.com/google/uuid@v1.6.0",
+        "module-without-sum/github.com/josharian/intern@v1.0.0",
+        "module-without-sum/github.com/json-iterator/go@v1.1.12",
+        "module-without-sum/github.com/klauspost/compress@v1.17.11",
+        "module-without-sum/github.com/mailru/easyjson@v0.9.0",
+        "module-without-sum/github.com/miekg/dns@v1.1.62",
+        "module-without-sum/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+        "module-without-sum/github.com/modern-go/reflect2@v1.0.2",
+        "module-without-sum/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+        "module-without-sum/github.com/prometheus/client_golang@v1.20.5",
+        "module-without-sum/github.com/prometheus/client_model@v0.6.1",
+        "module-without-sum/github.com/prometheus/common@v0.61.0",
+        "module-without-sum/github.com/prometheus/procfs@v0.15.1",
+        "module-without-sum/github.com/spf13/pflag@v1.0.5",
+        "module-without-sum/github.com/urfave/cli/v3@v3.10.1",
+        "module-without-sum/github.com/x448/float16@v0.8.4",
+        "module-without-sum/go.yaml.in/yaml/v2@v2.4.2",
+        "module-without-sum/golang.org/x/net@v0.56.0",
+        "module-without-sum/golang.org/x/oauth2@v0.27.0",
+        "module-without-sum/golang.org/x/sys@v0.46.0",
+        "module-without-sum/golang.org/x/term@v0.44.0",
+        "module-without-sum/golang.org/x/text@v0.39.0",
+        "module-without-sum/golang.org/x/time@v0.9.0",
+        "module-without-sum/google.golang.org/protobuf@v1.36.5",
+        "module-without-sum/gopkg.in/evanphx/json-patch.v4@v4.12.0",
+        "module-without-sum/gopkg.in/inf.v0@v0.9.1",
+        "module-without-sum/gopkg.in/yaml.v3@v3.0.1",
+        "module-without-sum/k8s.io/api@v0.33.2",
+        "module-without-sum/k8s.io/apimachinery@v0.33.2",
+        "module-without-sum/k8s.io/client-go@v0.33.2",
+        "module-without-sum/k8s.io/klog/v2@v2.130.1",
+        "module-without-sum/k8s.io/kube-openapi@v0.0.0-20250318190949-c8a335a9a2ff",
+        "module-without-sum/k8s.io/utils@v0.0.0-20241210054802-24370beab758",
+        "module-without-sum/sigs.k8s.io/json@v0.0.0-20241014173422-cfa47c3a1cc8",
+        "module-without-sum/sigs.k8s.io/randfill@v1.0.0",
+        "module-without-sum/sigs.k8s.io/sig-storage-lib-external-provisioner/v11@v11.0.1",
+        "module-without-sum/sigs.k8s.io/structured-merge-diff/v4@v4.6.0",
+        "module-without-sum/sigs.k8s.io/yaml@v1.5.0"
+      ],
+      "note": "Each listed version is present in vendor/modules.txt in the indicated project sources, including replacements. The same paths and versions were checked on both architectures.",
+      "paths": [
+        "kubernetes/projects/local-path-provisioner-49b2be8e26d6d34c9afaa21fa33108d2e82f8955.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "module-without-sum/./pkg/config/dynamic/ext@(devel)"
+      ],
+      "note": "Traefik replaces this module with its own pkg/config/dynamic/ext directory, including go.mod.",
+      "paths": [
+        "kubernetes/projects/traefik-7dafd6dba371bd1aee70c443c2975c229c969711.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "unknown-programs/amd64/c25b06072e406d3a842c85768e78f5af6e9afb62763041c2e26f8f60668f5152",
+        "unknown-programs/arm64/5926f333a85d7b5e6a5388332b661c9efd5ead07357a70c5d6dbaf02987d077d"
+      ],
+      "note": "The k3s-root Buildroot configuration selects ebtables for the three ebtables tools, nftables for nft, iptables for the two xtables tools, util-linux for blkid, losetup and nsenter, conntrack-tools for conntrack, findutils for find and xargs, iproute2 for ip, and the corresponding packages for busybox, coreutils, ethtool, fuse-overlayfs, ipset, pigz and slirp4netns. See the executable inventories for each file digest. This mapping alone does not establish build equivalence.",
+      "paths": [
+        "kubernetes/buildroot/busybox/busybox-1.37.0.tar.bz2",
+        "kubernetes/buildroot/conntrack-tools/conntrack-tools-1.4.7.tar.bz2",
+        "kubernetes/buildroot/coreutils/coreutils-9.5.tar.xz",
+        "kubernetes/buildroot/ebtables/ebtables-2.0.11.tar.gz",
+        "kubernetes/buildroot/ethtool/ethtool-6.14.tar.xz",
+        "kubernetes/buildroot/findutils/findutils-4.10.0.tar.xz",
+        "kubernetes/buildroot/fuse-overlayfs/fuse-overlayfs-1.13.tar.gz",
+        "kubernetes/buildroot/iproute2/iproute2-6.14.0.tar.xz",
+        "kubernetes/buildroot/ipset/ipset-7.16.tar.bz2",
+        "kubernetes/buildroot/iptables/iptables-1.8.11.tar.xz",
+        "kubernetes/buildroot/nftables/nftables-1.1.1.tar.xz",
+        "kubernetes/buildroot/pigz/pigz-2.8.tar.gz",
+        "kubernetes/buildroot/slirp4netns/slirp4netns-1.3.1.tar.gz",
+        "kubernetes/buildroot/util-linux/util-linux-2.40.4.tar.xz",
+        "kubernetes/projects/k3s-root-1031ce26d1a575a7e073685c3f3341c20da27efc.tar.gz",
+        "records/buildroot.json",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json"
+      ]
+    },
+    {
+      "items": [
+        "unknown-programs/amd64/sha256:37bb94b0940bd40749eced2b83080d1b9912f281ac499a7247e4ce7c385792cc",
+        "unknown-programs/arm64/sha256:55d2dadd4bbc7132e31b89f47d8f7cc517cac013563328b707c933d42c4a2c07",
+        "busybox-inputs/e73b91b7a24c25acdf5e9cea5943c40e6ffab591a8005bb5e068e01e8ade73f8"
+      ],
+      "note": "On both CPUs the BusyBox 1.38.0 rebuild from these inputs matched bin/[ by size and SHA-256. Its other names are hard links. The native Debian 13 builders used the November 1, 2026 snapshot with GCC 14.2.0-19, binutils 2.44-3, make 4.4.1-2 and glibc development files 2.41-12+deb13u4. The ten other ELF files on each CPU matched the installed libc6 and libc-bin of that version. See REBUILD.md and the configuration steps in xetaplex/images/kubernetes/BUSYBOX.md. These are the comparison toolchains. The original compiler identity is not recorded.",
+      "paths": [
+        "busybox/066dbf90090ab2dbb905310fac2fa10ea39a7ba6.builder",
+        "busybox/2026.08",
+        "busybox/b6edf7d5c5200d629d7c3f7758293a3675471dde.builder",
+        "busybox/build.sh",
+        "busybox/busybox-1.38.0.tar.bz2",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41-12+deb13u4.debian.tar.xz",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41-12+deb13u4.dsc",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41.orig.tar.xz",
+        "busybox/no-cbq.patch",
+        "records/busybox.json",
+        "records/k3s-amd64.json",
+        "records/k3s-arm64.json"
+      ]
+    },
+    {
+      "items": [
+        "notices/kubernetes/buildroot/2af0d9afec2e6d26985cb12b71af73cd91cadfc57b9826be107bf3aa04091c0d"
+      ],
+      "note": "The non-archive input is a header whose copyright, conditions and disclaimer appear at its start. Preserve the complete header.",
+      "paths": [
+        "kubernetes/buildroot/musl-compat-headers/queue.h"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/debian/tzdata/2026b-0+deb12u1",
+        "notices/layers/debian/tzdata/2026e-0+deb13u1"
+      ],
+      "note": "The .asc files are detached signatures. Notices for both source revisions are in the original and Debian tarballs and the extracted license records.",
+      "paths": [
+        "LICENSES/layers/debian/tzdata_2026b-0+deb12u1/tzdata_2026b-0+deb12u1.debian.tar.xz.txt",
+        "LICENSES/layers/debian/tzdata_2026b-0+deb12u1/tzdata_2026b.orig.tar.gz.txt",
+        "LICENSES/layers/debian/tzdata_2026e-0+deb13u1/tzdata_2026e-0+deb13u1.debian.tar.xz.txt",
+        "LICENSES/layers/debian/tzdata_2026e-0+deb13u1/tzdata_2026e.orig.tar.gz.txt"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/alpine/main/bash/1522c3193610902d8493f9790a2755c11f21f26d"
+      ],
+      "note": "The remaining inputs are upstream patch reports for bash. The source distribution contains the license text. Keep each complete patch with it.",
+      "paths": [
+        "LICENSES/layers/distfiles/v3.24/bash-5.3-1.tar.gz.txt",
+        "layers/distfiles/v3.24/bash-5.3-1.tar.gz",
+        "layers/distfiles/v3.24/bash53-001",
+        "layers/distfiles/v3.24/bash53-002",
+        "layers/distfiles/v3.24/bash53-003",
+        "layers/distfiles/v3.24/bash53-004",
+        "layers/distfiles/v3.24/bash53-005",
+        "layers/distfiles/v3.24/bash53-006",
+        "layers/distfiles/v3.24/bash53-007",
+        "layers/distfiles/v3.24/bash53-008",
+        "layers/distfiles/v3.24/bash53-009"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/alpine/main/readline/a854c03acdac188901fb012f7acbee70a36e8041"
+      ],
+      "note": "The remaining inputs are upstream patch reports for readline. The source distribution contains the license text. Keep each complete patch with it.",
+      "paths": [
+        "LICENSES/layers/distfiles/v3.24/readline-8.3.tar.gz.txt",
+        "layers/distfiles/v3.24/readline-8.3.tar.gz",
+        "layers/distfiles/v3.24/readline83-001.patch",
+        "layers/distfiles/v3.24/readline83-002.patch",
+        "layers/distfiles/v3.24/readline83-003.patch"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/alpine/main/alpine-base/105b835acd9971b9770fb61f5a1ddcc133c180dc"
+      ],
+      "note": "The MIT recipe generates the distribution identification files. The other packages it selects have their own recipes and terms.",
+      "paths": [
+        "layers/recipes/main/alpine-base-105b835acd9971b9770fb61f5a1ddcc133c180dc.tar.gz",
+        "LICENSES/MIT.txt"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/alpine/main/alpine-keys/b9f23becced4d7b3ccc0fa0f28530243ccd314a0"
+      ],
+      "note": "The MIT recipe includes the public keys as data. Preserve the complete recipe and the names of the keys.",
+      "paths": [
+        "layers/recipes/main/alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+        "LICENSES/MIT.txt"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/alpine/main/alpine-baselayout/60a7585bbab2fa0f762504eb617dbca90216e31f"
+      ],
+      "note": "The layout recipe identifies GPL-2.0-only. Its services and protocols files match etc/services and etc/protocols in Debian netbase 6.4 byte for byte. Retain the data headers and netbase/debian/copyright.",
+      "paths": [
+        "layers/recipes/main/alpine-baselayout-60a7585bbab2fa0f762504eb617dbca90216e31f.tar.gz",
+        "layers/debian/netbase_6.4/netbase_6.4.tar.xz",
+        "LICENSES/GPL-2.0-only.txt",
+        "layers/distfiles/v3.24/services-6.4",
+        "layers/distfiles/v3.24/protocols-6.4"
+      ]
+    },
+    {
+      "items": [
+        "notices/layers/alpine/main/ca-certificates/e78f5987166c6ffbe23f6472e2e8f040298fe2da"
+      ],
+      "note": "The certificate data carries the Mozilla notice. Keep the MPL and MIT terms with the original notices in the certificate data and the C sources, and the curl notice with mk-ca-bundle.pl.",
+      "paths": [
+        "layers/recipes/main/ca-certificates-e78f5987166c6ffbe23f6472e2e8f040298fe2da.tar.gz",
+        "layers/distfiles/v3.24/ca-certificates-20261020.tar.bz2",
+        "LICENSES/MIT.txt",
+        "LICENSES/MPL-2.0.txt",
+        "LICENSES/curl.txt"
+      ]
+    },
+    {
+      "items": [
+        "notices/busybox/e73b91b7a24c25acdf5e9cea5943c40e6ffab591a8005bb5e068e01e8ade73f8"
+      ],
+      "note": "The builder repository includes its Apache 2.0 text. Preserve the original author and origin lines on the CBQ patch. The BusyBox source archive and Debian glibc source package retain their own license notices. The .dsc is the source package description.",
+      "paths": [
+        "busybox/066dbf90090ab2dbb905310fac2fa10ea39a7ba6.builder",
+        "busybox/2026.08",
+        "busybox/LICENSE",
+        "busybox/b6edf7d5c5200d629d7c3f7758293a3675471dde.builder",
+        "busybox/build.sh",
+        "busybox/busybox-1.38.0.tar.bz2",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41-12+deb13u4.debian.tar.xz",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41-12+deb13u4.dsc",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41.orig.tar.xz",
+        "busybox/no-cbq.patch"
+      ]
+    },
+    {
+      "items": [
+        "notices/runtime/distfiles/v3.24/ca-certificates-20260611.tar.bz2"
+      ],
+      "note": "The certificate data carries the Mozilla notice. Keep the MPL and MIT terms with the original notices in the certificate data and the C sources, and the curl notice with mk-ca-bundle.pl. The local storage helper copies the Alpine bundle. With the June 11 data and the June 13 validity cutoff, the 119 certificates give 179359 bytes, SHA-256 b8d837841b88bfaa1a0fa827cbca8e2576418dd47c9fc4bb7f1f9d89c83111b9, equal to both copies of etc/ssl/certs/ca-certificates.crt in this image.",
+      "paths": [
+        "runtime/distfiles/v3.24/ca-certificates-20260611.tar.bz2",
+        "runtime/recipes/main/ca-certificates-e41cbd2ae991adfe8df298ba8e8e777e90bd0e03.tar.gz",
+        "LICENSES/MIT.txt",
+        "LICENSES/MPL-2.0.txt",
+        "LICENSES/curl.txt"
+      ]
+    },
+    {
+      "items": [
+        "other-files/41bebb48f01f3f454da3ca381946938a1504d82f183d0eebb8ca113d24cec405"
+      ],
+      "note": "See the layer and embedded file checks in REBUILD.md. The scripts, charts, certificates, account and configuration files and generated lists were checked on both CPUs. Differences from Alpine installed file checksums were confined to the account and shell lists. Distroless is a matching recipe for the configuration data, not an assertion about which revision built the original layers.",
+      "paths": [
+        "REBUILD.md",
+        "records/embedded.json",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json",
+        "records/k3s-amd64.json",
+        "records/k3s-arm64.json",
+        "records/layers.json",
+        "kubernetes/buildroot/iptables/iptables-1.8.11.tar.xz",
+        "busybox/2026.08",
+        "busybox/debian/glibc_2.41-12+deb13u4/glibc_2.41-12+deb13u4.debian.tar.xz",
+        "runtime/distfiles/v3.24/ca-certificates-20260611.tar.bz2",
+        "layers/debian/ca-certificates_20250419+deb13u1/ca-certificates_20250419+deb13u1.tar.xz",
+        "layers/debian/ca-certificates_20250419~deb12u1/ca-certificates_20250419~deb12u1.tar.xz",
+        "kubernetes/projects/distroless-b105d3858691c056fca3cc29ca6e33060ca3f2ef.tar.gz"
+      ]
+    },
+    {
+      "items": [
+        "build-inputs/41bebb48f01f3f454da3ca381946938a1504d82f183d0eebb8ca113d24cec405"
+      ],
+      "note": "The twelve Go programs on each CPU resolved offline from the recorded projects, replacements and module sources. See REBUILD.md for the launcher archive, manifests, charts, networking plugin conversion, Helm overrides and web interface. Use the source projects for version settings that Go omits. The separate reviews of the layer files, C libraries and embedded utilities cover their own inputs.",
+      "paths": [
+        "REBUILD.md",
+        "xetaplex.tar",
+        "records/projects.json",
+        "records/toolchains.json",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json",
+        "records/k3s-amd64.json",
+        "records/k3s-arm64.json",
+        "records/dashboard.json",
+        "records/embedded.json",
+        "records/layers.json",
+        "kubernetes/modules/golang.org/x/net/@v/v0.62.0.zip"
+      ]
+    },
+    {
+      "items": [
+        "static-code/41bebb48f01f3f454da3ca381946938a1504d82f183d0eebb8ca113d24cec405"
+      ],
+      "note": "The native offline rebuilds linked the collected Go, SQLite and libseccomp sources with Alpine compiler and C library inputs. See REBUILD.md for the archive members, version evidence and limits. The k3s/ entries give upstream versions used to reconstruct these links. Keep all candidate inputs. The separate Buildroot tools, BusyBox image, pause program and Go runtime each have their own inputs.",
+      "paths": [
+        "records/runtime.json",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json",
+        "xetaplex.tar",
+        "runtime/recipes/main/sqlite-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+        "runtime/recipes/main/libseccomp-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+        "runtime/recipes/main/musl-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+        "runtime/recipes/main/gcc-ef6414a7c503e2caa8afb933bc598b7861aea1db.tar.gz",
+        "kubernetes/modules/github.com/!data!dog/zstd/@v/v1.5.7.zip"
+      ]
+    },
+    {
+      "items": [
+        "buildroot-inputs/2af0d9afec2e6d26985cb12b71af73cd91cadfc57b9826be107bf3aa04091c0d"
+      ],
+      "note": "Both resolved configurations select the 73 package files in the lock. Their digests agree with the Buildroot hash files including the k3s-root changes. Both offline rebuilds matched 22 of 23 files byte for byte. For each BusyBox the configuration timestamp alone accounts for the difference. See REBUILD.md for the comparison.",
+      "paths": [
+        "records/buildroot.json",
+        "records/executable-amd64.json",
+        "records/executable-arm64.json",
+        "kubernetes/buildroot/buildroot-2025.02.18.tar.gz",
+        "kubernetes/buildroot/busybox/busybox-1.37.0.tar.bz2",
+        "kubernetes/projects/k3s-root-1031ce26d1a575a7e073685c3f3341c20da27efc.tar.gz",
+        "xetaplex.tar"
+      ]
+    }
+  ]
+}
