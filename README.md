@@ -17,6 +17,13 @@ The [guest image builder](images/README.md) makes bootable Container,
 Kubernetes, Debian and Utility disks for AMD64 and ARM64. You can build
 and boot them with QEMU independently of the desktop app.
 
+Before booting a downloaded image, follow the
+[verification guide](tools/kernel_release/README.md#verify-a-release).
+Both the Ed25519 and ML-DSA-65 signatures on `release.json` must verify.
+The manifest lists the digests of the disks and corresponding source archives.
+See [how we publish images](tools/publication/README.md) for the steps from
+a candidate build to a signed release.
+
 The xetafs family provides two ways to share directories with a Linux guest.
 
 [**xetafs Synchronized**](components/xetafs-sync/README.md) presents a guest

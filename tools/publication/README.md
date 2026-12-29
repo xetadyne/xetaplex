@@ -13,7 +13,7 @@ publishes it as a GitHub release. It never rebuilds or changes a candidate.
 
 ## Set up the repository
 
-The workflow stops until all of these exist:
+Before the first release, check these settings and keys in GitHub:
 
 - The `main` branch is protected, and changes to it need review.
 - The `guest-signing` environment allows deployments only from the branch
