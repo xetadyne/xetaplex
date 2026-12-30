@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 concurrency:
   group: pr-ff-only-${{ github.event.pull_request.number }}
@@ -29,4 +30,23 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: bash .github/scripts/ff-validate.sh "$HEAD_SHA"
+        shell: bash
+        run: |
+          # Only a check delivered after the bot merged this exact head can
+          # recover from a failed comparison. The bot always runs the strict
+          # validator independently before it advances main.
+          if bash .github/scripts/ff-validate.sh "$HEAD_SHA"; then
+            exit 0
+          fi
+
+          pr=$(jq -er '.number | numbers' "$GITHUB_EVENT_PATH")
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" |
+            jq -e --arg head "$HEAD_SHA" '
+              .merged == true and .base.ref == "main" and
+              .head.sha == $head and .merge_commit_sha == $head
+            ' >/dev/null
+
+          # A later merge may already have advanced main again.
+          gh api "repos/$GITHUB_REPOSITORY/compare/$HEAD_SHA...main" |
+            jq -e '.status == "identical" or .status == "ahead"' >/dev/null
+          echo "Confirmed that main already contains the merged head $HEAD_SHA."
