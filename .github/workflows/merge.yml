@@ -12,10 +12,12 @@ permissions:
 
 jobs:
   merge:
+    # Allow only designated GitHub account IDs. Check current write access below.
     if: >-
       github.repository == 'xetadyne/xetaplex' &&
       github.ref == 'refs/heads/main' &&
       github.event.issue.pull_request &&
+      contains(fromJSON('[1358139]'), github.event.comment.user.id) &&
       startsWith(github.event.comment.body, '/merge') &&
       github.run_attempt == 1
     environment: merge-bot

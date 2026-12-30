@@ -62,7 +62,9 @@ Sign your commits with a key that GitHub can verify. Signing and signing
 off are separate steps. Rebase your branch onto the latest `main` and sign
 each new commit. The `pr-ff-only` check verifies the entire chain.
 
-A maintainer reviews the change and comments `/merge` on the pull request.
+A designated maintainer reviews the change and comments `/merge` on the
+pull request. Only accounts on the [workflow allowlist](.github/workflows/merge.yml)
+with current write access can invoke the bot.
 The merge bot checks the proposed commits again and fast-forwards `main`.
 It preserves each commit and signature. For a contribution from a fork,
 a maintainer first brings the reviewed work to a branch in this repository
