@@ -9,7 +9,8 @@ Visit [xetaplex.dev](https://xetaplex.dev) for updates.
 This is the public home of xetaplex. Use
 [GitHub Issues](https://github.com/xetadyne/xetaplex/issues) to report bugs
 or request features for any part of the app. The desktop app is proprietary,
-and we publish selected open source components here.
+and we publish selected open source components here. Please
+[report security issues privately](SECURITY.md).
 
 ## Open source components
 
